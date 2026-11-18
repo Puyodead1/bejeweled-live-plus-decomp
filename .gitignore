@@ -5,3 +5,6 @@ obj/
 .vs/
 *.user
 /decompiled_raw/
+
+# Server runtime data (SQLite database)
+/server/**/data/

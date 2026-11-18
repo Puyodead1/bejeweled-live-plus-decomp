@@ -89,6 +89,8 @@ public class GameMain : Game
 		mAppService.Activated += OnServiceActivated;
 		mAppService.Deactivated += OnServiceDeactivated;
 		mGamerService = new GamerServicesComponent(this);
+		// Desktop port: the component runs online-service callbacks on the game thread.
+		base.Components.Add(mGamerService);
 		// Desktop port: pick a window size that fits the screen, keeping the phone's portrait aspect.
 		mGraphics = (GraphicsDeviceManager)base.Services.GetService(typeof(IGraphicsDeviceManager));
 		DisplayMode displayMode = GraphicsAdapter.DefaultAdapter.CurrentDisplayMode;

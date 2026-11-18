@@ -1,0 +1,17 @@
+services:
+  bejeweled-server:
+    build: .
+    image: bejeweled-server
+    restart: unless-stopped
+    ports:
+      - "5080:5080"
+    volumes:
+      - bejeweled-data:/data
+    environment:
+      # Optional: require this key (sent as X-Registration-Key) to create players.
+      Server__RegistrationKey: ""
+      # Optional: enables the /api/v1/admin endpoints (Authorization: Bearer <key>).
+      Server__AdminKey: ""
+
+volumes:
+  bejeweled-data:

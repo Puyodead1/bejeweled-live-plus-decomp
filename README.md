@@ -13,6 +13,7 @@ the original package.
 | `src/SexyFramework/` | PopCap's SexyFramework (engine), decompiled from `SexyFramework.dll` |
 | `src/BejeweledLivePlus/` | The game, decompiled from `BejeweledLivePlus.dll`, plus the desktop entry point (`Program.cs`) |
 | `src/WP7Compat/` | Small stand-ins for phone-only APIs (Xbox LIVE GamerServices, `Microsoft.Phone.*`, IsolatedStorage) |
+| `server/` | Optional self-hostable server for online leaderboards and achievements, replacing Xbox LIVE ([server/README.md](server/README.md)) |
 | `GameData/` | **Untracked.** The original WP7 package contents (`Content/`, DLLs, `de/ es/ fr/ it/`) |
 
 ## Building and running
@@ -46,6 +47,9 @@ The window can be resized freely; the 480×800 portrait screen is letterboxed to
 | `BEJEWELED_LANG` | Force a language: `en-US`, `de-DE`, `es-ES`, `fr-FR`, `it-IT` (defaults to the system culture) |
 | `BEJEWELED_SAVE_DIR` | Save folder (default `%APPDATA%\BejeweledLivePlus`) |
 | `BEJEWELED_DEBUG_INPUT=1` | Log every touch event to stderr |
+| `BEJEWELED_SERVER` | URL of a [self-hosted server](server/README.md) for online leaderboards and achievements (remembered in `online.json`) |
+| `BEJEWELED_GAMERTAG` | Gamertag to use on that server (defaults to your Windows user name) |
+| `BEJEWELED_REGISTRATION_KEY` | Registration key, if the server requires one |
 
 ## What changed from the decompiled code
 
@@ -57,7 +61,9 @@ The first commit is the untouched ILSpy output, so `git diff HEAD~1 -- src` show
 - **Input:** mouse events are queued and fed into the game's existing single-touch path, so quick clicks
   and key taps aren't lost between 30 Hz ticks. Esc/Backspace map to the Back button (`GameMain.cs`).
 - **Timing:** `TargetElapsedTime` is pinned to 30 Hz, the WP7 XNA default the game's logic was tuned for.
-- **Xbox LIVE:** GamerServices are stubbed as "never signed in" and "always the full version". Online
-  leaderboards and LIVE achievements are unavailable, but local high scores and badges still work.
+- **Xbox LIVE:** GamerServices are replaced, and the game is always the full version. With no server
+  configured, nobody is signed in, so online leaderboards are unavailable but local badges still work.
+  With `BEJEWELED_SERVER` set, leaderboards and achievements go to the self-hosted server in `server/`,
+  and callbacks run on the game thread as they did under XNA (`WP7Compat/OnlineService.cs`).
 - **Saves** go to a real folder instead of .NET IsolatedStorage, which is keyed to the exe path.
 - **Localisation:** the `de/es/fr/it` satellite resources were decompiled to `.resx` and rebuilt.
