@@ -1,0 +1,7 @@
+# Original game package (copyrighted assets/binaries) - not tracked
+/GameData/
+bin/
+obj/
+.vs/
+*.user
+/decompiled_raw/
