@@ -1,0 +1,122 @@
+#include "cs/Core.h"
+#include "cs/Exceptions.h"
+#include "cs/String.h"
+
+#include <cstdlib>
+#include <mutex>
+#include <string_view>
+#include <typeinfo>
+
+#if defined(__GNUC__)
+#include <cxxabi.h>
+#endif
+
+namespace cs {
+
+namespace detail {
+std::atomic<int64_t> liveObjects{0};
+}
+
+Object::~Object() { detail::liveObjects.fetch_sub(1, std::memory_order_relaxed); }
+
+String Object::ToString()
+{
+    // C# prints the full type name; the demangled C++ name ("cs::IOException") is the closest equivalent.
+    const char* raw = typeid(*this).name();
+#if defined(__GNUC__)
+    int status = 0;
+    char* demangled = abi::__cxa_demangle(raw, nullptr, nullptr, &status);
+    if (status == 0 && demangled != nullptr)
+    {
+        String name = String::FromLatin1(demangled);
+        std::free(demangled);
+        return name;
+    }
+    return String::FromLatin1(raw);
+#else
+    std::string_view name(raw);
+    for (std::string_view prefix : {"class ", "struct "})
+        if (name.substr(0, prefix.size()) == prefix) name.remove_prefix(prefix.size());
+    return String::FromLatin1(name);
+#endif
+}
+
+bool Object::Equals(const Ref<Object>& other) { return other.get() == this; }
+
+int32_t Object::GetHashCode()
+{
+    auto v = reinterpret_cast<uintptr_t>(this);
+    return int32_t(uint32_t(v >> 4) ^ uint32_t(uint64_t(v) >> 32));
+}
+
+// ---- exceptions -------------------------------------------------------------------------------------------
+
+void Throw(const Ref<Exception>& ex)
+{
+    if (!ex) throw Ref<Exception>(New<NullReferenceException>());
+    throw ex;
+}
+
+namespace {
+String Param(const char* name) { return String::FromLatin1(name ? name : ""); }
+}  // namespace
+
+void ThrowNullReference() { Throw(New<NullReferenceException>()); }
+void ThrowInvalidCast() { Throw(New<InvalidCastException>()); }
+void ThrowIndexOutOfRange() { Throw(New<IndexOutOfRangeException>()); }
+void ThrowArgumentOutOfRange(const char* param)
+{
+    Throw(New<ArgumentOutOfRangeException>(
+        String::Concat(String(u"Specified argument was out of the range of valid values. (Parameter '"), Param(param),
+                       String(u"')"))));
+}
+void ThrowArgument(const char* message) { Throw(New<ArgumentException>(Param(message))); }
+void ThrowArgumentNull(const char* param)
+{
+    Throw(New<ArgumentNullException>(
+        String::Concat(String(u"Value cannot be null. (Parameter '"), Param(param), String(u"')"))));
+}
+void ThrowInvalidOperation(const char* message) { Throw(New<InvalidOperationException>(Param(message))); }
+void ThrowKeyNotFound() { Throw(New<KeyNotFoundException>()); }
+void ThrowOverflow() { Throw(New<OverflowException>()); }
+void ThrowDivideByZero() { Throw(New<DivideByZeroException>()); }
+void ThrowFormat(const char* message) { Throw(New<FormatException>(Param(message))); }
+void ThrowNotSupported(const char* message) { Throw(New<NotSupportedException>(Param(message))); }
+void ThrowNotImplemented() { Throw(New<NotImplementedException>()); }
+
+String Exception::Message()
+{
+    if (message_.IsNull()) return String(DefaultMessage());
+    return message_;
+}
+
+String Exception::ToString()
+{
+    String s = Concat(Object::ToString(), String(u": "), Message());
+    if (inner_) s = Concat(s, String(u" ---> "), inner_->ToString());
+    return s;
+}
+
+// ---- lock -------------------------------------------------------------------------------------------------
+
+namespace {
+constexpr size_t kStripes = 64;
+std::recursive_mutex& Stripe(const void* p)
+{
+    static std::recursive_mutex stripes[kStripes];
+    auto v = reinterpret_cast<uintptr_t>(p);
+    return stripes[(v >> 4) % kStripes];
+}
+}  // namespace
+
+LockGuard::LockGuard(const void* target)
+{
+    if (target == nullptr) ThrowArgumentNull("obj");
+    auto& m = Stripe(target);
+    m.lock();
+    mutex_ = &m;
+}
+
+LockGuard::~LockGuard() { static_cast<std::recursive_mutex*>(mutex_)->unlock(); }
+
+}  // namespace cs

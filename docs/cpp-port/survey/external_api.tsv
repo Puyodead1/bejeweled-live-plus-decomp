@@ -1,0 +1,768 @@
+assembly	kind	type	member	count
+MonoGame.Framework	Parameter	Microsoft.Xna.Framework.Graphics.RenderTarget2D	mipMap	1
+MonoGame.Framework	Parameter	Microsoft.Xna.Framework.Graphics.Texture2D	mipmap	1
+MonoGame.Framework	event	Microsoft.Xna.Framework.GameWindow	ClientSizeChanged	1
+MonoGame.Framework	event	Microsoft.Xna.Framework.GameWindow	KeyDown	1
+MonoGame.Framework	event	Microsoft.Xna.Framework.Media.MediaPlayer	MediaStateChanged	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Audio.SoundState	Playing	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Audio.SoundState	Stopped	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.DisplayOrientation	Portrait	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	DestinationColor	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	InverseDestinationColor	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	InverseSourceAlpha	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	InverseSourceColor	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	One	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	SourceAlpha	6
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	SourceAlphaSaturation	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	SourceColor	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.Blend	Zero	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.BlendState	AlphaBlend	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	Always	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	Equal	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	Greater	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	GreaterEqual	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	Less	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	LessEqual	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	Never	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CompareFunction	NotEqual	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.CullMode	None	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.DepthFormat	None	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.DepthStencilState	Default	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.PrimitiveType	LineStrip	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.PrimitiveType	TriangleList	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.PrimitiveType	TriangleStrip	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.RasterizerState	CullNone	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.SamplerState	LinearClamp	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.SamplerState	LinearWrap	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.SamplerState	PointClamp	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.SpriteSortMode	Deferred	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.SurfaceFormat	Bgr565	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.SurfaceFormat	Bgra4444	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.SurfaceFormat	Color	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.VertexPositionColor	Color	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.VertexPositionColor	Position	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.VertexPositionColorTexture	Color	16
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.VertexPositionColorTexture	Position	49
+MonoGame.Framework	field	Microsoft.Xna.Framework.Graphics.VertexPositionColorTexture	TextureCoordinate	23
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.ButtonState	Pressed	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.ButtonState	Released	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.Keys	Back	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.Keys	Enter	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.Keys	Escape	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.Keys	F11	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.Keys	LeftAlt	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.Input.Keys	RightAlt	1
+MonoGame.Framework	field	Microsoft.Xna.Framework.InputKeyEventArgs	Key	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M11	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M12	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M13	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M21	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M22	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M23	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M33	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M41	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Matrix	M42	4
+MonoGame.Framework	field	Microsoft.Xna.Framework.Media.MediaState	Paused	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Media.MediaState	Playing	2
+MonoGame.Framework	field	Microsoft.Xna.Framework.PlayerIndex	One	10
+MonoGame.Framework	field	Microsoft.Xna.Framework.Point	X	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Point	Y	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Rectangle	Height	7
+MonoGame.Framework	field	Microsoft.Xna.Framework.Rectangle	Width	7
+MonoGame.Framework	field	Microsoft.Xna.Framework.Rectangle	X	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Rectangle	Y	3
+MonoGame.Framework	field	Microsoft.Xna.Framework.Vector2	X	142
+MonoGame.Framework	field	Microsoft.Xna.Framework.Vector2	Y	152
+MonoGame.Framework	field	Microsoft.Xna.Framework.Vector3	X	20
+MonoGame.Framework	field	Microsoft.Xna.Framework.Vector3	Y	20
+MonoGame.Framework	field	Microsoft.Xna.Framework.Vector3	Z	12
+MonoGame.Framework	method	Microsoft.Xna.Framework.Audio.SoundEffect	CreateInstance	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Audio.SoundEffect	Dispose	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Audio.SoundEffectInstance	Dispose	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Audio.SoundEffectInstance	Pause	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Audio.SoundEffectInstance	Play	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Audio.SoundEffectInstance	Resume	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Audio.SoundEffectInstance	Stop	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Color	ToVector4	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Content.ContentManager	Load	8
+MonoGame.Framework	method	Microsoft.Xna.Framework.Content.ContentManager	ReadAsset	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Game	Draw	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Game	Exit	3
+MonoGame.Framework	method	Microsoft.Xna.Framework.Game	Initialize	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Game	OnActivated	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Game	OnDeactivated	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Game	Run	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Game	Update	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.GameComponent	Update	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.GameServiceContainer	GetService	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.EffectPass	Apply	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.GraphicsDevice	Clear	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.GraphicsDevice	DrawUserIndexedPrimitives	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.GraphicsDevice	DrawUserPrimitives	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.GraphicsDevice	GetRenderTargets	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.GraphicsDevice	SetRenderTarget	3
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.GraphicsResource	Dispose	5
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.SpriteBatch	Begin	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.SpriteBatch	Draw	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.SpriteBatch	End	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.Texture2D	FromStream	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.Texture2D	GetData	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Graphics.Texture2D	SetData	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.GraphicsDeviceManager	ApplyChanges	3
+MonoGame.Framework	method	Microsoft.Xna.Framework.Input.GamePad	GetState	3
+MonoGame.Framework	method	Microsoft.Xna.Framework.Input.Keyboard	GetState	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Input.KeyboardState	IsKeyDown	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Input.Mouse	GetState	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.MathHelper	ToRadians	18
+MonoGame.Framework	method	Microsoft.Xna.Framework.Matrix	CreateLookAt	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Matrix	CreateOrthographicOffCenter	4
+MonoGame.Framework	method	Microsoft.Xna.Framework.Matrix	CreateRotationZ	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Matrix	CreateScale	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Matrix	CreateTranslation	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Matrix	Multiply	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Media.MediaPlayer	Pause	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Media.MediaPlayer	Play	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Media.MediaPlayer	Resume	5
+MonoGame.Framework	method	Microsoft.Xna.Framework.Media.MediaPlayer	Stop	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Rectangle	Contains	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Rectangle	ToString	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.TitleContainer	OpenStream	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector2	Distance	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector2	Dot	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector2	Length	3
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector2	LengthSquared	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector2	Normalize	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector2	Transform	3
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector3	Cross	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector3	Divide	2
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector3	Dot	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector3	Length	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector3	Multiply	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector3	Normalize	1
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector3	Transform	4
+MonoGame.Framework	method	Microsoft.Xna.Framework.Vector4	Lerp	1
+MonoGame.Framework	new	Microsoft.Xna.Framework.Color	.ctor	10
+MonoGame.Framework	new	Microsoft.Xna.Framework.GameTime	.ctor	1
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.BasicEffect	.ctor	1
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.BlendState	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.DepthStencilState	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.IndexBuffer	.ctor	1
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.RasterizerState	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.RenderTarget2D	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.SpriteBatch	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.Texture2D	.ctor	1
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.VertexBuffer	.ctor	1
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.VertexPositionColor	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.VertexPositionColorTexture	.ctor	9
+MonoGame.Framework	new	Microsoft.Xna.Framework.Graphics.Viewport	.ctor	4
+MonoGame.Framework	new	Microsoft.Xna.Framework.GraphicsDeviceManager	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Matrix	.ctor	3
+MonoGame.Framework	new	Microsoft.Xna.Framework.Point	.ctor	2
+MonoGame.Framework	new	Microsoft.Xna.Framework.Rectangle	.ctor	6
+MonoGame.Framework	new	Microsoft.Xna.Framework.Vector2	.ctor	63
+MonoGame.Framework	new	Microsoft.Xna.Framework.Vector3	.ctor	20
+MonoGame.Framework	property	Microsoft.Xna.Framework.Audio.SoundEffectInstance	IsLooped	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Audio.SoundEffectInstance	State	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Audio.SoundEffectInstance	Volume	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Color	Black	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Color	PackedValue	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Color	White	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Content.ContentManager	RootDirectory	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	Components	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	Content	7
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	GraphicsDevice	6
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	IsFixedTimeStep	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	IsMouseVisible	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	Services	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	TargetElapsedTime	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Game	Window	6
+MonoGame.Framework	property	Microsoft.Xna.Framework.GameComponent	Enabled	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GameTime	ElapsedGameTime	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.GameTime	TotalGameTime	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GameWindow	AllowUserResizing	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GameWindow	ClientBounds	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GameWindow	Handle	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GameWindow	Title	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BasicEffect	Projection	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BasicEffect	Texture	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BasicEffect	TextureEnabled	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BasicEffect	VertexColorEnabled	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BasicEffect	View	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BasicEffect	World	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BlendState	AlphaDestinationBlend	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BlendState	AlphaSourceBlend	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BlendState	ColorDestinationBlend	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.BlendState	ColorSourceBlend	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.DepthStencilState	DepthBufferEnable	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.DepthStencilState	DepthBufferFunction	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.DepthStencilState	DepthBufferWriteEnable	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.DisplayMode	Height	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.DisplayMode	Width	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.Effect	CurrentTechnique	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.EffectTechnique	Passes	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsAdapter	CurrentDisplayMode	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsAdapter	DefaultAdapter	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsDevice	BlendState	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsDevice	DepthStencilState	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsDevice	PresentationParameters	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsDevice	RasterizerState	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsDevice	SamplerStates	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsDevice	Viewport	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsResource	GraphicsDevice	10
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.GraphicsResource	Name	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.PresentationParameters	BackBufferHeight	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.PresentationParameters	BackBufferWidth	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.RasterizerState	CullMode	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.RasterizerState	FillMode	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.Texture	Format	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.Texture2D	Height	11
+MonoGame.Framework	property	Microsoft.Xna.Framework.Graphics.Texture2D	Width	11
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	GraphicsDevice	17
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	HardwareModeSwitch	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	IsFullScreen	7
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	PreferMultiSampling	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	PreferredBackBufferHeight	6
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	PreferredBackBufferWidth	6
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	SupportedOrientations	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.GraphicsDeviceManager	SynchronizeWithVerticalRetrace	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Input.GamePadButtons	Back	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Input.GamePadState	Buttons	3
+MonoGame.Framework	property	Microsoft.Xna.Framework.Input.MouseState	X	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Input.MouseState	Y	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Matrix	Identity	17
+MonoGame.Framework	property	Microsoft.Xna.Framework.Media.MediaPlayer	GameHasControl	9
+MonoGame.Framework	property	Microsoft.Xna.Framework.Media.MediaPlayer	IsRepeating	7
+MonoGame.Framework	property	Microsoft.Xna.Framework.Media.MediaPlayer	Queue	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Media.MediaPlayer	State	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Media.MediaPlayer	Volume	8
+MonoGame.Framework	property	Microsoft.Xna.Framework.Media.MediaQueue	ActiveSong	4
+MonoGame.Framework	property	Microsoft.Xna.Framework.Media.Song	Name	8
+MonoGame.Framework	property	Microsoft.Xna.Framework.Vector2	Zero	1
+MonoGame.Framework	property	Microsoft.Xna.Framework.Vector3	Up	2
+MonoGame.Framework	property	Microsoft.Xna.Framework.Vector3	Zero	2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Audio.SoundEffect		3
+MonoGame.Framework	type	Microsoft.Xna.Framework.Audio.SoundEffectInstance		5
+MonoGame.Framework	type	Microsoft.Xna.Framework.Audio.SoundState		3
+MonoGame.Framework	type	Microsoft.Xna.Framework.Color		22
+MonoGame.Framework	type	Microsoft.Xna.Framework.Content.ContentManager		9
+MonoGame.Framework	type	Microsoft.Xna.Framework.Content.ContentReader		3
+MonoGame.Framework	type	Microsoft.Xna.Framework.Content.ContentTypeReader<T>		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.DisplayOrientation		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.ExitingEventArgs		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Game		11
+MonoGame.Framework	type	Microsoft.Xna.Framework.GameComponent		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.GameTime		6
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.BasicEffect		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.Blend		20
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.BlendState		10
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.BufferUsage		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.CompareFunction		10
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.CullMode		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.DepthFormat		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.DepthStencilState		9
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.DisplayMode		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.EffectPass		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.FillMode		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.GraphicsAdapter		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.IVertexType		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.IndexBuffer		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.IndexElementSize		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.PresentationParameters		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.PrimitiveType		10
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.RasterizerState		9
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.RenderTarget2D		7
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.SamplerState		11
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.SpriteBatch		5
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.SpriteFont		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.SpriteSortMode		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.SurfaceFormat		11
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.Texture2D		26
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.Texture3D		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.TextureCube		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.VertexBuffer		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.VertexDeclaration		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.VertexPositionColor		6
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.VertexPositionColorTexture		73
+MonoGame.Framework	type	Microsoft.Xna.Framework.Graphics.Viewport		7
+MonoGame.Framework	type	Microsoft.Xna.Framework.GraphicsDeviceManager		7
+MonoGame.Framework	type	Microsoft.Xna.Framework.IGraphicsDeviceManager		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Input.ButtonState		3
+MonoGame.Framework	type	Microsoft.Xna.Framework.Input.GamePad		3
+MonoGame.Framework	type	Microsoft.Xna.Framework.Input.Keyboard		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Input.KeyboardState		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Input.Keys		6
+MonoGame.Framework	type	Microsoft.Xna.Framework.Input.Mouse		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.Input.MouseState		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.InputKeyEventArgs		1
+MonoGame.Framework	type	Microsoft.Xna.Framework.MathHelper		18
+MonoGame.Framework	type	Microsoft.Xna.Framework.Matrix		57
+MonoGame.Framework	type	Microsoft.Xna.Framework.Media.MediaPlayer		43
+MonoGame.Framework	type	Microsoft.Xna.Framework.Media.MediaQueue		4
+MonoGame.Framework	type	Microsoft.Xna.Framework.Media.MediaState		6
+MonoGame.Framework	type	Microsoft.Xna.Framework.Media.Song		9
+MonoGame.Framework	type	Microsoft.Xna.Framework.PlayerIndex		12
+MonoGame.Framework	type	Microsoft.Xna.Framework.Point		4
+MonoGame.Framework	type	Microsoft.Xna.Framework.Rectangle		12
+MonoGame.Framework	type	Microsoft.Xna.Framework.TitleContainer		2
+MonoGame.Framework	type	Microsoft.Xna.Framework.Vector2		318
+MonoGame.Framework	type	Microsoft.Xna.Framework.Vector3		36
+MonoGame.Framework	type	Microsoft.Xna.Framework.Vector4		2
+System.Collections	method	System.Collections.Generic.LinkedList<T>	AddAfter	2
+System.Collections	method	System.Collections.Generic.LinkedList<T>	AddFirst	1
+System.Collections	method	System.Collections.Generic.LinkedList<T>	AddLast	14
+System.Collections	method	System.Collections.Generic.LinkedList<T>	Clear	5
+System.Collections	method	System.Collections.Generic.LinkedList<T>	Contains	8
+System.Collections	method	System.Collections.Generic.LinkedList<T>	Find	8
+System.Collections	method	System.Collections.Generic.LinkedList<T>	GetEnumerator	25
+System.Collections	method	System.Collections.Generic.LinkedList<T>	Remove	6
+System.Collections	method	System.Collections.Generic.LinkedList<T>	RemoveLast	1
+System.Collections	method	System.Collections.Generic.LinkedList<T>.Enumerator	MoveNext	27
+System.Collections	method	System.Collections.Generic.Stack<T>	Clear	2
+System.Collections	method	System.Collections.Generic.Stack<T>	Peek	9
+System.Collections	method	System.Collections.Generic.Stack<T>	Pop	15
+System.Collections	method	System.Collections.Generic.Stack<T>	Push	17
+System.Collections	new	System.Collections.Generic.LinkedList<T>	.ctor	8
+System.Collections	new	System.Collections.Generic.Stack<T>	.ctor	15
+System.Collections	property	System.Collections.Generic.LinkedList<T>	Count	10
+System.Collections	property	System.Collections.Generic.LinkedList<T>	First	6
+System.Collections	property	System.Collections.Generic.LinkedList<T>	Last	12
+System.Collections	property	System.Collections.Generic.LinkedList<T>.Enumerator	Current	30
+System.Collections	property	System.Collections.Generic.LinkedListNode<T>	Next	12
+System.Collections	property	System.Collections.Generic.LinkedListNode<T>	Previous	5
+System.Collections	property	System.Collections.Generic.LinkedListNode<T>	Value	17
+System.Collections	property	System.Collections.Generic.Stack<T>	Count	14
+System.Collections	type	System.Collections.Generic.LinkedList<T>		43
+System.Collections	type	System.Collections.Generic.LinkedList<T>.Enumerator		25
+System.Collections	type	System.Collections.Generic.LinkedListNode<T>		13
+System.Collections	type	System.Collections.Generic.Stack<T>		30
+System.ComponentModel	type	System.IServiceProvider		1
+System.Console	property	System.Console	Error	3
+System.Console	type	System.Console		3
+System.Diagnostics.Process	method	System.Diagnostics.Process	Start	1
+System.Diagnostics.Process	new	System.Diagnostics.ProcessStartInfo	.ctor	1
+System.Diagnostics.Process	property	System.Diagnostics.ProcessStartInfo	UseShellExecute	1
+System.Diagnostics.Process	type	System.Diagnostics.Process		1
+System.Diagnostics.Process	type	System.Diagnostics.ProcessStartInfo		1
+System.Linq	method	System.Linq.Enumerable	Count	15
+System.Linq	method	System.Linq.Enumerable	ElementAt	1
+System.Linq	method	System.Linq.Enumerable	First	4
+System.Linq	method	System.Linq.Enumerable	FirstOrDefault	1
+System.Linq	method	System.Linq.Enumerable	Last	5
+System.Linq	method	System.Linq.Enumerable	Select	3
+System.Linq	method	System.Linq.Enumerable	ToArray	4
+System.Linq	method	System.Linq.Enumerable	ToList	1
+System.Net.Http	method	System.Net.Http.Headers.HttpHeaderValueCollection<T>	ParseAdd	1
+System.Net.Http	method	System.Net.Http.Headers.HttpHeaders	Add	1
+System.Net.Http	method	System.Net.Http.HttpClient	SendAsync	2
+System.Net.Http	method	System.Net.Http.HttpContent	ReadAsStringAsync	2
+System.Net.Http	new	System.Net.Http.Headers.AuthenticationHeaderValue	.ctor	1
+System.Net.Http	new	System.Net.Http.HttpClient	.ctor	1
+System.Net.Http	new	System.Net.Http.HttpRequestMessage	.ctor	2
+System.Net.Http	new	System.Net.Http.StringContent	.ctor	1
+System.Net.Http	property	System.Net.Http.Headers.HttpRequestHeaders	Authorization	1
+System.Net.Http	property	System.Net.Http.Headers.HttpRequestHeaders	UserAgent	1
+System.Net.Http	property	System.Net.Http.HttpClient	BaseAddress	2
+System.Net.Http	property	System.Net.Http.HttpClient	DefaultRequestHeaders	1
+System.Net.Http	property	System.Net.Http.HttpClient	Timeout	1
+System.Net.Http	property	System.Net.Http.HttpMethod	Get	3
+System.Net.Http	property	System.Net.Http.HttpMethod	Patch	1
+System.Net.Http	property	System.Net.Http.HttpMethod	Post	2
+System.Net.Http	property	System.Net.Http.HttpMethod	Put	1
+System.Net.Http	property	System.Net.Http.HttpRequestMessage	Content	2
+System.Net.Http	property	System.Net.Http.HttpRequestMessage	Headers	2
+System.Net.Http	property	System.Net.Http.HttpResponseMessage	Content	2
+System.Net.Http	property	System.Net.Http.HttpResponseMessage	IsSuccessStatusCode	4
+System.Net.Http	property	System.Net.Http.HttpResponseMessage	StatusCode	7
+System.Net.Http	type	System.Net.Http.Headers.AuthenticationHeaderValue		1
+System.Net.Http	type	System.Net.Http.HttpClient		2
+System.Net.Http	type	System.Net.Http.HttpMethod		8
+System.Net.Http	type	System.Net.Http.HttpRequestException		1
+System.Net.Http	type	System.Net.Http.HttpRequestMessage		4
+System.Net.Http	type	System.Net.Http.HttpResponseMessage		11
+System.Net.Http	type	System.Net.Http.StringContent		2
+System.Net.Primitives	field	System.Net.HttpStatusCode	Conflict	1
+System.Net.Primitives	field	System.Net.HttpStatusCode	Created	1
+System.Net.Primitives	field	System.Net.HttpStatusCode	Unauthorized	1
+System.Net.Primitives	type	System.Net.HttpStatusCode		5
+System.Private.CoreLib	Parameter	System.Collections.Generic.List<bool>	item	1
+System.Private.CoreLib	Parameter	System.IO.StreamReader	detectEncodingFromByteOrderMarks	1
+System.Private.CoreLib	Parameter	System.Threading.ManualResetEvent	initialState	2
+System.Private.CoreLib	field	System.BitConverter	IsLittleEndian	9
+System.Private.CoreLib	field	System.ComponentModel.EditorBrowsableState	Advanced	2
+System.Private.CoreLib	field	System.Environment.SpecialFolder	ApplicationData	1
+System.Private.CoreLib	field	System.Globalization.NumberStyles	Any	5
+System.Private.CoreLib	field	System.Globalization.NumberStyles	Float	11
+System.Private.CoreLib	field	System.IO.FileAccess	Read	3
+System.Private.CoreLib	field	System.IO.FileAccess	ReadWrite	1
+System.Private.CoreLib	field	System.IO.FileAccess	Write	3
+System.Private.CoreLib	field	System.IO.FileMode	Append	1
+System.Private.CoreLib	field	System.IO.FileMode	Create	4
+System.Private.CoreLib	field	System.IO.FileMode	Open	5
+System.Private.CoreLib	field	System.IO.FileMode	Truncate	1
+System.Private.CoreLib	field	System.IO.FileShare	None	1
+System.Private.CoreLib	field	System.IO.FileShare	Read	1
+System.Private.CoreLib	field	System.Math	PI	77
+System.Private.CoreLib	field	System.Runtime.InteropServices.LayoutKind	Explicit	5
+System.Private.CoreLib	field	System.Runtime.InteropServices.LayoutKind	Sequential	4
+System.Private.CoreLib	field	System.Runtime.InteropServices.StructLayoutAttribute	Size	4
+System.Private.CoreLib	field	System.StringComparison	CurrentCultureIgnoreCase	1
+System.Private.CoreLib	field	System.StringComparison	OrdinalIgnoreCase	34
+System.Private.CoreLib	field	byte	MaxValue	3
+System.Private.CoreLib	field	float	Epsilon	3
+System.Private.CoreLib	field	float	MaxValue	5
+System.Private.CoreLib	field	int	MaxValue	43
+System.Private.CoreLib	field	string	Empty	136
+System.Private.CoreLib	field	uint	MaxValue	15
+System.Private.CoreLib	field	ushort	MaxValue	2
+System.Private.CoreLib	method	System.Action<T>	Invoke	2
+System.Private.CoreLib	method	System.Activator	CreateInstance	3
+System.Private.CoreLib	method	System.Array	Copy	9
+System.Private.CoreLib	method	System.Array	CopyTo	2
+System.Private.CoreLib	method	System.Array	Empty	2
+System.Private.CoreLib	method	System.Array	GetLength	4
+System.Private.CoreLib	method	System.Array	GetLowerBound	8
+System.Private.CoreLib	method	System.Array	GetUpperBound	8
+System.Private.CoreLib	method	System.Array	Sort	1
+System.Private.CoreLib	method	System.AsyncCallback	Invoke	1
+System.Private.CoreLib	method	System.BitConverter	GetBytes	6
+System.Private.CoreLib	method	System.BitConverter	ToBoolean	3
+System.Private.CoreLib	method	System.BitConverter	ToDouble	2
+System.Private.CoreLib	method	System.BitConverter	ToInt16	2
+System.Private.CoreLib	method	System.BitConverter	ToInt32	55
+System.Private.CoreLib	method	System.BitConverter	ToInt64	1
+System.Private.CoreLib	method	System.BitConverter	ToSingle	2
+System.Private.CoreLib	method	System.BitConverter	ToUInt16	5
+System.Private.CoreLib	method	System.BitConverter	ToUInt64	1
+System.Private.CoreLib	method	System.Collections.Concurrent.ConcurrentQueue<T>	Enqueue	1
+System.Private.CoreLib	method	System.Collections.Concurrent.ConcurrentQueue<T>	TryDequeue	1
+System.Private.CoreLib	method	System.Collections.Generic.Dictionary<TKey, TValue>	Add	59
+System.Private.CoreLib	method	System.Collections.Generic.Dictionary<TKey, TValue>	Clear	29
+System.Private.CoreLib	method	System.Collections.Generic.Dictionary<TKey, TValue>	ContainsKey	138
+System.Private.CoreLib	method	System.Collections.Generic.Dictionary<TKey, TValue>	GetEnumerator	29
+System.Private.CoreLib	method	System.Collections.Generic.Dictionary<TKey, TValue>	Remove	19
+System.Private.CoreLib	method	System.Collections.Generic.Dictionary<TKey, TValue>	TryGetValue	6
+System.Private.CoreLib	method	System.Collections.Generic.Dictionary<TKey, TValue>.Enumerator	MoveNext	29
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	Add	619
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	AddRange	10
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	BinarySearch	1
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	Clear	194
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	Contains	7
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	CopyTo	1
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	GetEnumerator	13
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	IndexOf	7
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	Insert	5
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	Remove	9
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	RemoveAt	85
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	RemoveRange	2
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	Reverse	1
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	Sort	11
+System.Private.CoreLib	method	System.Collections.Generic.List<T>	ToArray	36
+System.Private.CoreLib	method	System.Collections.Generic.List<T>.Enumerator	MoveNext	12
+System.Private.CoreLib	method	System.Collections.Generic.Queue<T>	Dequeue	1
+System.Private.CoreLib	method	System.Collections.Generic.Queue<T>	Enqueue	2
+System.Private.CoreLib	method	System.Collections.ObjectModel.Collection<T>	Add	1
+System.Private.CoreLib	method	System.Convert	ToDouble	4
+System.Private.CoreLib	method	System.Convert	ToInt32	8
+System.Private.CoreLib	method	System.DateTime	FromFileTime	4
+System.Private.CoreLib	method	System.DateTime	ToFileTime	5
+System.Private.CoreLib	method	System.Enum	ToString	6
+System.Private.CoreLib	method	System.Environment	GetEnvironmentVariable	6
+System.Private.CoreLib	method	System.Environment	GetFolderPath	1
+System.Private.CoreLib	method	System.EventHandler<TEventArgs>	Invoke	1
+System.Private.CoreLib	method	System.GC	Collect	1
+System.Private.CoreLib	method	System.GC	SuppressFinalize	1
+System.Private.CoreLib	method	System.Globalization.CultureInfo	GetCultureInfo	1
+System.Private.CoreLib	method	System.IO.BinaryReader	ReadBoolean	20
+System.Private.CoreLib	method	System.IO.BinaryReader	ReadBytes	1
+System.Private.CoreLib	method	System.IO.BinaryReader	ReadChars	1
+System.Private.CoreLib	method	System.IO.BinaryReader	ReadDouble	2
+System.Private.CoreLib	method	System.IO.BinaryReader	ReadInt32	29
+System.Private.CoreLib	method	System.IO.BinaryReader	ReadString	20
+System.Private.CoreLib	method	System.IO.BinaryReader	ReadUInt32	2
+System.Private.CoreLib	method	System.IO.BinaryWriter	Write	1
+System.Private.CoreLib	method	System.IO.Directory	CreateDirectory	3
+System.Private.CoreLib	method	System.IO.Directory	Delete	1
+System.Private.CoreLib	method	System.IO.Directory	Exists	3
+System.Private.CoreLib	method	System.IO.Directory	GetDirectories	1
+System.Private.CoreLib	method	System.IO.Directory	GetFiles	1
+System.Private.CoreLib	method	System.IO.File	Delete	1
+System.Private.CoreLib	method	System.IO.File	Exists	2
+System.Private.CoreLib	method	System.IO.File	Move	1
+System.Private.CoreLib	method	System.IO.File	ReadAllText	1
+System.Private.CoreLib	method	System.IO.File	WriteAllText	1
+System.Private.CoreLib	method	System.IO.FileStream	Read	2
+System.Private.CoreLib	method	System.IO.FileStream	Seek	1
+System.Private.CoreLib	method	System.IO.FileStream	Write	2
+System.Private.CoreLib	method	System.IO.Path	Combine	3
+System.Private.CoreLib	method	System.IO.Path	GetDirectoryName	1
+System.Private.CoreLib	method	System.IO.Path	GetFileName	2
+System.Private.CoreLib	method	System.IO.Path	GetFullPath	2
+System.Private.CoreLib	method	System.IO.Stream	Close	5
+System.Private.CoreLib	method	System.IO.Stream	Read	2
+System.Private.CoreLib	method	System.IO.StreamReader	ReadToEnd	1
+System.Private.CoreLib	method	System.IO.StreamWriter	WriteLine	1
+System.Private.CoreLib	method	System.IO.TextWriter	WriteLine	3
+System.Private.CoreLib	method	System.Math	Abs	156
+System.Private.CoreLib	method	System.Math	Acos	1
+System.Private.CoreLib	method	System.Math	Atan2	22
+System.Private.CoreLib	method	System.Math	Ceiling	11
+System.Private.CoreLib	method	System.Math	Clamp	1
+System.Private.CoreLib	method	System.Math	Cos	112
+System.Private.CoreLib	method	System.Math	Floor	17
+System.Private.CoreLib	method	System.Math	IEEERemainder	2
+System.Private.CoreLib	method	System.Math	Max	214
+System.Private.CoreLib	method	System.Math	Min	230
+System.Private.CoreLib	method	System.Math	Pow	34
+System.Private.CoreLib	method	System.Math	Round	2
+System.Private.CoreLib	method	System.Math	Sin	133
+System.Private.CoreLib	method	System.Math	Sqrt	27
+System.Private.CoreLib	method	System.Math	Tan	3
+System.Private.CoreLib	method	System.Random	Next	5
+System.Private.CoreLib	method	System.Resources.ResourceManager	GetString	1067
+System.Private.CoreLib	method	System.Text.Encoding	GetByteCount	1
+System.Private.CoreLib	method	System.Text.Encoding	GetBytes	1
+System.Private.CoreLib	method	System.Text.Encoding	GetChars	2
+System.Private.CoreLib	method	System.Text.Encoding	GetString	1
+System.Private.CoreLib	method	System.Text.StringBuilder	Append	42
+System.Private.CoreLib	method	System.Text.StringBuilder	AppendFormat	11
+System.Private.CoreLib	method	System.Text.StringBuilder	AppendLine	1
+System.Private.CoreLib	method	System.Text.StringBuilder	Clear	23
+System.Private.CoreLib	method	System.Text.StringBuilder	Remove	4
+System.Private.CoreLib	method	System.Text.StringBuilder	Replace	4
+System.Private.CoreLib	method	System.Text.StringBuilder	ToString	90
+System.Private.CoreLib	method	System.Threading.EventWaitHandle	Reset	1
+System.Private.CoreLib	method	System.Threading.EventWaitHandle	Set	5
+System.Private.CoreLib	method	System.Threading.Tasks.Task	Delay	1
+System.Private.CoreLib	method	System.Threading.Tasks.Task	Run	3
+System.Private.CoreLib	method	System.Threading.Thread	Sleep	4
+System.Private.CoreLib	method	System.Threading.Thread	Start	2
+System.Private.CoreLib	method	System.Threading.WaitHandle	WaitOne	4
+System.Private.CoreLib	method	System.TimeSpan	FromSeconds	3
+System.Private.CoreLib	method	System.TimeSpan	FromTicks	1
+System.Private.CoreLib	method	System.ValueType	Equals	1
+System.Private.CoreLib	method	System.ValueType	GetHashCode	8
+System.Private.CoreLib	method	bool	TryParse	5
+System.Private.CoreLib	method	char	IsDigit	3
+System.Private.CoreLib	method	char	IsLetter	1
+System.Private.CoreLib	method	char	IsLetterOrDigit	1
+System.Private.CoreLib	method	char	IsNumber	1
+System.Private.CoreLib	method	char	IsWhiteSpace	3
+System.Private.CoreLib	method	char	ToString	6
+System.Private.CoreLib	method	char	ToUpper	5
+System.Private.CoreLib	method	double	IsNaN	2
+System.Private.CoreLib	method	double	Parse	5
+System.Private.CoreLib	method	double	TryParse	8
+System.Private.CoreLib	method	float	IsNaN	3
+System.Private.CoreLib	method	float	Parse	1
+System.Private.CoreLib	method	float	TryParse	2
+System.Private.CoreLib	method	int	Parse	22
+System.Private.CoreLib	method	int	ToString	7
+System.Private.CoreLib	method	int	TryParse	26
+System.Private.CoreLib	method	object	Equals	1
+System.Private.CoreLib	method	object	GetHashCode	4
+System.Private.CoreLib	method	object	ReferenceEquals	1
+System.Private.CoreLib	method	object	ToString	1
+System.Private.CoreLib	method	string	Compare	404
+System.Private.CoreLib	method	string	Concat	19
+System.Private.CoreLib	method	string	Contains	6
+System.Private.CoreLib	method	string	EndsWith	7
+System.Private.CoreLib	method	string	Equals	21
+System.Private.CoreLib	method	string	Format	93
+System.Private.CoreLib	method	string	IndexOf	63
+System.Private.CoreLib	method	string	IsNullOrEmpty	34
+System.Private.CoreLib	method	string	IsNullOrWhiteSpace	3
+System.Private.CoreLib	method	string	LastIndexOf	16
+System.Private.CoreLib	method	string	Remove	9
+System.Private.CoreLib	method	string	Replace	7
+System.Private.CoreLib	method	string	Split	11
+System.Private.CoreLib	method	string	StartsWith	11
+System.Private.CoreLib	method	string	Substring	166
+System.Private.CoreLib	method	string	ToCharArray	4
+System.Private.CoreLib	method	string	ToLower	20
+System.Private.CoreLib	method	string	ToString	5
+System.Private.CoreLib	method	string	ToUpper	42
+System.Private.CoreLib	method	string	Trim	30
+System.Private.CoreLib	method	string	TrimEnd	2
+System.Private.CoreLib	method	string	TrimStart	4
+System.Private.CoreLib	method	uint	Parse	1
+System.Private.CoreLib	method	uint	ToString	1
+System.Private.CoreLib	method	ulong	Parse	1
+System.Private.CoreLib	method	ulong	ToString	1
+System.Private.CoreLib	new	System.ArgumentException	.ctor	2
+System.Private.CoreLib	new	System.Collections.Concurrent.ConcurrentQueue<T>	.ctor	1
+System.Private.CoreLib	new	System.Collections.Generic.Dictionary<TKey, TValue>	.ctor	82
+System.Private.CoreLib	new	System.Collections.Generic.KeyValuePair<TKey, TValue>	.ctor	4
+System.Private.CoreLib	new	System.Collections.Generic.List<T>	.ctor	354
+System.Private.CoreLib	new	System.Collections.Generic.Queue<T>	.ctor	1
+System.Private.CoreLib	new	System.Collections.ObjectModel.ReadOnlyCollection<T>	.ctor	1
+System.Private.CoreLib	new	System.Exception	.ctor	1
+System.Private.CoreLib	new	System.IO.BinaryReader	.ctor	2
+System.Private.CoreLib	new	System.IO.BinaryWriter	.ctor	1
+System.Private.CoreLib	new	System.IO.FileStream	.ctor	2
+System.Private.CoreLib	new	System.IO.MemoryStream	.ctor	2
+System.Private.CoreLib	new	System.IO.StreamReader	.ctor	1
+System.Private.CoreLib	new	System.IO.StreamWriter	.ctor	1
+System.Private.CoreLib	new	System.InvalidOperationException	.ctor	1
+System.Private.CoreLib	new	System.NotImplementedException	.ctor	131
+System.Private.CoreLib	new	System.NotSupportedException	.ctor	13
+System.Private.CoreLib	new	System.Random	.ctor	4
+System.Private.CoreLib	new	System.Resources.ResourceManager	.ctor	1
+System.Private.CoreLib	new	System.Text.StringBuilder	.ctor	29
+System.Private.CoreLib	new	System.Threading.ManualResetEvent	.ctor	4
+System.Private.CoreLib	new	System.Threading.Thread	.ctor	2
+System.Private.CoreLib	new	System.UnauthorizedAccessException	.ctor	1
+System.Private.CoreLib	new	object	.ctor	11
+System.Private.CoreLib	new	string	.ctor	6
+System.Private.CoreLib	property	System.AppContext	BaseDirectory	1
+System.Private.CoreLib	property	System.Array	Length	105
+System.Private.CoreLib	property	System.Collections.Generic.Dictionary<TKey, TValue>	Count	23
+System.Private.CoreLib	property	System.Collections.Generic.Dictionary<TKey, TValue>	Keys	14
+System.Private.CoreLib	property	System.Collections.Generic.Dictionary<TKey, TValue>	Values	6
+System.Private.CoreLib	property	System.Collections.Generic.Dictionary<TKey, TValue>.Enumerator	Current	58
+System.Private.CoreLib	property	System.Collections.Generic.Dictionary<TKey, TValue>.KeyCollection	Count	1
+System.Private.CoreLib	property	System.Collections.Generic.KeyValuePair<TKey, TValue>	Key	29
+System.Private.CoreLib	property	System.Collections.Generic.KeyValuePair<TKey, TValue>	Value	57
+System.Private.CoreLib	property	System.Collections.Generic.List<T>	Capacity	15
+System.Private.CoreLib	property	System.Collections.Generic.List<T>	Count	783
+System.Private.CoreLib	property	System.Collections.Generic.List<T>.Enumerator	Current	14
+System.Private.CoreLib	property	System.Collections.Generic.Queue<T>	Count	1
+System.Private.CoreLib	property	System.Collections.ObjectModel.ReadOnlyCollection<T>	Count	3
+System.Private.CoreLib	property	System.DateTime	DayOfWeek	2
+System.Private.CoreLib	property	System.DateTime	Now	16
+System.Private.CoreLib	property	System.DateTime	Ticks	2
+System.Private.CoreLib	property	System.DateTime	TimeOfDay	2
+System.Private.CoreLib	property	System.DateTimeOffset	LocalDateTime	1
+System.Private.CoreLib	property	System.Environment	CurrentDirectory	1
+System.Private.CoreLib	property	System.Environment	UserName	1
+System.Private.CoreLib	property	System.Exception	Message	7
+System.Private.CoreLib	property	System.Globalization.CultureInfo	CurrentCulture	6
+System.Private.CoreLib	property	System.Globalization.CultureInfo	CurrentUICulture	1
+System.Private.CoreLib	property	System.Globalization.CultureInfo	DefaultThreadCurrentCulture	1
+System.Private.CoreLib	property	System.Globalization.CultureInfo	DefaultThreadCurrentUICulture	1
+System.Private.CoreLib	property	System.Globalization.CultureInfo	InvariantCulture	16
+System.Private.CoreLib	property	System.Globalization.CultureInfo	Name	4
+System.Private.CoreLib	property	System.Globalization.CultureInfo	TwoLetterISOLanguageName	4
+System.Private.CoreLib	property	System.IAsyncResult	AsyncState	4
+System.Private.CoreLib	property	System.IO.FileStream	Length	4
+System.Private.CoreLib	property	System.IO.FileStream	Position	1
+System.Private.CoreLib	property	System.IO.MemoryStream	Length	1
+System.Private.CoreLib	property	System.IO.MemoryStream	Position	1
+System.Private.CoreLib	property	System.IO.Stream	Length	4
+System.Private.CoreLib	property	System.Nullable<T>	HasValue	13
+System.Private.CoreLib	property	System.Nullable<T>	Value	20
+System.Private.CoreLib	property	System.Text.Encoding	UTF8	6
+System.Private.CoreLib	property	System.Text.Encoding	Unicode	1
+System.Private.CoreLib	property	System.Text.StringBuilder	Length	26
+System.Private.CoreLib	property	System.Threading.Thread	Name	1
+System.Private.CoreLib	property	System.TimeSpan	Days	1
+System.Private.CoreLib	property	System.TimeSpan	Milliseconds	1
+System.Private.CoreLib	property	System.TimeSpan	Seconds	1
+System.Private.CoreLib	property	System.TimeSpan	TotalMilliseconds	2
+System.Private.CoreLib	property	System.TimeSpan	TotalSeconds	4
+System.Private.CoreLib	property	System.Type	Assembly	1
+System.Private.CoreLib	property	System.Type	IsValueType	3
+System.Private.CoreLib	property	string	Length	268
+System.Private.CoreLib	type	System.Action		4
+System.Private.CoreLib	type	System.Action<T>		4
+System.Private.CoreLib	type	System.Activator		3
+System.Private.CoreLib	type	System.AppContext		1
+System.Private.CoreLib	type	System.ArgumentException		2
+System.Private.CoreLib	type	System.Array		12
+System.Private.CoreLib	type	System.AsyncCallback		6
+System.Private.CoreLib	type	System.BitConverter		86
+System.Private.CoreLib	type	System.Collections.Concurrent.ConcurrentQueue<T>		2
+System.Private.CoreLib	type	System.Collections.Generic.Comparer<T>		7
+System.Private.CoreLib	type	System.Collections.Generic.Dictionary<TKey, TValue>		223
+System.Private.CoreLib	type	System.Collections.Generic.Dictionary<TKey, TValue>.Enumerator		29
+System.Private.CoreLib	type	System.Collections.Generic.IEnumerable<T>		1
+System.Private.CoreLib	type	System.Collections.Generic.IList<T>		2
+System.Private.CoreLib	type	System.Collections.Generic.KeyValuePair<TKey, TValue>		29
+System.Private.CoreLib	type	System.Collections.Generic.List<T>		851
+System.Private.CoreLib	type	System.Collections.Generic.List<T>.Enumerator		12
+System.Private.CoreLib	type	System.Collections.Generic.Queue<T>		2
+System.Private.CoreLib	type	System.Collections.ObjectModel.ReadOnlyCollection<T>		4
+System.Private.CoreLib	type	System.ComponentModel.EditorBrowsableState		2
+System.Private.CoreLib	type	System.Convert		12
+System.Private.CoreLib	type	System.DateTime		31
+System.Private.CoreLib	type	System.DateTimeOffset		1
+System.Private.CoreLib	type	System.Environment		10
+System.Private.CoreLib	type	System.Environment.SpecialFolder		1
+System.Private.CoreLib	type	System.EventArgs		14
+System.Private.CoreLib	type	System.EventHandler<TEventArgs>		6
+System.Private.CoreLib	type	System.Exception		44
+System.Private.CoreLib	type	System.Func<TResult>		1
+System.Private.CoreLib	type	System.GC		2
+System.Private.CoreLib	type	System.Globalization.CultureInfo		29
+System.Private.CoreLib	type	System.Globalization.CultureNotFoundException		1
+System.Private.CoreLib	type	System.Globalization.NumberStyles		16
+System.Private.CoreLib	type	System.IAsyncResult		19
+System.Private.CoreLib	type	System.IComparable		2
+System.Private.CoreLib	type	System.IDisposable		53
+System.Private.CoreLib	type	System.IO.BinaryReader		4
+System.Private.CoreLib	type	System.IO.BinaryWriter		2
+System.Private.CoreLib	type	System.IO.Directory		9
+System.Private.CoreLib	type	System.IO.File		6
+System.Private.CoreLib	type	System.IO.FileAccess		10
+System.Private.CoreLib	type	System.IO.FileMode		15
+System.Private.CoreLib	type	System.IO.FileShare		4
+System.Private.CoreLib	type	System.IO.FileStream		5
+System.Private.CoreLib	type	System.IO.MemoryStream		4
+System.Private.CoreLib	type	System.IO.Path		8
+System.Private.CoreLib	type	System.IO.SeekOrigin		1
+System.Private.CoreLib	type	System.IO.Stream		7
+System.Private.CoreLib	type	System.IO.StreamReader		2
+System.Private.CoreLib	type	System.IO.StreamWriter		2
+System.Private.CoreLib	type	System.InvalidOperationException		1
+System.Private.CoreLib	type	System.Math		1042
+System.Private.CoreLib	type	System.NotImplementedException		131
+System.Private.CoreLib	type	System.NotSupportedException		13
+System.Private.CoreLib	type	System.Random		7
+System.Private.CoreLib	type	System.Resources.ResourceManager		4
+System.Private.CoreLib	type	System.Runtime.InteropServices.LayoutKind		9
+System.Private.CoreLib	type	System.StringComparison		35
+System.Private.CoreLib	type	System.Text.Encoding		7
+System.Private.CoreLib	type	System.Text.StringBuilder		57
+System.Private.CoreLib	type	System.Threading.ManualResetEvent		7
+System.Private.CoreLib	type	System.Threading.Tasks.Task		7
+System.Private.CoreLib	type	System.Threading.Tasks.Task<TResult>		8
+System.Private.CoreLib	type	System.Threading.Tasks.TaskCanceledException		1
+System.Private.CoreLib	type	System.Threading.Thread		8
+System.Private.CoreLib	type	System.Threading.ThreadStart		1
+System.Private.CoreLib	type	System.Threading.WaitHandle		2
+System.Private.CoreLib	type	System.TimeSpan		5
+System.Private.CoreLib	type	System.Type		2
+System.Private.CoreLib	type	System.UnauthorizedAccessException		1
+System.Private.CoreLib	type	int		17
+System.Private.CoreLib	type	nint		31
+System.Private.CoreLib	type	object		2
+System.Private.CoreLib	type	string		2
+System.Private.Uri	field	System.Uri	UriSchemeHttp	1
+System.Private.Uri	field	System.Uri	UriSchemeHttps	1
+System.Private.Uri	field	System.UriKind	Absolute	1
+System.Private.Uri	method	System.Uri	EscapeDataString	1
+System.Private.Uri	method	System.Uri	ToString	3
+System.Private.Uri	method	System.Uri	TryCreate	1
+System.Private.Uri	new	System.Uri	.ctor	1
+System.Private.Uri	property	System.Uri	Scheme	2
+System.Private.Uri	type	System.Uri		7
+System.Private.Uri	type	System.UriKind		1
+System.Text.Json	method	System.Text.Json.Nodes.JsonNode	AsArray	2
+System.Text.Json	method	System.Text.Json.Nodes.JsonNode	Parse	3
+System.Text.Json	method	System.Text.Json.Nodes.JsonNode	ToJsonString	2
+System.Text.Json	method	System.Text.Json.Nodes.JsonObject	Remove	1
+System.Text.Json	new	System.Text.Json.JsonSerializerOptions	.ctor	1
+System.Text.Json	new	System.Text.Json.Nodes.JsonObject	.ctor	4
+System.Text.Json	property	System.Text.Json.JsonSerializerOptions	WriteIndented	1
+System.Text.Json	type	System.Text.Json.JsonSerializerOptions		1
+System.Text.Json	type	System.Text.Json.Nodes.JsonNode		12
+System.Text.Json	type	System.Text.Json.Nodes.JsonObject		7
+System.Windows.Forms	event	System.Windows.Forms.Control	MouseDown	1
+System.Windows.Forms	event	System.Windows.Forms.Control	MouseUp	1
+System.Windows.Forms	field	System.Windows.Forms.MouseButtons	Left	2
+System.Windows.Forms	method	System.Windows.Forms.Control	FromHandle	1
+System.Windows.Forms	property	System.Windows.Forms.MouseEventArgs	Button	2
+System.Windows.Forms	property	System.Windows.Forms.MouseEventArgs	X	2
+System.Windows.Forms	property	System.Windows.Forms.MouseEventArgs	Y	2
+System.Windows.Forms	type	System.Windows.Forms.Control		2
+System.Windows.Forms	type	System.Windows.Forms.MouseButtons		2
+System.Windows.Forms	type	System.Windows.Forms.MouseEventArgs		2
