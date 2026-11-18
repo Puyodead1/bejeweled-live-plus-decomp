@@ -1,6 +1,6 @@
 using System;
 using System.IO;
-using System.IO.IsolatedStorage;
+using WP7Compat.Storage;
 using System.Text;
 using SexyFramework.Misc;
 

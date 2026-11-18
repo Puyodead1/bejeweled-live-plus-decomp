@@ -61,8 +61,9 @@ public class SoundEffectMusicInterface : MusicInterface
 		{
 			song = content.Load<Song>(theFileName);
 		}
-		catch (Exception)
+		catch (Exception ex)
 		{
+			Console.Error.WriteLine("[music] failed to load '" + theFileName + "': " + ex.Message);
 			song = null;
 			return false;
 		}

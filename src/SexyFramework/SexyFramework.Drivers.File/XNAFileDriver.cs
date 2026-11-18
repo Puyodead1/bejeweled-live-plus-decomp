@@ -1,5 +1,5 @@
 using System;
-using System.IO.IsolatedStorage;
+using WP7Compat.Storage;
 using Microsoft.Xna.Framework.Content;
 using SexyFramework.Drivers.App;
 

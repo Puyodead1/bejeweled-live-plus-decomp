@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Globalization;
 using BejeweledLivePlus.Localization;
 using Microsoft.Phone.Shell;
@@ -6,8 +7,8 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.GamerServices;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
-using Microsoft.Xna.Framework.Input.Touch;
 using SexyFramework;
+using SexyFramework.Drivers;
 using SexyFramework.Drivers.App;
 using SexyFramework.Misc;
 
@@ -60,6 +61,12 @@ public class GameMain : Game
 
 	private double subTime;
 
+	private GraphicsDeviceManager mGraphics;
+
+	private bool mInWindowResize;
+
+	private Microsoft.Xna.Framework.Point mWindowedSize;
+
 	public GamerServicesComponent GamerService => mGamerService;
 
 	public GameMain()
@@ -67,6 +74,11 @@ public class GameMain : Game
 		base.Content = new WP7ContentManager(base.Services);
 		base.Content.RootDirectory = "Content";
 		base.IsFixedTimeStep = true;
+		// Windows Phone 7 XNA games ran at 30 updates per second; the game's timing is tuned for that.
+		base.TargetElapsedTime = TimeSpan.FromTicks(333333L);
+		base.IsMouseVisible = true;
+		base.Window.Title = "Bejeweled Live+";
+		base.Window.AllowUserResizing = true;
 		theApp = new BejeweledLivePlusApp(this);
 		SexyFramework.GlobalMembers.gSexyApp = theApp;
 		SexyFramework.GlobalMembers.gSexyAppBase = theApp;
@@ -76,6 +88,73 @@ public class GameMain : Game
 		mAppService = PhoneApplicationService.Current;
 		mAppService.Activated += OnServiceActivated;
 		mAppService.Deactivated += OnServiceDeactivated;
+		mGamerService = new GamerServicesComponent(this);
+		// Desktop port: pick a window size that fits the screen, keeping the phone's portrait aspect.
+		mGraphics = (GraphicsDeviceManager)base.Services.GetService(typeof(IGraphicsDeviceManager));
+		DisplayMode displayMode = GraphicsAdapter.DefaultAdapter.CurrentDisplayMode;
+		mWindowedSize = DesktopScreen.GetInitialWindowSize(displayMode.Width, displayMode.Height);
+		DesktopScreen.Update(mWindowedSize.X, mWindowedSize.Y);
+		mGraphics.IsFullScreen = false;
+		mGraphics.HardwareModeSwitch = false;
+		mGraphics.PreferredBackBufferWidth = mWindowedSize.X;
+		mGraphics.PreferredBackBufferHeight = mWindowedSize.Y;
+		base.Window.ClientSizeChanged += OnWindowClientSizeChanged;
+		HookDesktopInput();
+	}
+
+	private void OnWindowClientSizeChanged(object sender, EventArgs e)
+	{
+		if (mInWindowResize)
+		{
+			return;
+		}
+		Rectangle clientBounds = base.Window.ClientBounds;
+		if (clientBounds.Width <= 0 || clientBounds.Height <= 0)
+		{
+			return;
+		}
+		mInWindowResize = true;
+		try
+		{
+			if (!mGraphics.IsFullScreen)
+			{
+				mWindowedSize = new Microsoft.Xna.Framework.Point(clientBounds.Width, clientBounds.Height);
+			}
+			mGraphics.PreferredBackBufferWidth = clientBounds.Width;
+			mGraphics.PreferredBackBufferHeight = clientBounds.Height;
+			mGraphics.ApplyChanges();
+			DesktopScreen.Update(clientBounds.Width, clientBounds.Height);
+		}
+		finally
+		{
+			mInWindowResize = false;
+		}
+	}
+
+	private void ToggleFullScreen()
+	{
+		mInWindowResize = true;
+		try
+		{
+			if (mGraphics.IsFullScreen)
+			{
+				mGraphics.IsFullScreen = false;
+				mGraphics.PreferredBackBufferWidth = mWindowedSize.X;
+				mGraphics.PreferredBackBufferHeight = mWindowedSize.Y;
+			}
+			else
+			{
+				DisplayMode displayMode = GraphicsAdapter.DefaultAdapter.CurrentDisplayMode;
+				mGraphics.IsFullScreen = true;
+				mGraphics.PreferredBackBufferWidth = displayMode.Width;
+				mGraphics.PreferredBackBufferHeight = displayMode.Height;
+			}
+			mGraphics.ApplyChanges();
+		}
+		finally
+		{
+			mInWindowResize = false;
+		}
 	}
 
 	protected override void Initialize()
@@ -164,9 +243,14 @@ public class GameMain : Game
 
 	protected override void Draw(GameTime gameTime)
 	{
+		PresentationParameters presentationParameters = base.GraphicsDevice.PresentationParameters;
+		DesktopScreen.Update(presentationParameters.BackBufferWidth, presentationParameters.BackBufferHeight);
+		base.GraphicsDevice.SetRenderTarget(null);
+		base.GraphicsDevice.Viewport = new Viewport(0, 0, presentationParameters.BackBufferWidth, presentationParameters.BackBufferHeight);
+		base.GraphicsDevice.Clear(Color.Black);
 		if (mIsLoading)
 		{
-			mSpriteBatch.Begin();
+			mSpriteBatch.Begin(SpriteSortMode.Deferred, null, null, null, null, null, DesktopScreen.PhoneToWindowMatrix);
 			mSpriteBatch.Draw(mSplash, new Rectangle(0, 0, 480, 800), Color.White);
 			mSpriteBatch.Draw(mSplashCopyRight, new Rectangle(0, 736, 480, 64), Color.White);
 			mSpriteBatch.End();
@@ -180,6 +264,9 @@ public class GameMain : Game
 				mSplashCopyRight.Dispose();
 				mSplashCopyRight = null;
 			}
+			// The renderer only re-applies its viewport when the render target changes, so start
+			// each frame with the letterboxed phone-screen viewport (the window may have been resized).
+			base.GraphicsDevice.Viewport = new Viewport(DesktopScreen.GameRect);
 			theApp.Draw(0);
 		}
 		base.Draw(gameTime);
@@ -201,7 +288,7 @@ public class GameMain : Game
 		base.OnDeactivated(sender, args);
 	}
 
-	protected override void OnExiting(object sender, EventArgs args)
+	protected override void OnExiting(object sender, ExitingEventArgs args)
 	{
 		if (theApp.IsLoadingCompleted())
 		{
@@ -220,9 +307,74 @@ public class GameMain : Game
 		theApp.OnServiceDeactivated();
 	}
 
+	private struct PointerEvent
+	{
+		public bool Down;
+
+		public int X;
+
+		public int Y;
+	}
+
+	// Desktop port: input arrives as window events and is queued, so clicks or key taps that are
+	// shorter than one 30 Hz game tick are never lost.
+	private readonly Queue<PointerEvent> mPointerEvents = new Queue<PointerEvent>();
+
+	private volatile bool mBackRequested;
+
+	private volatile bool mFullScreenRequested;
+
+	private void HookDesktopInput()
+	{
+		System.Windows.Forms.Control control = System.Windows.Forms.Control.FromHandle(base.Window.Handle);
+		if (control != null)
+		{
+			control.MouseDown += delegate(object sender, System.Windows.Forms.MouseEventArgs e)
+			{
+				if (e.Button == System.Windows.Forms.MouseButtons.Left)
+				{
+					lock (mPointerEvents)
+					{
+						mPointerEvents.Enqueue(new PointerEvent { Down = true, X = e.X, Y = e.Y });
+					}
+				}
+			};
+			control.MouseUp += delegate(object sender, System.Windows.Forms.MouseEventArgs e)
+			{
+				if (e.Button == System.Windows.Forms.MouseButtons.Left)
+				{
+					lock (mPointerEvents)
+					{
+						mPointerEvents.Enqueue(new PointerEvent { Down = false, X = e.X, Y = e.Y });
+					}
+				}
+			};
+		}
+		base.Window.KeyDown += delegate(object sender, InputKeyEventArgs e)
+		{
+			KeyboardState state = Keyboard.GetState();
+			bool flag = state.IsKeyDown(Keys.LeftAlt) || state.IsKeyDown(Keys.RightAlt);
+			if (e.Key == Keys.F11 || (e.Key == Keys.Enter && flag))
+			{
+				mFullScreenRequested = true;
+			}
+			else if (e.Key == Keys.Escape || e.Key == Keys.Back)
+			{
+				mBackRequested = true;
+			}
+		};
+	}
+
 	private void UpdateInput(GameTime gameTime)
 	{
-		bool flag = GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed;
+		if (mFullScreenRequested)
+		{
+			mFullScreenRequested = false;
+			ToggleFullScreen();
+		}
+		// The phone's hardware Back button maps to Escape / Backspace (or a gamepad's Back button).
+		bool flag = GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || mBackRequested;
+		mBackRequested = false;
 		subTime += gameTime.ElapsedGameTime.TotalSeconds;
 		if (flag)
 		{
@@ -244,67 +396,72 @@ public class GameMain : Game
 			}
 		}
 		theApp.GetTouchInputOffset(ref mGameOffsetX, ref mGameOffsetY);
-		TouchCollection state = TouchPanel.GetState();
-		if (!mIsTracking)
+		// Desktop port: the left mouse button acts as the single touch point the game tracks.
+		bool began = false;
+		while (true)
 		{
-			foreach (TouchLocation item in state)
+			PointerEvent ev;
+			lock (mPointerEvents)
 			{
-				if (item.State == TouchLocationState.Pressed)
+				if (mPointerEvents.Count == 0)
 				{
-					mIsTracking = true;
-					mTouchID = item.Id;
-					mTouchX = item.Position.X;
-					mTouchY = item.Position.Y;
-					float num = (mTouchX - (float)mGameOffsetX) * mGameScaleRatio;
-					float num2 = (mTouchY - (float)mGameOffsetY) * mGameScaleRatio;
-					mTouch.SetTouchInfo(new SexyFramework.Misc.Point((int)num, (int)num2), _TouchPhase.TOUCH_BEGAN, DateTime.Now.TimeOfDay.TotalMilliseconds);
-					theApp.TouchBegan(mTouch);
 					break;
 				}
+				ev = mPointerEvents.Dequeue();
 			}
-			return;
-		}
-		TouchLocation touchLocation = default(TouchLocation);
-		bool flag2 = false;
-		foreach (TouchLocation item2 in state)
-		{
-			if (item2.Id == mTouchID)
+			if (ev.Down)
 			{
-				flag2 = true;
-				touchLocation = item2;
+				if (!mIsTracking && IsInsideGame(ev.X, ev.Y))
+				{
+					mIsTracking = true;
+					began = true;
+					SendTouch(ev.X, ev.Y, _TouchPhase.TOUCH_BEGAN);
+				}
 			}
-		}
-		bool flag3 = true;
-		if (flag2)
-		{
-			switch (touchLocation.State)
+			else if (mIsTracking)
 			{
-			case TouchLocationState.Pressed:
-			case TouchLocationState.Moved:
-				flag3 = false;
-				mTouchX = touchLocation.Position.X;
-				mTouchY = touchLocation.Position.Y;
-				break;
-			case TouchLocationState.Released:
-				mTouchX = touchLocation.Position.X;
-				mTouchY = touchLocation.Position.Y;
-				break;
+				mIsTracking = false;
+				began = false;
+				SendTouch(ev.X, ev.Y, _TouchPhase.TOUCH_ENDED);
 			}
 		}
-		if (flag3)
+		if (mIsTracking && !began)
 		{
-			mIsTracking = false;
+			MouseState mouse = Mouse.GetState();
+			SendTouch(mouse.X, mouse.Y, _TouchPhase.TOUCH_MOVED);
 		}
-		float num3 = (mTouchX - (float)mGameOffsetX) * mGameScaleRatio;
-		float num4 = (mTouchY - (float)mGameOffsetY) * mGameScaleRatio;
-		mTouch.SetTouchInfo(new SexyFramework.Misc.Point((int)num3, (int)num4), (!flag3) ? _TouchPhase.TOUCH_MOVED : _TouchPhase.TOUCH_ENDED, DateTime.Now.TimeOfDay.TotalMilliseconds);
-		if (flag3)
+	}
+
+	private void SendTouch(int windowX, int windowY, _TouchPhase phase)
+	{
+		Vector2 vector = DesktopScreen.WindowToPhone(windowX, windowY);
+		if (sDebugInput)
 		{
-			theApp.TouchEnded(mTouch);
+			Console.Error.WriteLine("[input] " + phase.ToString() + " window=(" + windowX + "," + windowY + ") phone=(" + (int)vector.X + "," + (int)vector.Y + ") gameRect=" + DesktopScreen.GameRect.ToString() + " backbuffer=" + DesktopScreen.BackBufferWidth + "x" + DesktopScreen.BackBufferHeight);
 		}
-		else
+		mTouchX = vector.X;
+		mTouchY = vector.Y;
+		float num = (mTouchX - (float)mGameOffsetX) * mGameScaleRatio;
+		float num2 = (mTouchY - (float)mGameOffsetY) * mGameScaleRatio;
+		mTouch.SetTouchInfo(new SexyFramework.Misc.Point((int)num, (int)num2), phase, DateTime.Now.TimeOfDay.TotalMilliseconds);
+		switch (phase)
 		{
+		case _TouchPhase.TOUCH_BEGAN:
+			theApp.TouchBegan(mTouch);
+			break;
+		case _TouchPhase.TOUCH_MOVED:
 			theApp.TouchMoved(mTouch);
+			break;
+		default:
+			theApp.TouchEnded(mTouch);
+			break;
 		}
+	}
+
+	private static readonly bool sDebugInput = Environment.GetEnvironmentVariable("BEJEWELED_DEBUG_INPUT") == "1";
+
+	private static bool IsInsideGame(int x, int y)
+	{
+		return DesktopScreen.GameRect.Contains(x, y);
 	}
 }

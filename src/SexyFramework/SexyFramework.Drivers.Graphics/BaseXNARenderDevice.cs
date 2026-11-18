@@ -116,7 +116,7 @@ public class BaseXNARenderDevice : RenderDevice3D
 	public BaseXNARenderDevice(IGraphicsDriver theDriver)
 	{
 		mDevice = new GraphicsDeviceManager((theDriver as XNAGraphicsDriver).GetMainGame());
-		mDevice.IsFullScreen = true;
+		mDevice.IsFullScreen = false;
 		mDevice.SynchronizeWithVerticalRetrace = false;
 		mGame = (theDriver as XNAGraphicsDriver).GetMainGame();
 		mStateMgr = new BaseXNAStateManager(ref mDevice);
@@ -137,7 +137,7 @@ public class BaseXNARenderDevice : RenderDevice3D
 		mBatchedTriangleBuffer = new VertexPositionColorTexture[mBatchedTriangleSize];
 		mBatchedIndexBuffer = new short[mBatchedTriangleSize * 2];
 		mCurrentContex = null;
-		mDevice.IsFullScreen = true;
+		mDevice.IsFullScreen = false;
 	}
 
 	public void Init()
@@ -213,7 +213,7 @@ public class BaseXNARenderDevice : RenderDevice3D
 			{
 				mDevice.GraphicsDevice.SetRenderTarget(null);
 				mStateMgr.SetProjectionTransform(Matrix.CreateOrthographicOffCenter(0f, 640f, 1066f, 0f, -1000f, 1000f));
-				SetViewport(0, 0, 480, 800, 0f, 1f);
+				SetScreenViewport();
 				mCurrentContex = theContext;
 			}
 			else
@@ -1102,8 +1102,9 @@ public class BaseXNARenderDevice : RenderDevice3D
 		mScreenWidth = num;
 		int num3 = (mDevice.PreferredBackBufferHeight = 1066);
 		mScreenHeight = num3;
-		mDevice.PreferredBackBufferWidth = 480;
-		mDevice.PreferredBackBufferHeight = 800;
+		// Desktop port: windowed, resizable; the game is letterboxed into the back buffer.
+		mDevice.PreferredBackBufferWidth = DesktopScreen.BackBufferWidth;
+		mDevice.PreferredBackBufferHeight = DesktopScreen.BackBufferHeight;
 		mWidth = width;
 		mHeight = height;
 		mDevice.PreferMultiSampling = false;
@@ -1139,10 +1140,24 @@ public class BaseXNARenderDevice : RenderDevice3D
 			num = theImage.mWidth;
 			num2 = theImage.mHeight;
 		}
-		SetViewport(0, 0, 480, 800, 0f, 1f);
+		SetScreenViewport();
 		mStateMgr.SetProjectionTransform(Matrix.CreateOrthographicOffCenter(0f, num, num2, 0f, -1000f, 1000f));
 		mStateMgr.SetViewTransform(Matrix.CreateLookAt(new Vector3(0f, 0f, 300f), Vector3.Zero, Vector3.Up));
 		mStateMgr.SetWorldTransform(Matrix.Identity);
+	}
+
+	/// <summary>Desktop port: the phone screen viewport, letterboxed into the window when drawing to the back buffer.</summary>
+	private void SetScreenViewport()
+	{
+		if (mDevice.GraphicsDevice.GetRenderTargets().Length == 0)
+		{
+			Rectangle gameRect = DesktopScreen.GameRect;
+			SetViewport(gameRect.X, gameRect.Y, gameRect.Width, gameRect.Height, 0f, 1f);
+		}
+		else
+		{
+			SetViewport(0, 0, 480, 800, 0f, 1f);
+		}
 	}
 
 	public override void SetViewport(int theX, int theY, int theWidth, int theHeight, float theMinZ, float theMaxZ)
@@ -1432,7 +1447,7 @@ public class BaseXNARenderDevice : RenderDevice3D
 		{
 			return new RenderTarget2D(mDevice.GraphicsDevice, theWidth, theHeight, mipMap: false, xnaFormat, DepthFormat.None);
 		}
-		return new Texture2D(mDevice.GraphicsDevice, theWidth, theHeight, mipMap: false, xnaFormat);
+		return new Texture2D(mDevice.GraphicsDevice, theWidth, theHeight, mipmap: false, xnaFormat);
 	}
 
 	public Texture2D CreateTexture2DFromData(byte[] data)

@@ -1,0 +1,1102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="IDS_40" xml:space="preserve"><value>{0} Points marqués en mode Mine de diamant ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_41" xml:space="preserve"><value>Pour avoir collectionné {0} artefacts en mode Mine de diamant</value></data>
+  <data name="IDS_42" xml:space="preserve"><value>Collectionnez {0} artefacts en mode Mine de diamant pour gagner un badge {1}</value></data>
+  <data name="IDS_43" xml:space="preserve"><value>{0} Artefacts collectionnés en mode Mine de diamant ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_44" xml:space="preserve"><value>Pour avoir marqué {0} points en mode Papillons</value></data>
+  <data name="IDS_45" xml:space="preserve"><value>Marquez {0} points en mode Papillons pour gagner un badge {1}</value></data>
+  <data name="IDS_46" xml:space="preserve"><value>{0} Points marqués en mode Papillons ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_47" xml:space="preserve"><value>Pour avoir libéré {0} papillons en un mouvement</value></data>
+  <data name="IDS_48" xml:space="preserve"><value>Libérez {0} papillons en un mouvement pour gagner un badge {1}</value></data>
+  <data name="IDS_49" xml:space="preserve"><value>{0} Papillons libérés en un mouvement ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_60" xml:space="preserve"><value>Alignez 6 gemmes pour gagner ce badge</value></data>
+  <data name="IDS_61" xml:space="preserve"><value>Gemme supernova créée</value></data>
+  <data name="IDS_66" xml:space="preserve"><value>Pour avoir obtenu le meilleur score dans tous les jeux secrets</value></data>
+  <data name="IDS_67" xml:space="preserve"><value>Obtenez le meilleur score dans tous les jeux secrets pour gagner ce badge</value></data>
+  <data name="IDS_68" xml:space="preserve"><value>Meilleur score obtenu dans tous les jeux secrets</value></data>
+  <data name="IDS_69" xml:space="preserve"><value>FERMER</value></data>
+  <data name="IDS_51" xml:space="preserve"><value>Terminez le mode Quête pour gagner ce badge</value></data>
+  <data name="IDS_50" xml:space="preserve"><value>Pour avoir terminé le mode Quête</value></data>
+  <data name="IDS_53" xml:space="preserve"><value>Pour avoir assorti deux Hyper cubes</value></data>
+  <data name="IDS_52" xml:space="preserve"><value>Mode Quête terminé</value></data>
+  <data name="IDS_55" xml:space="preserve"><value>Deux Hyper cubes assortis</value></data>
+  <data name="IDS_54" xml:space="preserve"><value>Assortissez deux Hyper cubes pour gagner ce badge</value></data>
+  <data name="IDS_57" xml:space="preserve"><value>Atteignez le niveau {0} en mode Classique pour gagner ce badge</value></data>
+  <data name="IDS_56" xml:space="preserve"><value>Pour avoir atteint le niveau {0} en mode Classique</value></data>
+  <data name="IDS_59" xml:space="preserve"><value>Pour avoir créé une Gemme supernova</value></data>
+  <data name="IDS_58" xml:space="preserve"><value>Niveau {0} atteint en mode Classique</value></data>
+  <data name="IDS_73" xml:space="preserve"><value>QUITTER</value></data>
+  <data name="IDS_72" xml:space="preserve"><value>Vous avez gagné le</value></data>
+  <data name="IDS_71" xml:space="preserve"><value>^FFFFFF^ Badge {0} "{1}"</value></data>
+  <data name="IDS_70" xml:space="preserve"><value>BADGES</value></data>
+  <data name="IDS_75" xml:space="preserve"><value>Reprendre ?</value></data>
+  <data name="IDS_74" xml:space="preserve"><value>Voulez-vous quitter Bejeweled 3 ?</value></data>
+  <data name="IDS_26" xml:space="preserve"><value>Pour avoir obtenu {0} flushes en mode Poker</value></data>
+  <data name="IDS_27" xml:space="preserve"><value>Obtenez {0} flushes en mode Poker pour gagner un badge {1}</value></data>
+  <data name="IDS_24" xml:space="preserve"><value>Marquez {0} points en mode Éclair pour gagner un badge {1}</value></data>
+  <data name="IDS_25" xml:space="preserve"><value>Plus de {0} points marqués en mode Éclair  ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_22" xml:space="preserve"><value>Plus de {0} points marqués au cours d'un Bouquet final en mode Éclair 
+^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_23" xml:space="preserve"><value>Pour avoir marqué {0} points en mode Éclair</value></data>
+  <data name="IDS_20" xml:space="preserve"><value>Pour avoir marqué plus de {0} points au cours d'un Bouquet final en mode Éclair</value></data>
+  <data name="IDS_21" xml:space="preserve"><value>Marquez plus de {0} points au cours d'un Bouquet final en mode Éclair pour gagner un badge {1}</value></data>
+  <data name="IDS_28" xml:space="preserve"><value>{0} Flushes obtenues en mode Poker ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_29" xml:space="preserve"><value>Pour avoir marqué {0} points en mode Poker</value></data>
+  <data name="IDS_15" xml:space="preserve"><value>Détruisez {0} gemmes en un seul mouvement pour gagner un badge {1}</value></data>
+  <data name="IDS_14" xml:space="preserve"><value>Pour avoir détruit {0} gemmes en un seul mouvement</value></data>
+  <data name="IDS_17" xml:space="preserve"><value>Pour avoir marqué {0} points en mode Classique</value></data>
+  <data name="IDS_16" xml:space="preserve"><value>{0} Gemmes détruites en un seul mouvement 
+^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_11" xml:space="preserve"><value>Pour avoir éliminé {0} Hyper cubes</value></data>
+  <data name="IDS_10" xml:space="preserve"><value>{0} Gemmes étoile éliminées 
+^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_13" xml:space="preserve"><value>{0} Hyper cubes éliminés 
+^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_12" xml:space="preserve"><value>Éliminez {0} Hyper cubes pour gagner un badge {1}</value></data>
+  <data name="IDS_19" xml:space="preserve"><value>Partie terminée en mode Classique avec un score supérieur à {0} ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_18" xml:space="preserve"><value>Terminez une partie en mode Classique avec un score supérieur à {0} pour gagner un badge {1}</value></data>
+  <data name="IDS_37" xml:space="preserve"><value>Combo de colonnes x{0} obtenu en mode Blizzard ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_36" xml:space="preserve"><value>Obtenez un Combo de colonnes x{0} en mode Blizzard pour gagner un badge {1}</value></data>
+  <data name="IDS_35" xml:space="preserve"><value>Pour avoir obtenu un Combo de colonnes x{0} en mode Blizzard</value></data>
+  <data name="IDS_34" xml:space="preserve"><value>{0} Points marqués en mode Blizzard 
+^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_33" xml:space="preserve"><value>Marquez {0} points en mode Blizzard pour gagner un badge {1}</value></data>
+  <data name="IDS_32" xml:space="preserve"><value>Pour avoir marqué {0} points en mode Blizzard</value></data>
+  <data name="IDS_31" xml:space="preserve"><value>{0} Points marqués en mode Poker ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_30" xml:space="preserve"><value>Marquez {0} points en mode Poker pour gagner un badge {1}</value></data>
+  <data name="IDS_39" xml:space="preserve"><value>Marquez {0} points en mode Mine de diamant pour gagner un badge {1}</value></data>
+  <data name="IDS_38" xml:space="preserve"><value>Pour avoir marqué {0} points en mode Mine de diamant</value></data>
+  <data name="IDS_84" xml:space="preserve"><value>Vous devez entrer votre nom !</value></data>
+  <data name="IDS_85" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_86" xml:space="preserve"><value>SUPPRIMER L'UTILISATEUR ?</value></data>
+  <data name="IDS_87" xml:space="preserve"><value>Voulez-vous vraiment supprimer l'utilisateur « {0} » ?</value></data>
+  <data name="IDS_83" xml:space="preserve"><value>ENTRER NOM</value></data>
+  <data name="IDS_98" xml:space="preserve"><value>GEMME ÉTOILE</value></data>
+  <data name="IDS_95" xml:space="preserve"><value>PARTIE TERMINÉE</value></data>
+  <data name="IDS_94" xml:space="preserve"><value>TEMPS ÉCOULÉ</value></data>
+  <data name="IDS_96" xml:space="preserve"><value>GEMME EN FEU</value></data>
+  <data name="IDS_411" xml:space="preserve"><value>Flush</value></data>
+  <data name="IDS_410" xml:space="preserve"><value>Carré</value></data>
+  <data name="IDS_413" xml:space="preserve"><value>MÊME NOM</value></data>
+  <data name="IDS_412" xml:space="preserve"><value>Le nom d'utilisateur {0} existe déjà</value></data>
+  <data name="IDS_415" xml:space="preserve"><value> ^FFD0FF^- plus -</value></data>
+  <data name="IDS_414" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_417" xml:space="preserve"><value>QUÊTE TERMINÉE</value></data>
+  <data name="IDS_416" xml:space="preserve"><value> ^FF80FF^- plus -</value></data>
+  <data name="IDS_419" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_418" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_400" xml:space="preserve"><value>^FF5555^Évitez cette main ou tentez votre chance avec la Pièce crâne !</value></data>
+  <data name="IDS_401" xml:space="preserve"><value>Meilleure main</value></data>
+  <data name="IDS_402" xml:space="preserve"><value>Nombre de mains</value></data>
+  <data name="IDS_403" xml:space="preserve"><value>Crânes éliminés</value></data>
+  <data name="IDS_404" xml:space="preserve"><value>Pièces crâne lancées</value></data>
+  <data name="IDS_405" xml:space="preserve"><value>Paire</value></data>
+  <data name="IDS_406" xml:space="preserve"><value>Spectre</value></data>
+  <data name="IDS_407" xml:space="preserve"><value>Double Paire</value></data>
+  <data name="IDS_408" xml:space="preserve"><value>Brelan</value></data>
+  <data name="IDS_409" xml:space="preserve"><value>Full</value></data>
+  <data name="IDS_431" xml:space="preserve"><value>Vous avez été promu au rang de :</value></data>
+  <data name="IDS_437" xml:space="preserve"><value>Papillons</value></data>
+  <data name="IDS_436" xml:space="preserve"><value>Poker</value></data>
+  <data name="IDS_435" xml:space="preserve"><value>Éclair</value></data>
+  <data name="IDS_434" xml:space="preserve"><value>Classique</value></data>
+  <data name="IDS_439" xml:space="preserve"><value>Mine de diamant</value></data>
+  <data name="IDS_438" xml:space="preserve"><value>Blizzard</value></data>
+  <data name="IDS_422" xml:space="preserve"><value>QUÊTES RESTANTES</value></data>
+  <data name="IDS_423" xml:space="preserve"><value>Il vous reste encore {0} quêtes à terminer !</value></data>
+  <data name="IDS_420" xml:space="preserve"><value>Relique déverrouillée !</value></data>
+  <data name="IDS_421" xml:space="preserve"><value>MODE QUÊTE TERMINÉ</value></data>
+  <data name="IDS_426" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_427" xml:space="preserve"><value>Rang : {0}</value></data>
+  <data name="IDS_424" xml:space="preserve"><value>Il vous reste encore {0} quête à terminer !</value></data>
+  <data name="IDS_425" xml:space="preserve"><value>Terminez les quêtes pour restaurer les  reliques perdues de Bejeweled</value></data>
+  <data name="IDS_429" xml:space="preserve"><value>PROMOTION</value></data>
+  <data name="IDS_455" xml:space="preserve"><value>^FF0000^Rouge</value></data>
+  <data name="IDS_454" xml:space="preserve"><value>N/A</value></data>
+  <data name="IDS_457" xml:space="preserve"><value>^00FF00^Verte</value></data>
+  <data name="IDS_456" xml:space="preserve"><value>^FFFFFF^Blanche</value></data>
+  <data name="IDS_451" xml:space="preserve"><value>Gemmes étoile : </value></data>
+  <data name="IDS_450" xml:space="preserve"><value>Gemmes en feu : </value></data>
+  <data name="IDS_453" xml:space="preserve"><value>Couleur de gemme préférée :</value></data>
+  <data name="IDS_452" xml:space="preserve"><value>Hyper cubes : </value></data>
+  <data name="IDS_459" xml:space="preserve"><value>^FF00FF^Violette</value></data>
+  <data name="IDS_458" xml:space="preserve"><value>^FFFF00^Jaune</value></data>
+  <data name="IDS_444" xml:space="preserve"><value>BLIZZARD</value></data>
+  <data name="IDS_445" xml:space="preserve"><value>MINE DE DIAMANT</value></data>
+  <data name="IDS_446" xml:space="preserve"><value>Joueur</value></data>
+  <data name="IDS_447" xml:space="preserve"><value>Points</value></data>
+  <data name="IDS_440" xml:space="preserve"><value>CLASSIQUE</value></data>
+  <data name="IDS_441" xml:space="preserve"><value>ÉCLAIR</value></data>
+  <data name="IDS_442" xml:space="preserve"><value>POKER</value></data>
+  <data name="IDS_443" xml:space="preserve"><value>PAPILLONS</value></data>
+  <data name="IDS_448" xml:space="preserve"><value>{0}.</value></data>
+  <data name="IDS_449" xml:space="preserve"><value>Gemmes assorties : </value></data>
+  <data name="IDS_477" xml:space="preserve"><value>JEUX SECRETS</value></data>
+  <data name="IDS_476" xml:space="preserve"><value>Retour</value></data>
+  <data name="IDS_475" xml:space="preserve"><value>Collectionnez 30 gemmes rouges avant la fin du temps imparti ! Éliminez des gemmes jaunes pour gagner davantage de temps.</value></data>
+  <data name="IDS_474" xml:space="preserve"><value>Stats</value></data>
+  <data name="IDS_473" xml:space="preserve"><value>Badges</value></data>
+  <data name="IDS_472" xml:space="preserve"><value>Meilleurs scores</value></data>
+  <data name="IDS_471" xml:space="preserve"><value> pts </value></data>
+  <data name="IDS_479" xml:space="preserve"><value>+{0} s</value></data>
+  <data name="IDS_478" xml:space="preserve"><value>TEMPS ÉCOULÉ</value></data>
+  <data name="IDS_466" xml:space="preserve"><value>Temps de jeu total :</value></data>
+  <data name="IDS_464" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_465" xml:space="preserve"><value>Meilleur mouvement : </value></data>
+  <data name="IDS_462" xml:space="preserve"><value>Meilleur score Zen : </value></data>
+  <data name="IDS_463" xml:space="preserve"><value>Avancée du mode Quête : </value></data>
+  <data name="IDS_460" xml:space="preserve"><value>^FF9900^Orange</value></data>
+  <data name="IDS_461" xml:space="preserve"><value>^0099FF^Bleue</value></data>
+  <data name="IDS_499" xml:space="preserve"><value>BONUS +{0} SECONDES</value></data>
+  <data name="IDS_498" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_491" xml:space="preserve"><value>HYPER x{0}</value></data>
+  <data name="IDS_490" xml:space="preserve"><value>ÉTOILE x{0}</value></data>
+  <data name="IDS_493" xml:space="preserve"><value>VITESSE</value></data>
+  <data name="IDS_492" xml:space="preserve"><value>TEMPS +{0}:{1:d02}</value></data>
+  <data name="IDS_495" xml:space="preserve"><value>ASSORTIMENTS</value></data>
+  <data name="IDS_494" xml:space="preserve"><value>SPÉCIALES</value></data>
+  <data name="IDS_497" xml:space="preserve"><value>Dernier</value></data>
+  <data name="IDS_496" xml:space="preserve"><value>{0}k</value></data>
+  <data name="IDS_488" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_489" xml:space="preserve"><value>FEU x{0}</value></data>
+  <data name="IDS_480" xml:space="preserve"><value>TEMPS ÉCOULÉ</value></data>
+  <data name="IDS_481" xml:space="preserve"><value>+{0}:{1:d02}</value></data>
+  <data name="IDS_482" xml:space="preserve"><value>Bouquet final</value></data>
+  <data name="IDS_483" xml:space="preserve"><value>Multiplicateur max.</value></data>
+  <data name="IDS_484" xml:space="preserve"><value>Meilleur mouvement</value></data>
+  <data name="IDS_485" xml:space="preserve"><value>Plus longue cascade</value></data>
+  <data name="IDS_486" xml:space="preserve"><value>Temps total</value></data>
+  <data name="IDS_487" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_511" xml:space="preserve"><value>Entrez votre nom.</value></data>
+  <data name="IDS_512" xml:space="preserve"><value>SCORE MAX</value></data>
+  <data name="IDS_513" xml:space="preserve"><value>Options Zen</value></data>
+  <data name="IDS_514" xml:space="preserve"><value>Vous pouvez personnaliser votre expérience Zen, ici !</value></data>
+  <data name="IDS_515" xml:space="preserve"><value>Activer</value></data>
+  <data name="IDS_516" xml:space="preserve"><value>Indicateur visuel</value></data>
+  <data name="IDS_517" xml:space="preserve"><value>Vitesse</value></data>
+  <data name="IDS_518" xml:space="preserve"><value>Volume</value></data>
+  <data name="IDS_519" xml:space="preserve"><value>Son</value></data>
+  <data name="IDS_532" xml:space="preserve"><value>Remplacez la musique du jeu par des bruits blancs ou d'autres environnements audio pour mieux vous détendre et vous concentrer.</value></data>
+  <data name="IDS_533" xml:space="preserve"><value>Différentes affirmations positives sont affichées à l'écran pendant votre partie</value></data>
+  <data name="IDS_530" xml:space="preserve"><value>Battements binauraux</value></data>
+  <data name="IDS_531" xml:space="preserve"><value>L'aide audio et visuelle vous aide à moduler votre rythme cardiaque et vous permet d'entrer dans un état de calme et de relaxation.</value></data>
+  <data name="IDS_536" xml:space="preserve"><value> (Subliminal)</value></data>
+  <data name="IDS_534" xml:space="preserve"><value>Écouteurs nécessaires ! Des fréquences légèrement différentes jouées dans chaque oreille peuvent aider le cerveau à entrer dans différents états.</value></data>
+  <data name="IDS_535" xml:space="preserve"><value>Indicateur visuel ACTIVÉ</value></data>
+  <data name="IDS_538" xml:space="preserve"><value>Bas volume recommandé</value></data>
+  <data name="IDS_539" xml:space="preserve"><value>pour</value></data>
+  <data name="IDS_501" xml:space="preserve"><value>Mode déverrouillé</value></data>
+  <data name="IDS_500" xml:space="preserve"><value>-{0} SECONDES DE PÉNALITÉ</value></data>
+  <data name="IDS_503" xml:space="preserve"><value>Vous avez déverrouillé un nouveau mode :</value></data>
+  <data name="IDS_502" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_505" xml:space="preserve"><value>SÉLECTIONNER UN UTILISATEUR</value></data>
+  <data name="IDS_504" xml:space="preserve"><value>Maintenant disponible sur l'écran de menu du jeu.</value></data>
+  <data name="IDS_508" xml:space="preserve"><value>(Ajouter un nouvel utilisateur)</value></data>
+  <data name="IDS_554" xml:space="preserve"><value> POLAIRE</value></data>
+  <data name="IDS_555" xml:space="preserve"><value> ARCTIQUE</value></data>
+  <data name="IDS_556" xml:space="preserve"><value> BRRR</value></data>
+  <data name="IDS_557" xml:space="preserve"><value> TOTALEMENT GELÉ</value></data>
+  <data name="IDS_550" xml:space="preserve"><value> FROID</value></data>
+  <data name="IDS_551" xml:space="preserve"><value> GIVRÉ</value></data>
+  <data name="IDS_552" xml:space="preserve"><value> GELÉ</value></data>
+  <data name="IDS_553" xml:space="preserve"><value> GLACIAL</value></data>
+  <data name="IDS_558" xml:space="preserve"><value> MAX</value></data>
+  <data name="IDS_559" xml:space="preserve"><value>COMBO{0}</value></data>
+  <data name="IDS_523" xml:space="preserve"><value>Visibilité</value></data>
+  <data name="IDS_522" xml:space="preserve"><value>Mantra</value></data>
+  <data name="IDS_521" xml:space="preserve"><value>Subliminal</value></data>
+  <data name="IDS_520" xml:space="preserve"><value>Volume</value></data>
+  <data name="IDS_527" xml:space="preserve"><value>Modulation respiratoire</value></data>
+  <data name="IDS_526" xml:space="preserve"><value>Volume</value></data>
+  <data name="IDS_525" xml:space="preserve"><value>Fréquence</value></data>
+  <data name="IDS_524" xml:space="preserve"><value>Vitesse</value></data>
+  <data name="IDS_529" xml:space="preserve"><value>Mantras</value></data>
+  <data name="IDS_528" xml:space="preserve"><value>Sons ambiants</value></data>
+  <data name="IDS_576" xml:space="preserve"><value>pour</value></data>
+  <data name="IDS_577" xml:space="preserve"><value>Aléatoire</value></data>
+  <data name="IDS_574" xml:space="preserve"><value>{0} heures</value></data>
+  <data name="IDS_572" xml:space="preserve"><value>{0} seconde</value></data>
+  <data name="IDS_573" xml:space="preserve"><value>{0} minute</value></data>
+  <data name="IDS_570" xml:space="preserve"><value>Orbe de quête</value></data>
+  <data name="IDS_571" xml:space="preserve"><value>Remplissez les quatre orbes de quête pour révéler la relique.</value></data>
+  <data name="IDS_578" xml:space="preserve"><value>Aléatoire</value></data>
+  <data name="IDS_579" xml:space="preserve"><value>Cliquez ici</value></data>
+  <data name="IDS_544" xml:space="preserve"><value>TOUT ÉLIMINÉ</value></data>
+  <data name="IDS_541" xml:space="preserve"><value>NIVEAU {0}</value></data>
+  <data name="IDS_540" xml:space="preserve"><value>les informations de sécurité</value></data>
+  <data name="IDS_542" xml:space="preserve"><value>ÉLIMINÉ !</value></data>
+  <data name="IDS_549" xml:space="preserve"><value> FRAIS</value></data>
+  <data name="IDS_590" xml:space="preserve"><value>Double Paire</value></data>
+  <data name="IDS_591" xml:space="preserve"><value>Brelan</value></data>
+  <data name="IDS_592" xml:space="preserve"><value>Full</value></data>
+  <data name="IDS_593" xml:space="preserve"><value>Carré</value></data>
+  <data name="IDS_594" xml:space="preserve"><value>Flush</value></data>
+  <data name="IDS_595" xml:space="preserve"><value>{0} secondes</value></data>
+  <data name="IDS_596" xml:space="preserve"><value>{0} minutes</value></data>
+  <data name="IDS_597" xml:space="preserve"><value>CRÂNE</value></data>
+  <data name="IDS_566" xml:space="preserve"><value>Novice de Bejeweled ? Essayez le mode Classique</value></data>
+  <data name="IDS_561" xml:space="preserve"><value>MULTIPLICATEUR {0}x</value></data>
+  <data name="IDS_560" xml:space="preserve"><value>{0}x</value></data>
+  <data name="IDS_568" xml:space="preserve"><value>DÉSOSSEUR</value></data>
+  <data name="IDS_589" xml:space="preserve"><value>Spectre</value></data>
+  <data name="IDS_588" xml:space="preserve"><value>Paire</value></data>
+  <data name="IDS_581" xml:space="preserve"><value>Certaines personnes peuvent souffrir de changements d'humeur, de vertiges, de contractions musculaires, d'hallucinations, d'un état de somnolence, d'un manque d'attention ou d'autres troubles physiques lors de l'écoute de battements binauraux depuis un casque. Si vous ressentez un de ces symptômes avec ce mode de jeu, ôtez votre casque IMMÉDIATEMENT, cessez de jouer et consultez votre médecin.</value></data>
+  <data name="IDS_580" xml:space="preserve"><value>INFORMATIONS DE SÉCURITÉ</value></data>
+  <data name="IDS_583" xml:space="preserve"><value>ACTIVER</value></data>
+  <data name="IDS_582" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_585" xml:space="preserve"><value>Papillons</value></data>
+  <data name="IDS_584" xml:space="preserve"><value>Poker</value></data>
+  <data name="IDS_587" xml:space="preserve"><value>Mine de diamant</value></data>
+  <data name="IDS_586" xml:space="preserve"><value>Blizzard</value></data>
+  <data name="IDS_271" xml:space="preserve"><value>Multiplicateur max.</value></data>
+  <data name="IDS_273" xml:space="preserve"><value>Colonnes détruites</value></data>
+  <data name="IDS_272" xml:space="preserve"><value>Meilleur Combo de colonnes</value></data>
+  <data name="IDS_275" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_274" xml:space="preserve"><value>Temps total</value></data>
+  <data name="IDS_277" xml:space="preserve"><value>FEU x{0}</value></data>
+  <data name="IDS_276" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_279" xml:space="preserve"><value>HYPER x{0}</value></data>
+  <data name="IDS_278" xml:space="preserve"><value>ÉTOILE x{0}</value></data>
+  <data name="IDS_260" xml:space="preserve"><value>Éliminez les morceaux de sol pour atteindre la ligne blanche et avancer.</value></data>
+  <data name="IDS_261" xml:space="preserve"><value>Réalisez des assortiments près de l'or, des gemmes ou des artefacts pour gagner des points.</value></data>
+  <data name="IDS_263" xml:space="preserve"><value>Impossible de lire le fichier des meilleurs scores ! Veuillez contacter le service clientèle à l'adresse http://www.popcap.com/support.</value></data>
+  <data name="IDS_264" xml:space="preserve"><value>Impossible de créer le fichier des meilleurs scores ! {0} Veuillez contacter le service clientèle à l'adresse http://www.popcap.com/support.</value></data>
+  <data name="IDS_266" xml:space="preserve"><value>RALENTI</value></data>
+  <data name="IDS_253" xml:space="preserve"><value>Quand un crâne apparaît ,essayez d'éviter les mains qui en sont marquées.</value></data>
+  <data name="IDS_252" xml:space="preserve"><value>Réalisez des mains de poker en assortissant des gemmes.</value></data>
+  <data name="IDS_251" xml:space="preserve"><value>Ne laissez aucun des papillons atteindre l'araignée !</value></data>
+  <data name="IDS_250" xml:space="preserve"><value>Assortissez les papillons avec des gemmes de même couleur pour les libérer.</value></data>
+  <data name="IDS_257" xml:space="preserve"><value>Créez des assortiments verticaux pour détruire les colonnes de glace et gagner des méga bonus.</value></data>
+  <data name="IDS_256" xml:space="preserve"><value>Créez des assortiments pour réduire les colonnes de glace montantes.</value></data>
+  <data name="IDS_255" xml:space="preserve"><value>Marquez le plus de points possible avant que la glace n'atteigne le haut du tableau !</value></data>
+  <data name="IDS_254" xml:space="preserve"><value>Supprimez les crânes en remplissant la jauge Désosseur.  De bonnes mains aident à cela.</value></data>
+  <data name="IDS_259" xml:space="preserve"><value>Réalisez des assortiments juste à côté du sol pour creuser.</value></data>
+  <data name="IDS_258" xml:space="preserve"><value>Éliminez la glace pour remplir la jauge bleue et augmenter votre multiplicateur de score.</value></data>
+  <data name="IDS_243" xml:space="preserve"><value>Marquez le plus de points possible jusqu'à ce qu'il n'y ait plus d'assortiments.</value></data>
+  <data name="IDS_246" xml:space="preserve"><value>Créez un assortiment en L ou en T pour créer une Gemme étoile !</value></data>
+  <data name="IDS_247" xml:space="preserve"><value>Assortissez des Gemmes de temps pour ajouter du temps au compteur.</value></data>
+  <data name="IDS_244" xml:space="preserve"><value>Permutez des gemmes adjacentes pour faire des séries de trois.</value></data>
+  <data name="IDS_245" xml:space="preserve"><value>Assortissez au moins 4 gemmes pour créer des gemmes spéciales.</value></data>
+  <data name="IDS_248" xml:space="preserve"><value>Le temps supplémentaire est ajouté au tour suivant et la valeur des points augmente !</value></data>
+  <data name="IDS_249" xml:space="preserve"><value>Assortissez rapidement pour obtenir un Bonus de vitesse. Allez encore plus vite pour obtenir une Vitesse foudroyante !</value></data>
+  <data name="IDS_235" xml:space="preserve"><value>Statistiques</value></data>
+  <data name="IDS_234" xml:space="preserve"><value>Meilleurs scores :</value></data>
+  <data name="IDS_236" xml:space="preserve"><value>Score final :</value></data>
+  <data name="IDS_231" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_230" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_233" xml:space="preserve"><value>{0}.</value></data>
+  <data name="IDS_232" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_220" xml:space="preserve"><value>Trésor extrait :</value></data>
+  <data name="IDS_221" xml:space="preserve"><value>{0}€</value></data>
+  <data name="IDS_222" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_223" xml:space="preserve"><value>{0}€</value></data>
+  <data name="IDS_217" xml:space="preserve"><value>Artefacts extraits</value></data>
+  <data name="IDS_216" xml:space="preserve"><value>Diamants extraits</value></data>
+  <data name="IDS_215" xml:space="preserve"><value>Or extrait</value></data>
+  <data name="IDS_214" xml:space="preserve"><value>Trésors trouvés :</value></data>
+  <data name="IDS_213" xml:space="preserve"><value>({0})</value></data>
+  <data name="IDS_212" xml:space="preserve"><value>{0}€</value></data>
+  <data name="IDS_211" xml:space="preserve"><value>Aucun trésor</value></data>
+  <data name="IDS_210" xml:space="preserve"><value>{0}€</value></data>
+  <data name="IDS_219" xml:space="preserve"><value>{0}€</value></data>
+  <data name="IDS_218" xml:space="preserve"><value>{0}€</value></data>
+  <data name="IDS_206" xml:space="preserve"><value>Meilleur mouvement</value></data>
+  <data name="IDS_207" xml:space="preserve"><value>Meilleur trésor</value></data>
+  <data name="IDS_204" xml:space="preserve"><value>Profondeur max</value></data>
+  <data name="IDS_205" xml:space="preserve"><value>Temps total</value></data>
+  <data name="IDS_202" xml:space="preserve"><value>ROCHER</value></data>
+  <data name="IDS_203" xml:space="preserve"><value>Assortissez plusieurs gemmes adjacentes à ce bloc pour l'éliminer.</value></data>
+  <data name="IDS_200" xml:space="preserve"><value>ROCHER</value></data>
+  <data name="IDS_201" xml:space="preserve"><value>Assortissez 4 gemmes adjacentes à ce bloc pour l'éliminer.</value></data>
+  <data name="IDS_208" xml:space="preserve"><value>{0} m</value></data>
+  <data name="IDS_209" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_299" xml:space="preserve"><value>Quitter</value></data>
+  <data name="IDS_298" xml:space="preserve"><value>Modes secrets</value></data>
+  <data name="IDS_297" xml:space="preserve"><value>Jouer en Quête</value></data>
+  <data name="IDS_296" xml:space="preserve"><value>Jouer en Zen</value></data>
+  <data name="IDS_295" xml:space="preserve"><value>Lutte sans merci</value></data>
+  <data name="IDS_294" xml:space="preserve"><value>Bonus de temps</value></data>
+  <data name="IDS_293" xml:space="preserve"><value>Jouer en Classique</value></data>
+  <data name="IDS_284" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_282" xml:space="preserve"><value>BASE</value></data>
+  <data name="IDS_283" xml:space="preserve"><value>{0}k</value></data>
+  <data name="IDS_280" xml:space="preserve"><value>COMBO DE COLONNES</value></data>
+  <data name="IDS_281" xml:space="preserve"><value>COLONNES DÉTRUITES</value></data>
+  <data name="IDS_151" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_157" xml:space="preserve"><value>{0} sur {1}</value></data>
+  <data name="IDS_158" xml:space="preserve"><value>COMBO x{0}</value></data>
+  <data name="IDS_159" xml:space="preserve"><value>Papillons libérés</value></data>
+  <data name="IDS_170" xml:space="preserve"><value>MÉGA BONUS +{0} SECONDES</value></data>
+  <data name="IDS_171" xml:space="preserve"><value>BONUS +{0} SECONDES</value></data>
+  <data name="IDS_141" xml:space="preserve"><value>C'EST PARTI !</value></data>
+  <data name="IDS_140" xml:space="preserve"><value>PRÉPAREZ-VOUS</value></data>
+  <data name="IDS_143" xml:space="preserve"><value>CASCADES</value></data>
+  <data name="IDS_142" xml:space="preserve"><value>GEMMES</value></data>
+  <data name="IDS_145" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_144" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_147" xml:space="preserve"><value>PAUSE</value></data>
+  <data name="IDS_146" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_148" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_114" xml:space="preserve"><value>Mouvement illégal</value></data>
+  <data name="IDS_115" xml:space="preserve"><value>Chaque permutation doit créer une ligne d'au moins trois gemmes identiques.</value></data>
+  <data name="IDS_116" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_117" xml:space="preserve"><value>GEMME SUPERNOVA</value></data>
+  <data name="IDS_110" xml:space="preserve"><value>ASSORTIMENT VERTICAL</value></data>
+  <data name="IDS_112" xml:space="preserve"><value>ROCHES SOMBRES</value></data>
+  <data name="IDS_118" xml:space="preserve"><value>Créée en assortissant au moins 6 gemmes,cette puissante gemme explose avec la force d'un million de soleils quand elle est assortie.</value></data>
+  <data name="IDS_119" xml:space="preserve"><value>GEMME EN FEU</value></data>
+  <data name="IDS_163" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_162" xml:space="preserve"><value>Temps total</value></data>
+  <data name="IDS_161" xml:space="preserve"><value>Combo papillons</value></data>
+  <data name="IDS_160" xml:space="preserve"><value>Meilleur mouvement</value></data>
+  <data name="IDS_167" xml:space="preserve"><value>Plus longue cascade</value></data>
+  <data name="IDS_166" xml:space="preserve"><value>Meilleur mouvement</value></data>
+  <data name="IDS_165" xml:space="preserve"><value>Niveau atteint</value></data>
+  <data name="IDS_164" xml:space="preserve"><value>PLUS DE
+DÉPLACEMENTS</value></data>
+  <data name="IDS_169" xml:space="preserve"><value>{0}:{1:d02}</value></data>
+  <data name="IDS_168" xml:space="preserve"><value>Temps total</value></data>
+  <data name="IDS_136" xml:space="preserve"><value>Assortissez cette gemme pour ajouter {0} secondes au chrono !</value></data>
+  <data name="IDS_137" xml:space="preserve"><value>GEMME BOMBE</value></data>
+  <data name="IDS_134" xml:space="preserve"><value>Assortissez les papillons avec des gemmes de même couleur pour les libérer.</value></data>
+  <data name="IDS_135" xml:space="preserve"><value>GEMME DE TEMPS</value></data>
+  <data name="IDS_132" xml:space="preserve"><value>Éliminez cette gemme pour obtenir la pièce qu'elle renferme ! Économisez de l'argent pour acheter des Boosts !</value></data>
+  <data name="IDS_133" xml:space="preserve"><value>PAPILLONS</value></data>
+  <data name="IDS_130" xml:space="preserve"><value>Cliquez pour mélanger toutes les gemmes du tableau.</value></data>
+  <data name="IDS_131" xml:space="preserve"><value>PIÈCE</value></data>
+  <data name="IDS_138" xml:space="preserve"><value>Assortissez cette gemme avant que le compteur n'atteigne zéro !</value></data>
+  <data name="IDS_139" xml:space="preserve"><value>NIVEAU
+TERMINÉ</value></data>
+  <data name="IDS_104" xml:space="preserve"><value>GEMME MULTIPLICATEUR</value></data>
+  <data name="IDS_106" xml:space="preserve"><value>PIÈCE</value></data>
+  <data name="IDS_100" xml:space="preserve"><value>HYPER CUBE</value></data>
+  <data name="IDS_102" xml:space="preserve"><value>GEMME SUPERNOVA</value></data>
+  <data name="IDS_108" xml:space="preserve"><value>BONUS DE TEMPS</value></data>
+  <data name="IDS_127" xml:space="preserve"><value>DÉTONATEUR</value></data>
+  <data name="IDS_126" xml:space="preserve"><value>Tombe au hasard sur votre tableau. Assortissez-la pour augmenter votre multiplicateur de score de 1 !</value></data>
+  <data name="IDS_125" xml:space="preserve"><value>GEMME MULTIPLICATEUR</value></data>
+  <data name="IDS_124" xml:space="preserve"><value>Créé en réalisant un assortiment de 5 gemmes. Détruit toutes les gemmes de la même couleur sur le tableau.</value></data>
+  <data name="IDS_123" xml:space="preserve"><value>HYPER CUBE</value></data>
+  <data name="IDS_122" xml:space="preserve"><value>Créée en réalisant deux assortiments croisés. Assortissez-la pour lancer des éclairs dans 4 directions !</value></data>
+  <data name="IDS_121" xml:space="preserve"><value>GEMME ÉTOILE</value></data>
+  <data name="IDS_120" xml:space="preserve"><value>Créée en formant un assortiment de 4 gemmes de la même couleur. Explose quand elle est assortie !</value></data>
+  <data name="IDS_129" xml:space="preserve"><value>MÉLANGEUR</value></data>
+  <data name="IDS_128" xml:space="preserve"><value>Cliquez pour faire exploser toutes les gemmes spéciales du tableau.</value></data>
+  <data name="IDS_198" xml:space="preserve"><value>ROCHES SOMBRES</value></data>
+  <data name="IDS_199" xml:space="preserve"><value>Ce bloc ne peut être détruit qu'en faisant exploser des gemmes spéciales.</value></data>
+  <data name="IDS_194" xml:space="preserve"><value>ROCHES</value></data>
+  <data name="IDS_195" xml:space="preserve"><value>Assortissez 2 gemmes adjacentes à ce bloc pour l'éliminer.</value></data>
+  <data name="IDS_196" xml:space="preserve"><value>PIERRES</value></data>
+  <data name="IDS_197" xml:space="preserve"><value>Assortissez 3 gemmes adjacentes à ce bloc pour l'éliminer.</value></data>
+  <data name="IDS_190" xml:space="preserve"><value>HYPER CUBE</value></data>
+  <data name="IDS_191" xml:space="preserve"><value>Découvrez cet Hyper cube enseveli pour l'utiliser.</value></data>
+  <data name="IDS_192" xml:space="preserve"><value>TERRE</value></data>
+  <data name="IDS_193" xml:space="preserve"><value>Assortissez une gemme adjacente à ce bloc pour l'éliminer.</value></data>
+  <data name="IDS_189" xml:space="preserve"><value>Extrayez des diamants pour marquer des points.</value></data>
+  <data name="IDS_188" xml:space="preserve"><value>DIAMANTS</value></data>
+  <data name="IDS_185" xml:space="preserve"><value>Découvrez cet objet pour des points bonus.</value></data>
+  <data name="IDS_184" xml:space="preserve"><value>ARTEFACT</value></data>
+  <data name="IDS_187" xml:space="preserve"><value>Extrayez de l'or pour marquer des points.</value></data>
+  <data name="IDS_186" xml:space="preserve"><value>OR</value></data>
+  <data name="IDS_370" xml:space="preserve"><value>Atteignez le niveau {0} du ^{1}^mode Classique^oldclr^ pour déverrouiller</value></data>
+  <data name="IDS_371" xml:space="preserve"><value>Libérez les papillons colorés</value></data>
+  <data name="IDS_372" xml:space="preserve"><value>Atteignez le niveau {0} du ^{1}^mode Zen^oldclr^ pour déverrouiller</value></data>
+  <data name="IDS_373" xml:space="preserve"><value>Empêchez les colonnes de glace de monter</value></data>
+  <data name="IDS_374" xml:space="preserve"><value>Marquez {0} points en ^{1}^mode Éclair^oldclr^ pour déverrouiller</value></data>
+  <data name="IDS_375" xml:space="preserve"><value>Creusez profondément pour extraire le trésor enseveli</value></data>
+  <data name="IDS_376" xml:space="preserve"><value>Révélez la première relique du ^{0}^mode Quête^oldclr^ pour déverrouiller</value></data>
+  <data name="IDS_377" xml:space="preserve"><value>Il vous faut : {0}</value></data>
+  <data name="IDS_378" xml:space="preserve"><value>+{0}</value></data>
+  <data name="IDS_379" xml:space="preserve"><value>+{0}</value></data>
+  <data name="IDS_352" xml:space="preserve"><value>JEU SECRET</value></data>
+  <data name="IDS_365" xml:space="preserve"><value>Jouez au jeu original sans limite de temps</value></data>
+  <data name="IDS_367" xml:space="preserve"><value>Collectionnez les Gemmes de temps pour gagner des tours bonus</value></data>
+  <data name="IDS_366" xml:space="preserve"><value>Détendez votre corps et votre esprit avec ce jeu sans fin</value></data>
+  <data name="IDS_369" xml:space="preserve"><value>Assortissez des gemmes pour réaliser votre meilleur main</value></data>
+  <data name="IDS_368" xml:space="preserve"><value>Résolvez 40 minijeux de casse-tête différents</value></data>
+  <data name="IDS_306" xml:space="preserve"><value>Détruisez 200 gemmes en 1 minute</value></data>
+  <data name="IDS_305" xml:space="preserve"><value>Entrez votre nom :</value></data>
+  <data name="IDS_303" xml:space="preserve"><value>BIENVENUE !</value></data>
+  <data name="IDS_301" xml:space="preserve"><value>Mouvements restants : {0}</value></data>
+  <data name="IDS_300" xml:space="preserve"><value>Menu</value></data>
+  <data name="IDS_398" xml:space="preserve"><value>Une main contenant quatre cartes similaires.</value></data>
+  <data name="IDS_399" xml:space="preserve"><value>Une main dans laquelle les cinq cartes sont similaires.</value></data>
+  <data name="IDS_396" xml:space="preserve"><value>Une main contenant trois cartes similaires.</value></data>
+  <data name="IDS_397" xml:space="preserve"><value>Une main contenant un ensemble de deux cartes similaires et un ensemble de trois cartes similaires.</value></data>
+  <data name="IDS_394" xml:space="preserve"><value>Une main ne contenant aucune carte similaire.</value></data>
+  <data name="IDS_395" xml:space="preserve"><value>Une main contenant deux paires de cartes similaires.</value></data>
+  <data name="IDS_392" xml:space="preserve"><value>FLUSH</value></data>
+  <data name="IDS_393" xml:space="preserve"><value>Une main contenant deux cartes similaires.</value></data>
+  <data name="IDS_390" xml:space="preserve"><value>FULL</value></data>
+  <data name="IDS_391" xml:space="preserve"><value>CARRÉ</value></data>
+  <data name="IDS_389" xml:space="preserve"><value>BRELAN</value></data>
+  <data name="IDS_388" xml:space="preserve"><value>DOUBLE PAIRE</value></data>
+  <data name="IDS_387" xml:space="preserve"><value>SPECTRE</value></data>
+  <data name="IDS_386" xml:space="preserve"><value>PAIRE</value></data>
+  <data name="IDS_385" xml:space="preserve"><value>Aucun score</value></data>
+  <data name="IDS_384" xml:space="preserve"><value>SÉCURITÉ !</value></data>
+  <data name="IDS_5" xml:space="preserve"><value>Pour avoir éliminé {0} Gemmes en feu</value></data>
+  <data name="IDS_6" xml:space="preserve"><value>Éliminez {0} Gemmes en feu pour gagner un badge {1}</value></data>
+  <data name="IDS_7" xml:space="preserve"><value>{0} Gemmes en feu éliminées ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_0" xml:space="preserve"><value>  ({0}/{1})</value></data>
+  <data name="IDS_8" xml:space="preserve"><value>Pour avoir éliminé {0} Gemmes étoile</value></data>
+  <data name="IDS_9" xml:space="preserve"><value>Éliminez {0} Gemmes étoile pour gagner un badge {1}</value></data>
+  <data name="Legal" xml:space="preserve"><value>legal-fr-fr</value></data>
+  <data name="IDS_100000" xml:space="preserve"><value> </value></data>
+  <data name="IDS_4000" xml:space="preserve"><value>Équipe WP7</value></data>
+  <data name="IDS_4001" xml:space="preserve"><value>Producteur exécutif</value></data>
+  <data name="IDS_4002" xml:space="preserve"><value>D. Cicurel</value></data>
+  <data name="IDS_4003" xml:space="preserve"><value>Production</value></data>
+  <data name="IDS_4004" xml:space="preserve"><value>D. Chen</value></data>
+  <data name="IDS_4005" xml:space="preserve"><value>Programming</value></data>
+  <data name="IDS_4006" xml:space="preserve"><value>Y. Liu,X. Yin,L. Ran,C. Wang,C. Liu</value></data>
+  <data name="IDS_4007" xml:space="preserve"><value>Art</value></data>
+  <data name="IDS_4008" xml:space="preserve"><value>M. Xu</value></data>
+  <data name="IDS_4009" xml:space="preserve"><value>Quality Assurance</value></data>
+  <data name="IDS_4022" xml:space="preserve"><value>Monarque Bronze</value></data>
+  <data name="IDS_4023" xml:space="preserve"><value>Monarque Platine</value></data>
+  <data name="IDS_4020" xml:space="preserve"><value>Haute tension Bronze</value></data>
+  <data name="IDS_4021" xml:space="preserve"><value>Haute tension Platine</value></data>
+  <data name="IDS_4026" xml:space="preserve"><value>Chromatique</value></data>
+  <data name="IDS_4027" xml:space="preserve"><value>Stellaire</value></data>
+  <data name="IDS_4024" xml:space="preserve"><value>Gisement Bronze</value></data>
+  <data name="IDS_4025" xml:space="preserve"><value>Gisement Platine</value></data>
+  <data name="IDS_4028" xml:space="preserve"><value>Dynamite</value></data>
+  <data name="IDS_4029" xml:space="preserve"><value>Superstar</value></data>
+  <data name="IDS_4011" xml:space="preserve"><value>SUCCÈS</value></data>
+  <data name="IDS_4010" xml:space="preserve"><value>Y. Feng</value></data>
+  <data name="IDS_4013" xml:space="preserve"><value>Joaillier Or</value></data>
+  <data name="IDS_4012" xml:space="preserve"><value>Grand seigneur</value></data>
+  <data name="IDS_4015" xml:space="preserve"><value>Mine Platine</value></data>
+  <data name="IDS_4014" xml:space="preserve"><value>Mine Bronze</value></data>
+  <data name="IDS_4017" xml:space="preserve"><value>Chercheur de reliques Platine</value></data>
+  <data name="IDS_4016" xml:space="preserve"><value>Chercheur de reliques Bronze</value></data>
+  <data name="IDS_4019" xml:space="preserve"><value>Frénésie finale Platine</value></data>
+  <data name="IDS_4018" xml:space="preserve"><value>Frénésie finale Bronze</value></data>
+  <data name="IDS_4044" xml:space="preserve"><value>Gagnez le succès Gisement de bronze</value></data>
+  <data name="IDS_4045" xml:space="preserve"><value>Gagnez le succès Gisement de platine</value></data>
+  <data name="IDS_4046" xml:space="preserve"><value>Gagnez le succès Chromatique</value></data>
+  <data name="IDS_4047" xml:space="preserve"><value>Gagnez le succès Stellaire</value></data>
+  <data name="IDS_4040" xml:space="preserve"><value>Gagnez le succès Haute tension de bronze</value></data>
+  <data name="IDS_4041" xml:space="preserve"><value>Gagnez le succès Haute tension de platine</value></data>
+  <data name="IDS_4042" xml:space="preserve"><value>Gagnez le succès Monarque de bronze</value></data>
+  <data name="IDS_4043" xml:space="preserve"><value>Gagnez le succès Monarque de platine</value></data>
+  <data name="IDS_4048" xml:space="preserve"><value>Gagnez le succès Dynamite</value></data>
+  <data name="IDS_4049" xml:space="preserve"><value>Gagnez le succès Superstar</value></data>
+  <data name="IDS_4033" xml:space="preserve"><value>Gagnez le succès Joaillier d'or</value></data>
+  <data name="IDS_4032" xml:space="preserve"><value>Gagnez le succès Grand seigneur</value></data>
+  <data name="IDS_4031" xml:space="preserve"><value>Série fortunée</value></data>
+  <data name="IDS_4030" xml:space="preserve"><value>Réaction en chaîne</value></data>
+  <data name="IDS_4037" xml:space="preserve"><value>Gagnez le succès Chercheur de reliques de platine</value></data>
+  <data name="IDS_4036" xml:space="preserve"><value>Gagnez le succès Chercheur de reliques de bronze</value></data>
+  <data name="IDS_4035" xml:space="preserve"><value>Gagnez le succès Mine de platine</value></data>
+  <data name="IDS_4034" xml:space="preserve"><value>Gagnez le succès Mine de bronze</value></data>
+  <data name="IDS_4039" xml:space="preserve"><value>Gagnez le succès Frénésie finale de platine</value></data>
+  <data name="IDS_4038" xml:space="preserve"><value>Gagnez le succès Frénésie finale de bronze</value></data>
+  <data name="IDS_4066" xml:space="preserve"><value>Faites exploser 7 gemmes spéciales en un seul mouvement</value></data>
+  <data name="IDS_4067" xml:space="preserve"><value>Terminez 3 parties d'affilée avec un score de plus de 250 000 points</value></data>
+  <data name="IDS_4064" xml:space="preserve"><value>Détruisez 60 gemmes en un seul mouvement</value></data>
+  <data name="IDS_4065" xml:space="preserve"><value>Alignez 6 gemmes</value></data>
+  <data name="IDS_4062" xml:space="preserve"><value>Éliminez 400 Hyper cubes</value></data>
+  <data name="IDS_4063" xml:space="preserve"><value>Éliminez 400 gemmes étoile</value></data>
+  <data name="IDS_4060" xml:space="preserve"><value>Récupérez 4 papillons en un seul mouvement dans Papillons</value></data>
+  <data name="IDS_4061" xml:space="preserve"><value>Récupérez 10 papillons en un seul mouvement dans Papillons</value></data>
+  <data name="IDS_4068" xml:space="preserve"><value>Obtenez plus de 20 000 points lors d'un Bouquet final en mode Éclair</value></data>
+  <data name="IDS_4069" xml:space="preserve"><value>Obtenez plus de 60 000 points lors d'un Bouquet final en mode Éclair</value></data>
+  <data name="IDS_4055" xml:space="preserve"><value>Obtenez 750 000 points en mode Mine de diamant</value></data>
+  <data name="IDS_4054" xml:space="preserve"><value>Obtenez 100 000 points en mode Mine de diamant</value></data>
+  <data name="IDS_4057" xml:space="preserve"><value>Récupérez 15 artefacts en mode Mine de diamant</value></data>
+  <data name="IDS_4056" xml:space="preserve"><value>Récupérez 8 artefacts en mode Mine de diamant</value></data>
+  <data name="IDS_4051" xml:space="preserve"><value>Gagnez le succès Série fortunée</value></data>
+  <data name="IDS_4050" xml:space="preserve"><value>Gagnez le succès Réaction en chaîne</value></data>
+  <data name="IDS_4053" xml:space="preserve"><value>Obtenez 300 000 points en mode Classique</value></data>
+  <data name="IDS_4052" xml:space="preserve"><value>Atteignez le niveau 10 en mode Classique</value></data>
+  <data name="IDS_4059" xml:space="preserve"><value>Obtenez 750 000 points dans Papillons</value></data>
+  <data name="IDS_4058" xml:space="preserve"><value>Obtenez 300 000 points dans Papillons</value></data>
+  <data name="IDS_4071" xml:space="preserve"><value>Obtenez 750 000 points en mode Éclair</value></data>
+  <data name="IDS_4070" xml:space="preserve"><value>Obtenez 100 000 points en mode Éclair</value></data>
+  <data name="IDS_4901" xml:space="preserve"><value>Connexion au Xbox LIVE impossible. Vérifiez votre connexion.</value></data>
+  <data name="IDS_4900" xml:space="preserve"><value>Erreur</value></data>
+  <data name="IDS_6002" xml:space="preserve"><value /></data>
+  <data name="IDS_6000" xml:space="preserve"><value>Développement</value></data>
+  <data name="IDS_6001" xml:space="preserve"><value>Thomas Valmorin,Kenneth Holm,George Applegate,Tests localisation EA,AQ EA Inde</value></data>
+  <data name="IDS_5001" xml:space="preserve"><value>Voulez-vous vraiment quitter le jeu ?</value></data>
+  <data name="IDS_5000" xml:space="preserve"><value>QUITTER LE JEU ?</value></data>
+  <data name="IDS_5002" xml:space="preserve"><value>QUITER LA PARTIE</value></data>
+  <data name="IDS_7710" xml:space="preserve"><value>Voulez-vous couper votre musique pour celle du jeu ?</value></data>
+  <data name="IDS_7704" xml:space="preserve"><value>Une mise à jour est disponible ! Cette mise à jour est nécessaire pour se connecter à Xbox LIVE. Mettre à jour maintenant ?</value></data>
+  <data name="IDS_7701" xml:space="preserve"><value>oui</value></data>
+  <data name="IDS_7702" xml:space="preserve"><value>non</value></data>
+  <data name="IDS_7703" xml:space="preserve"><value>Mise à jour du titre disponible</value></data>
+  <data name="IDS_7791" xml:space="preserve"><value>Absolu</value></data>
+  <data name="IDS_7789" xml:space="preserve"><value>Récent</value></data>
+  <data name="IDS_3799" xml:space="preserve"><value>Vous souhaitez aller au menu principal ? Votre partie n'est pas sauvegardée sur la version d'essai.</value></data>
+  <data name="IDS_3798" xml:space="preserve"><value>Vous pouvez seulement atteindre le niveau 4 dans la version d'essai. Déverouillez le jeu complet pour profiter à fond de l'experience.</value></data>
+  <data name="IDS_3791" xml:space="preserve"><value>ACCÉDER AU MENU PRINCIPAL</value></data>
+  <data name="IDS_3790" xml:space="preserve"><value>Souhaitez-vous accéder au menu principal ? Votre partie sera sauvegardée.</value></data>
+  <data name="IDS_3793" xml:space="preserve"><value>Vous ne pouvez pas jouer ce mode dans la version d'essai. Souhaitez-vous acheter le jeu complet ?</value></data>
+  <data name="IDS_3792" xml:space="preserve"><value>Vous ne pouvez pas continuer avec la version d'évaluation. Souhaitez-vous acheter le jeu complet ?</value></data>
+  <data name="IDS_3795" xml:space="preserve"><value>ACHETER LE JEU COMPLET</value></data>
+  <data name="IDS_3794" xml:space="preserve"><value>Vous ne pouvez pas parcourir les succès dans la version d'évaluation. Souhaitez-vous acheter le jeu complet ?</value></data>
+  <data name="IDS_3797" xml:space="preserve"><value>Dans la version d'essai, vous pouvez seulement atteindre un maximum de    {0} points. Débloquez la version complète pour vivre une expérience de jeu optimale.</value></data>
+  <data name="IDS_3796" xml:space="preserve"><value>Fin de la version d'évaluation.</value></data>
+  <data name="IDS_3789" xml:space="preserve"><value>ATTENTION</value></data>
+  <data name="IDS_3531" xml:space="preserve"><value>Si vous ne souhaitez plus envoyer des informations de jeu anonymes à PopCap,décochez la case et nous désactiverons la transmission de ce type d'informations.</value></data>
+  <data name="IDS_3530" xml:space="preserve"><value>PARTAGE UTILISATEUR</value></data>
+  <data name="IDS_3533" xml:space="preserve"><value>http://tos.ea.com/legalapp/mobileeula/FR/fr/OTHER</value></data>
+  <data name="IDS_3532" xml:space="preserve"><value>Si vous souhaitez envoyer des informations de jeu anonymes à PopCap,cochez la case et nous activerons la transmission de ce type d'informations.</value></data>
+  <data name="IDS_3535" xml:space="preserve"><value>http://tos.ea.com/legalapp/WEBTERMS/FR/fr/PC/</value></data>
+  <data name="IDS_3534" xml:space="preserve"><value>http://tos.ea.com/legalapp/WEBPRIVACY/FR/fr/PC/</value></data>
+  <data name="IDS_3537" xml:space="preserve"><value /></data>
+  <data name="IDS_3536" xml:space="preserve"><value /></data>
+  <data name="IDS_3539" xml:space="preserve"><value>Pour avoir terminé 3 parties d'affilée avec un score de plus de  {0} points</value></data>
+  <data name="IDS_3538" xml:space="preserve"><value>De nouveaux badges sont en cours de conception</value></data>
+  <data name="IDS_3520" xml:space="preserve"><value>Vitesse</value></data>
+  <data name="IDS_3521" xml:space="preserve"><value>À PROPOS</value></data>
+  <data name="IDS_3522" xml:space="preserve"><value>À PROPOS</value></data>
+  <data name="IDS_3523" xml:space="preserve"><value>© 2013 Electronic Arts Inc. Bejeweled et PopCap sont des marques commerciales d'Electronic Arts Inc.</value></data>
+  <data name="IDS_3524" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3525" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="IDS_3526" xml:space="preserve"><value /></data>
+  <data name="IDS_3527" xml:space="preserve"><value>CONTRAT DE LICENCE</value></data>
+  <data name="IDS_3528" xml:space="preserve"><value>CONDITIONS D'UTILISATION</value></data>
+  <data name="IDS_3529" xml:space="preserve"><value>CHARTE DE CONFIDENTIALITÉ</value></data>
+  <data name="IDS_3510" xml:space="preserve"><value>Bleue</value></data>
+  <data name="IDS_3517" xml:space="preserve"><value>Visibilité</value></data>
+  <data name="IDS_3519" xml:space="preserve"><value>Visibilité</value></data>
+  <data name="IDS_3518" xml:space="preserve"><value>Vitesse</value></data>
+  <data name="IDS_3502" xml:space="preserve"><value>Temps de jeu total :</value></data>
+  <data name="IDS_3503" xml:space="preserve"><value>N/A</value></data>
+  <data name="IDS_3500" xml:space="preserve"><value>Couleur de gemme préférée :</value></data>
+  <data name="IDS_3501" xml:space="preserve"><value>Meilleur mouvement : </value></data>
+  <data name="IDS_3506" xml:space="preserve"><value>Verte</value></data>
+  <data name="IDS_3507" xml:space="preserve"><value>Jaune</value></data>
+  <data name="IDS_3504" xml:space="preserve"><value>Rouge</value></data>
+  <data name="IDS_3505" xml:space="preserve"><value>Blanche</value></data>
+  <data name="IDS_3508" xml:space="preserve"><value>Violette</value></data>
+  <data name="IDS_3509" xml:space="preserve"><value>Orange</value></data>
+  <data name="IDS_3575" xml:space="preserve"><value>MODIFIER JOUEUR</value></data>
+  <data name="IDS_3574" xml:space="preserve"><value>Entrez votre nom et sélectionnez une photo pour créer un nouveau joueur</value></data>
+  <data name="IDS_3577" xml:space="preserve"><value>Tapez par-dessus votre nom pour le modifier ou changez votre photo en en sélectionnant une autre</value></data>
+  <data name="IDS_3576" xml:space="preserve"><value>SAUVEGARDER</value></data>
+  <data name="IDS_3571" xml:space="preserve"><value>ANNULER</value></data>
+  <data name="IDS_3570" xml:space="preserve"><value>© 2013 Electronic Arts Inc. Bejeweled et PopCap sont des marques commerciales d'Electronic Arts Inc.</value></data>
+  <data name="IDS_3573" xml:space="preserve"><value>CONTINUER</value></data>
+  <data name="IDS_3572" xml:space="preserve"><value>Joueur</value></data>
+  <data name="IDS_3579" xml:space="preserve"><value>COMMENT JOUER</value></data>
+  <data name="IDS_3578" xml:space="preserve"><value>SCORE FINAL :</value></data>
+  <data name="IDS_3564" xml:space="preserve"><value>Spectaculaire</value></data>
+  <data name="IDS_3565" xml:space="preserve"><value>Extraordinaire</value></data>
+  <data name="IDS_3566" xml:space="preserve"><value>Incroyable</value></data>
+  <data name="IDS_3567" xml:space="preserve"><value>Vitesse foudroyante</value></data>
+  <data name="IDS_3560" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_3561" xml:space="preserve"><value>Bien</value></data>
+  <data name="IDS_3562" xml:space="preserve"><value>Excellent</value></data>
+  <data name="IDS_3563" xml:space="preserve"><value>Super</value></data>
+  <data name="IDS_3568" xml:space="preserve"><value>MENU</value></data>
+  <data name="IDS_3569" xml:space="preserve"><value>{0}</value></data>
+  <data name="IDS_3557" xml:space="preserve"><value>Marquez le plus de points possible jusqu'à ce qu'il n'y ait plus d'assortiments.</value></data>
+  <data name="IDS_3556" xml:space="preserve"><value>Détendez votre corps et votre esprit avec ce mode sans fin.</value></data>
+  <data name="IDS_3555" xml:space="preserve"><value>Marquez le plus de points possible avant la fin du temps imparti.</value></data>
+  <data name="IDS_3554" xml:space="preserve"><value>Marquez le plus de points possible jusqu'à ce qu'il n'y ait plus d'assortiments.</value></data>
+  <data name="IDS_3553" xml:space="preserve"><value>Élite</value></data>
+  <data name="IDS_3552" xml:space="preserve"><value>Balayer pour d'autres succès</value></data>
+  <data name="IDS_3551" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_3550" xml:space="preserve"><value>Un million de gemmes collectionnées</value></data>
+  <data name="IDS_3559" xml:space="preserve"><value>MENU</value></data>
+  <data name="IDS_3558" xml:space="preserve"><value>Marquez le plus de points possible avant qu'un papillon n'arrive jusqu'en haut.</value></data>
+  <data name="IDS_3546" xml:space="preserve"><value>Réalisez {0} assortiments lors d'une cascade pour gagner un badge {1}</value></data>
+  <data name="IDS_3547" xml:space="preserve"><value>{0} assortiments réalisés lors d'une cascade  ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_3544" xml:space="preserve"><value>{0} gemmes explosées en un seul mouvement  ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_3545" xml:space="preserve"><value>Pour avoir réalisé {0} assortiments lors d'une cascade</value></data>
+  <data name="IDS_3542" xml:space="preserve"><value>Pour avoir fait exploser {0} gemmes spéciales en un seul mouvement</value></data>
+  <data name="IDS_3543" xml:space="preserve"><value>Faites exploser {0} gemmes spéciales en un seul mouvement pour gagner un badge {1}</value></data>
+  <data name="IDS_3540" xml:space="preserve"><value>Terminez 3 parties d'affilée avec un score de plus de  {0} points pour gagner un badge {1}</value></data>
+  <data name="IDS_3541" xml:space="preserve"><value>3 parties d'affilée terminées avec un score de plus de  {0} points ^FFFF00^NIVEAU MAX</value></data>
+  <data name="IDS_3548" xml:space="preserve"><value>Pour avoir collectionné un million de gemmes</value></data>
+  <data name="IDS_3549" xml:space="preserve"><value>Collectionnez un million de gemmes pour gagner ce badge</value></data>
+  <data name="IDS_3599" xml:space="preserve"><value>Désactiver tous les sons</value></data>
+  <data name="IDS_3598" xml:space="preserve"><value>MENU</value></data>
+  <data name="IDS_3593" xml:space="preserve"><value>NOTER</value></data>
+  <data name="IDS_3592" xml:space="preserve"><value>PopCap.com</value></data>
+  <data name="IDS_3591" xml:space="preserve"><value>JETEZ UN OEIL À CES AUTRES JEUX POPCAP !</value></data>
+  <data name="IDS_3590" xml:space="preserve"><value> !!!!! Description de la sélection. !!!!!</value></data>
+  <data name="IDS_3597" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3596" xml:space="preserve"><value>Oups ! Nous n'avons pas pu contacter le réseau. Veuillez réessayer plus tard.</value></data>
+  <data name="IDS_3595" xml:space="preserve"><value>PLUS DE JEUX</value></data>
+  <data name="IDS_3594" xml:space="preserve"><value>OFFRIR</value></data>
+  <data name="IDS_3588" xml:space="preserve"><value>Suivez-nous sur Facebook et sur Twitter !</value></data>
+  <data name="IDS_3589" xml:space="preserve"><value>C'est parti</value></data>
+  <data name="IDS_3582" xml:space="preserve"><value>http://tos.ea.com/legalapp/WEBPRIVACY/FR/fr/PC/</value></data>
+  <data name="IDS_3583" xml:space="preserve"><value>http://tos.ea.com/legalapp/WEBTERMS/FR/fr/PC/</value></data>
+  <data name="IDS_3580" xml:space="preserve"><value>CONTINUER</value></data>
+  <data name="IDS_3581" xml:space="preserve"><value>http://tos.ea.com/legalapp/mobileeula/FR/fr/OTHER</value></data>
+  <data name="IDS_3586" xml:space="preserve"><value>VOUS AIMEZ BEJEWELED ?</value></data>
+  <data name="IDS_3587" xml:space="preserve"><value>Nous pensons que le jeu Bejeweled est un vrai bijou. Si vous êtes d'accord,souhaitez-vous noter le jeu ou l'offrir comme cadeau ?</value></data>
+  <data name="IDS_3584" xml:space="preserve"><value>Rebonjour</value></data>
+  <data name="IDS_3585" xml:space="preserve"><value>RECORDS</value></data>
+  <data name="IDS_3610" xml:space="preserve"><value>REMISE À 0</value></data>
+  <data name="IDS_3611" xml:space="preserve"><value>REPRENDRE</value></data>
+  <data name="IDS_3612" xml:space="preserve"><value>BADGES</value></data>
+  <data name="IDS_3613" xml:space="preserve"><value>STATS</value></data>
+  <data name="IDS_3614" xml:space="preserve"><value>{0}MEILLEURS SCORES</value></data>
+  <data name="IDS_3615" xml:space="preserve"><value>Rang{0} : {1}</value></data>
+  <data name="IDS_3616" xml:space="preserve"><value>Remplacez la musique du jeu par des environnements audio pour mieux vous détendre et vous concentrer.</value></data>
+  <data name="IDS_3617" xml:space="preserve"><value>Sélectionnez votre ambiance sonore</value></data>
+  <data name="IDS_3618" xml:space="preserve"><value>Des affirmations positives sont affichées à l'écran, vous aidant à vous concentrer sur des domaines pour lesquels la méditation peut être positive.</value></data>
+  <data name="IDS_3619" xml:space="preserve"><value>Sélectionnez votre Mantra</value></data>
+  <data name="IDS_3632" xml:space="preserve"><value>Personnalisez votre expérience Zen !</value></data>
+  <data name="IDS_3633" xml:space="preserve"><value>SONS AMBIANTS</value></data>
+  <data name="IDS_3630" xml:space="preserve"><value>REPRENDRE</value></data>
+  <data name="IDS_3631" xml:space="preserve"><value>OPTIONS ZEN</value></data>
+  <data name="IDS_3636" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3637" xml:space="preserve"><value>REPRENDRE</value></data>
+  <data name="IDS_3634" xml:space="preserve"><value>MANTRAS</value></data>
+  <data name="IDS_3635" xml:space="preserve"><value>MODULATION RESPIRATOIRE</value></data>
+  <data name="IDS_3638" xml:space="preserve"><value>GAME CENTER</value></data>
+  <data name="IDS_3639" xml:space="preserve"><value>Impossible de se connecter au Game Center.</value></data>
+  <data name="IDS_3601" xml:space="preserve"><value>Musique</value></data>
+  <data name="IDS_3600" xml:space="preserve"><value>Aide sur le jeu</value></data>
+  <data name="IDS_3603" xml:space="preserve"><value>Voix</value></data>
+  <data name="IDS_3602" xml:space="preserve"><value>Son</value></data>
+  <data name="IDS_3605" xml:space="preserve"><value>GÉNÉRIQUE</value></data>
+  <data name="IDS_3604" xml:space="preserve"><value>AIDE &amp;amp; OPTIONS</value></data>
+  <data name="IDS_3607" xml:space="preserve"><value>PARAMÈTRES</value></data>
+  <data name="IDS_3606" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3609" xml:space="preserve"><value>REPRENDRE</value></data>
+  <data name="IDS_3608" xml:space="preserve"><value>AIDE &amp;amp; OPTIONS</value></data>
+  <data name="IDS_3623" xml:space="preserve"><value>Des affirmations positives sont affichées à l'écran, vous aidant à vous concentrer sur des domaines pour lesquels la méditation peut être positive.</value></data>
+  <data name="IDS_3622" xml:space="preserve"><value>Remplacez la musique du jeu par des environnements audio pour mieux vous détendre et vous concentrer.</value></data>
+  <data name="IDS_3621" xml:space="preserve"><value>Activer</value></data>
+  <data name="IDS_3620" xml:space="preserve"><value>L'aide audio et visuelle vous aide à moduler votre rythme cardiaque et vous permet d'entrer dans un état de calme et de relaxation.</value></data>
+  <data name="IDS_3627" xml:space="preserve"><value>Mantras</value></data>
+  <data name="IDS_3626" xml:space="preserve"><value>Sons ambiants</value></data>
+  <data name="IDS_3625" xml:space="preserve"><value>Activer</value></data>
+  <data name="IDS_3624" xml:space="preserve"><value>L'aide audio et visuelle vous aide à moduler votre rythme cardiaque et vous permet d'entrer dans un état de calme et de relaxation.</value></data>
+  <data name="IDS_3629" xml:space="preserve"><value>MENU</value></data>
+  <data name="IDS_3628" xml:space="preserve"><value>Mantras</value></data>
+  <data name="IDS_3640" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3351" xml:space="preserve"><value>Déjà pro de Bejeweled ?</value></data>
+  <data name="IDS_3350" xml:space="preserve"><value>^700443^Commencez par le mode ^7514BB^Classique^700443^.</value></data>
+  <data name="IDS_3353" xml:space="preserve"><value>LÉGAL</value></data>
+  <data name="IDS_3352" xml:space="preserve"><value>^700443^Essayez le nouveau mode ^7514BB^Papillons^700443^ , creusez dans ^7514BB^Mine de diamant^700443^ ou détendez-vous dans le mode ^7514BB^Zen^700443^.</value></data>
+  <data name="IDS_3355" xml:space="preserve"><value>Si vous ne souhaitez plus envoyer des informations de jeu anonymes à PopCap ,décochez la case et nous désactiverons la transmission de ce type d'informations.</value></data>
+  <data name="IDS_3354" xml:space="preserve"><value>PARTAGE UTILISATEUR</value></data>
+  <data name="IDS_3357" xml:space="preserve"><value>CONTRAT DE LICENCE</value></data>
+  <data name="IDS_3356" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3359" xml:space="preserve"><value>CONDITIONS D'UTILISATION</value></data>
+  <data name="IDS_3358" xml:space="preserve"><value>CHARTE DE CONFIDENTIALITÉ</value></data>
+  <data name="IDS_3341" xml:space="preserve"><value>JOUER</value></data>
+  <data name="IDS_3342" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3343" xml:space="preserve"><value>MEILLEURS SCORES</value></data>
+  <data name="IDS_3344" xml:space="preserve"><value>Balayer pour d'autres classements</value></data>
+  <data name="IDS_3345" xml:space="preserve"><value>MENU PRINCIPAL</value></data>
+  <data name="IDS_3346" xml:space="preserve"><value>JOUER</value></data>
+  <data name="IDS_3347" xml:space="preserve"><value>BIENVENUE DANS BEJEWELED</value></data>
+  <data name="IDS_3348" xml:space="preserve"><value>CONTINUER</value></data>
+  <data name="IDS_3349" xml:space="preserve"><value>Novice de Bejeweled ?</value></data>
+  <data name="IDS_3373" xml:space="preserve"><value /></data>
+  <data name="IDS_3372" xml:space="preserve"><value>CLASSIQUE</value></data>
+  <data name="IDS_3371" xml:space="preserve"><value /></data>
+  <data name="IDS_3370" xml:space="preserve"><value>DIAMANT</value></data>
+  <data name="IDS_3377" xml:space="preserve"><value /></data>
+  <data name="IDS_3376" xml:space="preserve"><value /></data>
+  <data name="IDS_3375" xml:space="preserve"><value>ÉCLAIR</value></data>
+  <data name="IDS_3374" xml:space="preserve"><value /></data>
+  <data name="IDS_3379" xml:space="preserve"><value /></data>
+  <data name="IDS_3378" xml:space="preserve"><value>PAPILLONS</value></data>
+  <data name="IDS_3362" xml:space="preserve"><value>Si vous souhaitez envoyer des informations de jeu anonymes à PopCap, cochez la case et nous activerons la transmission de ce type d'informations.</value></data>
+  <data name="IDS_3363" xml:space="preserve"><value>BLITZ</value></data>
+  <data name="IDS_3360" xml:space="preserve"><value>PARTAGE UTILISATEUR</value></data>
+  <data name="IDS_3361" xml:space="preserve"><value>Si vous ne souhaitez plus envoyer des informations de jeu anonymes à PopCap, décochez la case et nous désactiverons la transmission de ce type d'informations.</value></data>
+  <data name="IDS_3366" xml:space="preserve"><value>ZEN</value></data>
+  <data name="IDS_3367" xml:space="preserve"><value /></data>
+  <data name="IDS_3364" xml:space="preserve"><value /></data>
+  <data name="IDS_3365" xml:space="preserve"><value /></data>
+  <data name="IDS_3368" xml:space="preserve"><value /></data>
+  <data name="IDS_3369" xml:space="preserve"><value>MINE DE</value></data>
+  <data name="IDS_3315" xml:space="preserve"><value>Pièces crâne lancées :</value></data>
+  <data name="IDS_3314" xml:space="preserve"><value>Crânes éliminés :</value></data>
+  <data name="IDS_3317" xml:space="preserve"><value>Multiplicateur max. :</value></data>
+  <data name="IDS_3316" xml:space="preserve"><value>GEMMES SPÉCIALES</value></data>
+  <data name="IDS_3311" xml:space="preserve"><value>GEMMES SPÉCIALES</value></data>
+  <data name="IDS_3310" xml:space="preserve"><value>Temps total :</value></data>
+  <data name="IDS_3313" xml:space="preserve"><value>Nombre de mains :</value></data>
+  <data name="IDS_3312" xml:space="preserve"><value>Meilleure main :</value></data>
+  <data name="IDS_3319" xml:space="preserve"><value>Plus longue cascade :</value></data>
+  <data name="IDS_3318" xml:space="preserve"><value>Meilleur mouvement :</value></data>
+  <data name="IDS_3304" xml:space="preserve"><value>Meilleur mouvement :</value></data>
+  <data name="IDS_3305" xml:space="preserve"><value>Meilleur trésor :</value></data>
+  <data name="IDS_3306" xml:space="preserve"><value>TRÉSORS TROUVÉS :</value></data>
+  <data name="IDS_3307" xml:space="preserve"><value>Papillons libérés :</value></data>
+  <data name="IDS_3300" xml:space="preserve"><value>Temps total :</value></data>
+  <data name="IDS_3301" xml:space="preserve"><value>GEMMES SPÉCIALES</value></data>
+  <data name="IDS_3302" xml:space="preserve"><value>Profondeur max :</value></data>
+  <data name="IDS_3303" xml:space="preserve"><value>Temps total :</value></data>
+  <data name="IDS_3308" xml:space="preserve"><value>Meilleur mouvement :</value></data>
+  <data name="IDS_3309" xml:space="preserve"><value>Meilleur combo papillons :</value></data>
+  <data name="IDS_3337" xml:space="preserve"><value>AIDE</value></data>
+  <data name="IDS_3336" xml:space="preserve"><value>Non merci</value></data>
+  <data name="IDS_3335" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_3334" xml:space="preserve"><value>OFFRIR CETTE APPLICATION</value></data>
+  <data name="IDS_3333" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3332" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3331" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3330" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3339" xml:space="preserve"><value>Aide</value></data>
+  <data name="IDS_3338" xml:space="preserve"><value>Voir plus d'aide</value></data>
+  <data name="IDS_3326" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3327" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3324" xml:space="preserve"><value>{0} m</value></data>
+  <data name="IDS_3325" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3322" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3323" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3320" xml:space="preserve"><value>Temps total :</value></data>
+  <data name="IDS_3321" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3328" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3329" xml:space="preserve"><value>x{0}</value></data>
+  <data name="IDS_3399" xml:space="preserve"><value>Bientôt disponible</value></data>
+  <data name="IDS_3395" xml:space="preserve"><value>PLUS</value></data>
+  <data name="IDS_3394" xml:space="preserve"><value>BONUS</value></data>
+  <data name="IDS_3396" xml:space="preserve"><value>DE JEUX    </value></data>
+  <data name="IDS_3391" xml:space="preserve"><value>ET INFOS</value></data>
+  <data name="IDS_3390" xml:space="preserve"><value>AIDE</value></data>
+  <data name="IDS_3393" xml:space="preserve"><value>JEUX</value></data>
+  <data name="IDS_3388" xml:space="preserve"><value>JEU</value></data>
+  <data name="IDS_3389" xml:space="preserve"><value>COMPLET</value></data>
+  <data name="IDS_3384" xml:space="preserve"><value>SUCCÈS</value></data>
+  <data name="IDS_3385" xml:space="preserve"><value /></data>
+  <data name="IDS_3386" xml:space="preserve"><value /></data>
+  <data name="IDS_3387" xml:space="preserve"><value>ACHETER LE</value></data>
+  <data name="IDS_3380" xml:space="preserve"><value /></data>
+  <data name="IDS_3381" xml:space="preserve"><value>CLASSEMENT</value></data>
+  <data name="IDS_3382" xml:space="preserve"><value /></data>
+  <data name="IDS_3383" xml:space="preserve"><value /></data>
+  <data name="IDS_3430" xml:space="preserve"><value>MEILLEURS SCORES</value></data>
+  <data name="IDS_3431" xml:space="preserve"><value>BADGES</value></data>
+  <data name="IDS_3432" xml:space="preserve"><value>STATS</value></data>
+  <data name="IDS_3433" xml:space="preserve"><value>MEILLEURS SCORES</value></data>
+  <data name="IDS_3434" xml:space="preserve"><value>VOUS AIMEZ BEJEWELED ?</value></data>
+  <data name="IDS_3435" xml:space="preserve"><value>Nous pensons que le jeu Bejeweled est un vrai bijou. Si vous êtes d'accord,donnez-lui une note de 5 étoiles.</value></data>
+  <data name="IDS_3436" xml:space="preserve"><value>NOTEZ LE JEU !</value></data>
+  <data name="IDS_3437" xml:space="preserve"><value>NON</value></data>
+  <data name="IDS_3438" xml:space="preserve"><value>PLUS TARD</value></data>
+  <data name="IDS_3439" xml:space="preserve"><value>STATS</value></data>
+  <data name="IDS_3413" xml:space="preserve"><value>PLUS DE JEUX</value></data>
+  <data name="IDS_3416" xml:space="preserve"><value>Désactiver tous les sons</value></data>
+  <data name="IDS_3417" xml:space="preserve"><value>Aide</value></data>
+  <data name="IDS_3414" xml:space="preserve"><value>MODIFIER </value></data>
+  <data name="IDS_3415" xml:space="preserve"><value>Conseil auto</value></data>
+  <data name="IDS_3419" xml:space="preserve"><value>À PROPOS</value></data>
+  <data name="IDS_3421" xml:space="preserve"><value>LÉGAL</value></data>
+  <data name="IDS_3423" xml:space="preserve"><value>AIDE</value></data>
+  <data name="IDS_3422" xml:space="preserve"><value>REMISE À 0</value></data>
+  <data name="IDS_3424" xml:space="preserve"><value>MENU</value></data>
+  <data name="IDS_3427" xml:space="preserve"><value>MODIFIER </value></data>
+  <data name="IDS_3426" xml:space="preserve"><value>Remplissez cette jauge en marquant les meilleures mains possible. Une jauge pleine permettra d'éliminer un crâne du tableau des résultats.</value></data>
+  <data name="IDS_3429" xml:space="preserve"><value>STATS</value></data>
+  <data name="IDS_3428" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3474" xml:space="preserve"><value>Confiance en soi</value></data>
+  <data name="IDS_3475" xml:space="preserve"><value>Perte de poids</value></data>
+  <data name="IDS_3476" xml:space="preserve"><value>OPTIONS ZEN</value></data>
+  <data name="IDS_3470" xml:space="preserve"><value>Général</value></data>
+  <data name="IDS_3471" xml:space="preserve"><value>Pensées positives</value></data>
+  <data name="IDS_3472" xml:space="preserve"><value>Évasion</value></data>
+  <data name="IDS_3473" xml:space="preserve"><value>Prospérité</value></data>
+  <data name="IDS_3403" xml:space="preserve"><value>OPTIONS</value></data>
+  <data name="IDS_3402" xml:space="preserve"><value>PROFIL</value></data>
+  <data name="IDS_3401" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3400" xml:space="preserve"><value>Nous travaillons dur pour vous proposer d'autres modes de jeu dans de futures mises à jour. Tenez-vous au courant !</value></data>
+  <data name="IDS_3407" xml:space="preserve"><value>Chargement en cours,veuillez patienter…</value></data>
+  <data name="IDS_3406" xml:space="preserve"><value>AIDE</value></data>
+  <data name="IDS_3405" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3404" xml:space="preserve"><value>PLUS DE JEUX</value></data>
+  <data name="IDS_3409" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3408" xml:space="preserve"><value>Oups ! Nous n'avons pas pu contacter le réseau.  Veuillez réssayer plus tard.</value></data>
+  <data name="IDS_3450" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3465" xml:space="preserve"><value>Pluie</value></data>
+  <data name="IDS_3464" xml:space="preserve"><value>Criquets</value></data>
+  <data name="IDS_3467" xml:space="preserve"><value>Plage</value></data>
+  <data name="IDS_3466" xml:space="preserve"><value>Cascade</value></data>
+  <data name="IDS_3461" xml:space="preserve"><value>Aucun</value></data>
+  <data name="IDS_3463" xml:space="preserve"><value>Vagues</value></data>
+  <data name="IDS_3462" xml:space="preserve"><value>Aléatoire</value></data>
+  <data name="IDS_3469" xml:space="preserve"><value>Aucun</value></data>
+  <data name="IDS_3468" xml:space="preserve"><value>Forêt</value></data>
+  <data name="IDS_3447" xml:space="preserve"><value>Redynamisez votre cerveau avec des mantras positifs</value></data>
+  <data name="IDS_3446" xml:space="preserve"><value>Décompressez en écoutant des sons ambiants relaxants</value></data>
+  <data name="IDS_3445" xml:space="preserve"><value>Détendez-vous en jouant à ce mode sans fin</value></data>
+  <data name="IDS_3444" xml:space="preserve"><value>CONTINUER</value></data>
+  <data name="IDS_3443" xml:space="preserve"><value>ZEN</value></data>
+  <data name="IDS_3442" xml:space="preserve"><value>OPTIONS ZEN</value></data>
+  <data name="IDS_3441" xml:space="preserve"><value>Meilleur score Zen :</value></data>
+  <data name="IDS_3440" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3449" xml:space="preserve"><value>Nous vous conseillons d'utiliser des écouteurs</value></data>
+  <data name="IDS_3448" xml:space="preserve"><value>Évacuez votre stress grâce à la modulation respiratoire</value></data>
+  <data name="IDS_3498" xml:space="preserve"><value>Gemmes étoile :</value></data>
+  <data name="IDS_3499" xml:space="preserve"><value>Hyper cubes :</value></data>
+  <data name="IDS_3492" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_3493" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_3490" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_3491" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_3496" xml:space="preserve"><value>Gemmes assorties :</value></data>
+  <data name="IDS_3497" xml:space="preserve"><value>Gemmes en feu :</value></data>
+  <data name="IDS_3494" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_3495" xml:space="preserve"><value>{0}%</value></data>
+  <data name="IDS_3488" xml:space="preserve"><value>Vous avez gagné le</value></data>
+  <data name="IDS_3483" xml:space="preserve"><value>Options Zen</value></data>
+  <data name="IDS_3487" xml:space="preserve"><value>FERMER</value></data>
+  <data name="IDS_3486" xml:space="preserve"><value>Modulation respiratoire</value></data>
+  <data name="IDS_3485" xml:space="preserve"><value>Mantras</value></data>
+  <data name="IDS_3484" xml:space="preserve"><value>Sons ambiants</value></data>
+  <data name="IDS_3171" xml:space="preserve"><value>12 artefacts collectionnés en mode Mine de diamant</value></data>
+  <data name="IDS_3170" xml:space="preserve"><value>Collectionnez 12 artefacts en mode Mine de diamant</value></data>
+  <data name="IDS_3173" xml:space="preserve"><value>Collectionnez 15 artefacts en mode Mine de diamant</value></data>
+  <data name="IDS_3172" xml:space="preserve"><value>Chercheur de reliques (Platine)</value></data>
+  <data name="IDS_3175" xml:space="preserve"><value>Annihilateur</value></data>
+  <data name="IDS_3174" xml:space="preserve"><value>15 artefacts collectionnés en mode Mine de diamant</value></data>
+  <data name="IDS_3177" xml:space="preserve"><value>Deux Hyper cubes assortis</value></data>
+  <data name="IDS_3176" xml:space="preserve"><value>Assortissez deux Hyper cubes</value></data>
+  <data name="IDS_3179" xml:space="preserve"><value>Alignez 6 gemmes</value></data>
+  <data name="IDS_3178" xml:space="preserve"><value>Superstar</value></data>
+  <data name="IDS_3160" xml:space="preserve"><value>Mine de diamant (Platine)</value></data>
+  <data name="IDS_3161" xml:space="preserve"><value>Marquez 750 000 points en mode Mine de diamant</value></data>
+  <data name="IDS_3162" xml:space="preserve"><value>750 000 points marqués en mode Mine de diamant</value></data>
+  <data name="IDS_3163" xml:space="preserve"><value>Chercheur de reliques (Bronze)</value></data>
+  <data name="IDS_3164" xml:space="preserve"><value>Collectionnez 5 artefacts en mode Mine de diamant</value></data>
+  <data name="IDS_3165" xml:space="preserve"><value>5 artefacts collectionnés en mode Mine de diamant</value></data>
+  <data name="IDS_3166" xml:space="preserve"><value>Chercheur de reliques (Argent)</value></data>
+  <data name="IDS_3167" xml:space="preserve"><value>Collectionnez 8 artefacts en mode Mine de diamant</value></data>
+  <data name="IDS_3168" xml:space="preserve"><value>8 artefacts collectionnés en mode Mine de diamant</value></data>
+  <data name="IDS_3169" xml:space="preserve"><value>Chercheur de reliques (Or)</value></data>
+  <data name="IDS_3153" xml:space="preserve"><value>100 000 points marqués en mode Mine de diamant</value></data>
+  <data name="IDS_3152" xml:space="preserve"><value>Marquez 100 000 points en mode Mine de diamant</value></data>
+  <data name="IDS_3151" xml:space="preserve"><value>Mine de diamant (Bronze)</value></data>
+  <data name="IDS_3150" xml:space="preserve"><value>Partie en mode Classique terminée avec un score supérieur à 500 000</value></data>
+  <data name="IDS_3157" xml:space="preserve"><value>Mine de diamant (Or)</value></data>
+  <data name="IDS_3156" xml:space="preserve"><value>300 000 points marqués en mode Mine de diamant</value></data>
+  <data name="IDS_3155" xml:space="preserve"><value>Marquez 300 000 points en mode Mine de diamant</value></data>
+  <data name="IDS_3154" xml:space="preserve"><value>Mine de diamant (Argent)</value></data>
+  <data name="IDS_3159" xml:space="preserve"><value>500 000 points marqués en mode Mine de diamant</value></data>
+  <data name="IDS_3158" xml:space="preserve"><value>Marquez 500 000 points en mode Mine de diamant</value></data>
+  <data name="IDS_3142" xml:space="preserve"><value>Joallier (Argent)</value></data>
+  <data name="IDS_3143" xml:space="preserve"><value>Terminez une partie en mode Classique avec un score supérieur à 150 000</value></data>
+  <data name="IDS_3140" xml:space="preserve"><value>Terminez une partie en mode Classique avec un score supérieur à 50 000</value></data>
+  <data name="IDS_3141" xml:space="preserve"><value>Partie en mode Classique terminée avec un score supérieur à 50 000</value></data>
+  <data name="IDS_3146" xml:space="preserve"><value>Terminez une partie en mode Classique avec un score supérieur à 300 000</value></data>
+  <data name="IDS_3147" xml:space="preserve"><value>Partie en mode Classique terminée avec un score supérieur à 300 000</value></data>
+  <data name="IDS_3144" xml:space="preserve"><value>Partie en mode Classique terminée avec un score supérieur à 150 000</value></data>
+  <data name="IDS_3145" xml:space="preserve"><value>Joallier (Or)</value></data>
+  <data name="IDS_3148" xml:space="preserve"><value>Joallier (Platine)</value></data>
+  <data name="IDS_3149" xml:space="preserve"><value>Terminez une partie en mode Classique avec un score supérieur à 500 000</value></data>
+  <data name="IDS_3135" xml:space="preserve"><value>50 gemmes détruites en un seul mouvement</value></data>
+  <data name="IDS_3134" xml:space="preserve"><value>Détruisez 50 gemmes en un seul mouvement</value></data>
+  <data name="IDS_3137" xml:space="preserve"><value>Détruisez 60 gemmes en un seul mouvement</value></data>
+  <data name="IDS_3136" xml:space="preserve"><value>Dynamite (Platine)</value></data>
+  <data name="IDS_3131" xml:space="preserve"><value>Détruisez 40 gemmes en un seul mouvement</value></data>
+  <data name="IDS_3130" xml:space="preserve"><value>Dynamite (Argent)</value></data>
+  <data name="IDS_3133" xml:space="preserve"><value>Dynamite (Or)</value></data>
+  <data name="IDS_3132" xml:space="preserve"><value>40 gemmes détruites en un seul mouvement</value></data>
+  <data name="IDS_3139" xml:space="preserve"><value>Joallier (Bronze)</value></data>
+  <data name="IDS_3138" xml:space="preserve"><value>60 gemmes détruites en un seul mouvement</value></data>
+  <data name="IDS_3124" xml:space="preserve"><value>Chromatique (Platine)</value></data>
+  <data name="IDS_3125" xml:space="preserve"><value>Éliminez 750 Hyper cubes</value></data>
+  <data name="IDS_3126" xml:space="preserve"><value>750 Hyper cubes éliminés</value></data>
+  <data name="IDS_3127" xml:space="preserve"><value>Dynamite (Bronze)</value></data>
+  <data name="IDS_3120" xml:space="preserve"><value>125 Hyper cubes éliminés</value></data>
+  <data name="IDS_3121" xml:space="preserve"><value>Chromatique (Or)</value></data>
+  <data name="IDS_3122" xml:space="preserve"><value>Éliminez 400 Hyper cubes</value></data>
+  <data name="IDS_3123" xml:space="preserve"><value>400 Hyper cubes éliminés</value></data>
+  <data name="IDS_3128" xml:space="preserve"><value>Détruisez 30 gemmes en un seul mouvement</value></data>
+  <data name="IDS_3129" xml:space="preserve"><value>30 gemmes détruites en un seul mouvement</value></data>
+  <data name="IDS_3117" xml:space="preserve"><value>25 Hyper cubes éliminés</value></data>
+  <data name="IDS_3116" xml:space="preserve"><value>Éliminez 25 Hyper cubes</value></data>
+  <data name="IDS_3115" xml:space="preserve"><value>Chromatique (Bronze)</value></data>
+  <data name="IDS_3114" xml:space="preserve"><value>750 Gemmes étoile éliminées</value></data>
+  <data name="IDS_3113" xml:space="preserve"><value>Éliminez 750 Gemmes étoile</value></data>
+  <data name="IDS_3112" xml:space="preserve"><value>Stellaire (Platine)</value></data>
+  <data name="IDS_3111" xml:space="preserve"><value>400 Gemmes étoile éliminées</value></data>
+  <data name="IDS_3110" xml:space="preserve"><value>Éliminez 400 Gemmes étoile</value></data>
+  <data name="IDS_3119" xml:space="preserve"><value>Éliminez 125 Hyper cubes</value></data>
+  <data name="IDS_3118" xml:space="preserve"><value>Chromatique (Argent)</value></data>
+  <data name="IDS_3106" xml:space="preserve"><value>Stellaire (Argent)</value></data>
+  <data name="IDS_3107" xml:space="preserve"><value>Éliminez 125 Gemmes étoile</value></data>
+  <data name="IDS_3104" xml:space="preserve"><value>Éliminez 25 Gemmes étoile</value></data>
+  <data name="IDS_3105" xml:space="preserve"><value>25 Gemmes étoile éliminées</value></data>
+  <data name="IDS_3102" xml:space="preserve"><value>2 000 Gemmes en feu éliminées</value></data>
+  <data name="IDS_3103" xml:space="preserve"><value>Stellaire (Bronze)</value></data>
+  <data name="IDS_3100" xml:space="preserve"><value>Inferno (Platine)</value></data>
+  <data name="IDS_3101" xml:space="preserve"><value>Éliminez 2 000 Gemmes en feu</value></data>
+  <data name="IDS_3108" xml:space="preserve"><value>125 Gemmes étoile éliminées</value></data>
+  <data name="IDS_3109" xml:space="preserve"><value>Stellaire (Or)</value></data>
+  <data name="IDS_3199" xml:space="preserve"><value>ANNULER</value></data>
+  <data name="IDS_3198" xml:space="preserve"><value>VISITER LE SITE WEB</value></data>
+  <data name="IDS_3197" xml:space="preserve"><value>Réduire Bejeweled Live + et aller vers un site web externe ?</value></data>
+  <data name="IDS_3196" xml:space="preserve"><value>VISITER LE SITE WEB ?</value></data>
+  <data name="IDS_3195" xml:space="preserve"><value>ANNULER</value></data>
+  <data name="IDS_3194" xml:space="preserve"><value>OBTENIR BLITZ !</value></data>
+  <data name="IDS_3193" xml:space="preserve"><value>Réduire Bejeweled et se rendre dans l'Appstore pour obtenir Blitz GRATUITEMENT ?</value></data>
+  <data name="IDS_3192" xml:space="preserve"><value>OBTENIR BLITZ GRATUITEMENT ?</value></data>
+  <data name="IDS_3191" xml:space="preserve"><value>ANNULER</value></data>
+  <data name="IDS_3190" xml:space="preserve"><value>LANCER BLITZ</value></data>
+  <data name="IDS_3188" xml:space="preserve"><value>LANCER BEJEWELED BLITZ ?</value></data>
+  <data name="IDS_3189" xml:space="preserve"><value>Réduire Bejeweled et lancer Bejeweled Blitz ?</value></data>
+  <data name="IDS_3186" xml:space="preserve"><value>NOUVELLE PARTIE</value></data>
+  <data name="IDS_3187" xml:space="preserve"><value>ANNULER</value></data>
+  <data name="IDS_3184" xml:space="preserve"><value>Reprendre une partie sauvegardée ou en commencer une nouvelle ? Votre partie sauvegardée sera perdue si vous en démarrez une nouvelle.</value></data>
+  <data name="IDS_3185" xml:space="preserve"><value>REPRENDRE LA PARTIE</value></data>
+  <data name="IDS_3182" xml:space="preserve"><value>Atteignez le niveau 10 en mode Classique</value></data>
+  <data name="IDS_3183" xml:space="preserve"><value>Niveau 10 atteint en mode Classique</value></data>
+  <data name="IDS_3180" xml:space="preserve"><value>Gemme supernova créée</value></data>
+  <data name="IDS_3181" xml:space="preserve"><value>Grand seigneur</value></data>
+  <data name="IDS_3250" xml:space="preserve"><value>Rédaction</value></data>
+  <data name="IDS_3251" xml:space="preserve"><value>Assurance qualité</value></data>
+  <data name="IDS_3252" xml:space="preserve"><value>Localisation</value></data>
+  <data name="IDS_3253" xml:space="preserve"><value>Remerciements</value></data>
+  <data name="IDS_3254" xml:space="preserve"><value>Équipe PC/Mac</value></data>
+  <data name="IDS_3255" xml:space="preserve"><value>Production</value></data>
+  <data name="IDS_3256" xml:space="preserve"><value>Conception du jeu</value></data>
+  <data name="IDS_3257" xml:space="preserve"><value>Programmation</value></data>
+  <data name="IDS_3258" xml:space="preserve"><value>Infographie</value></data>
+  <data name="IDS_3259" xml:space="preserve"><value>Audio</value></data>
+  <data name="IDS_3272" xml:space="preserve"><value>Ed Allard, Sharon Archbold, Sameer Baroova, Aoife Brennan, Paul Breslin, Bob Chamberlain, John Coleman, Valeria Colnaghi, Giordano Contestabile, Meriem Djazouli, Meredith Dorrance, Eddie Dowse, Plamen Dragozov, Brian Fiete, Kieran Gleeson, John Halloran, Gillian Hayes, Nicole LeMaster, Linda McGee, Cormac Mulhall, Kate O'Brien, Cathy Orr, Stiw Puljic, Guillaume Richard, David Roberts, Jennifer Staunton, Andrew Stein, John Vechey, David Ward, Ember Wardrop</value></data>
+  <data name="IDS_3273" xml:space="preserve"><value>Michael Guillory,Jason Kapalka</value></data>
+  <data name="IDS_3270" xml:space="preserve"><value>Adam Beck, Didier Canovas, David Cleaveley, Aaron Collum, Colm Gallagher, Stephen Geddes, Kar Hay Ho,Brian Lelas, Carlos Losada, Philip Plunkett, Ildefonso Ranchal, Carl Sidebotham, Viacheslav Zakhariev</value></data>
+  <data name="IDS_3271" xml:space="preserve"><value>Antonio Asensio Pérez, Karl Byrne, Mark Coffey, Jean de Mérey, Shinobu Koiwa, Anthony Mackey, Silvie McCullough, John Paul Newman, Lorenzo Penati, Jessica Schuster, Jonathon Young</value></data>
+  <data name="IDS_3276" xml:space="preserve"><value>Jim Abraham, Misael Armendariz, Gene Blakefield, Marcia Broderick, Tysen Henderson, Matt Holmberg, Jordan Kotzebue, Josh Langley, Dereck McCaughan, Bill Olmstead, Rick Schmitz, Rich Werner</value></data>
+  <data name="IDS_3277" xml:space="preserve"><value>Alexander Brandon (Funky Rustic), Peter Hajba, Gregory Hinde, Jason Kapalka, Zachary Throne</value></data>
+  <data name="IDS_3274" xml:space="preserve"><value>Brian Fiete,Jason Kapalka</value></data>
+  <data name="IDS_3275" xml:space="preserve"><value>Jeremy Bilas, Brian Fiete, Chris Hargrove, Josh Langley, Joe Mobley, Matt Scott, Jacob VanWingen</value></data>
+  <data name="IDS_3278" xml:space="preserve"><value>Stephen Notley</value></data>
+  <data name="IDS_3279" xml:space="preserve"><value>Sharon Bruhn, David Chan, Bob Church, David Cole, Bill Dennes, Jon Fleming, Michael Guillory, Abigail Houghton, Ed Miller, Mike Racioppi, DJ Stiner, Chad Zoellner</value></data>
+  <data name="IDS_3241" xml:space="preserve"><value>Choisir dans la Bibliothèque</value></data>
+  <data name="IDS_3240" xml:space="preserve"><value>SÉLECTIONNER PHOTO</value></data>
+  <data name="IDS_3243" xml:space="preserve"><value>GÉNÉRIQUE</value></data>
+  <data name="IDS_3242" xml:space="preserve"><value>Prendre une photo avec la caméra</value></data>
+  <data name="IDS_3245" xml:space="preserve"><value>Équipe iOS</value></data>
+  <data name="IDS_3244" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3247" xml:space="preserve"><value>Conception du jeu</value></data>
+  <data name="IDS_3246" xml:space="preserve"><value>Production</value></data>
+  <data name="IDS_3249" xml:space="preserve"><value>Infographie</value></data>
+  <data name="IDS_3248" xml:space="preserve"><value>Programmation</value></data>
+  <data name="IDS_3214" xml:space="preserve"><value>Classements</value></data>
+  <data name="IDS_3215" xml:space="preserve"><value>PLUS DE JEUX</value></data>
+  <data name="IDS_3216" xml:space="preserve"><value>Oups ! Nous n'avons détecté aucune connexion Internet active. Veuillez vérifier vos paramètres réseau,puis réessayer.</value></data>
+  <data name="IDS_3217" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3210" xml:space="preserve"><value>MINE DE DIAMANT</value></data>
+  <data name="IDS_3211" xml:space="preserve"><value>ÉCLAIR</value></data>
+  <data name="IDS_3212" xml:space="preserve"><value>PAPILLONS</value></data>
+  <data name="IDS_3213" xml:space="preserve"><value>Succès</value></data>
+  <data name="IDS_3218" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_3219" xml:space="preserve"><value>OK</value></data>
+  <data name="IDS_3263" xml:space="preserve"><value>Responsable sortie</value></data>
+  <data name="IDS_3262" xml:space="preserve"><value>Localisation</value></data>
+  <data name="IDS_3261" xml:space="preserve"><value>Assurance qualité</value></data>
+  <data name="IDS_3260" xml:space="preserve"><value>Rédaction</value></data>
+  <data name="IDS_3267" xml:space="preserve"><value>Yang Han, Alanna Kelly, Stuart Johnson, Robert Lester, Paolo Maninetti, Paul O'Donnell, PJ O'Halloran, Christian Schinkoethe, Narinder Singh Basran</value></data>
+  <data name="IDS_3266" xml:space="preserve"><value>David Bishop,Antubel Moreda</value></data>
+  <data name="IDS_3265" xml:space="preserve"><value>Viktorya Hollings,Jim McDonagh</value></data>
+  <data name="IDS_3264" xml:space="preserve"><value>Remerciements</value></data>
+  <data name="IDS_3269" xml:space="preserve"><value>David Bishop, Borja Guillan</value></data>
+  <data name="IDS_3268" xml:space="preserve"><value>Lee Davies,Riana McKeith</value></data>
+  <data name="IDS_3236" xml:space="preserve"><value>RECOMMENCER ?</value></data>
+  <data name="IDS_3237" xml:space="preserve"><value>Abandonner la partie en cours et recommencer ? Votre partie en cours sera perdue.</value></data>
+  <data name="IDS_3234" xml:space="preserve"><value>VITESSE</value></data>
+  <data name="IDS_3235" xml:space="preserve"><value>+{0}</value></data>
+  <data name="IDS_3232" xml:space="preserve"><value>Niveau {0}</value></data>
+  <data name="IDS_3230" xml:space="preserve"><value>Crâne Poker</value></data>
+  <data name="IDS_3231" xml:space="preserve"><value>Détruisez le crâne en remplissant la jauge de crâne !</value></data>
+  <data name="IDS_3238" xml:space="preserve"><value>RECOMMENCER</value></data>
+  <data name="IDS_3239" xml:space="preserve"><value>ANNULER</value></data>
+  <data name="IDS_3207" xml:space="preserve"><value>Description du mode Blizzard</value></data>
+  <data name="IDS_3206" xml:space="preserve"><value>Faites une partie en mode Poker</value></data>
+  <data name="IDS_3201" xml:space="preserve"><value>Vous devez entrer un nom valide !</value></data>
+  <data name="IDS_3200" xml:space="preserve"><value>Vous devez entrer un nom valide !</value></data>
+  <data name="IDS_3209" xml:space="preserve"><value>ZEN</value></data>
+  <data name="IDS_3208" xml:space="preserve"><value>CLASSIQUE</value></data>
+  <data name="IDS_3227" xml:space="preserve"><value>Vous avez reçu un BONUS DE TEMPS ! Collectionnez-les pour prolonger votre partie une fois la jauge de temps vide !</value></data>
+  <data name="IDS_3226" xml:space="preserve"><value>Vous avez reçu une PIÈCE ! Collectionnez-les pour acheter des Boosts qui augmenteront votre puissance !</value></data>
+  <data name="IDS_3225" xml:space="preserve"><value>Vous avez reçu une GEMME MULTIPLICATEUR ! Assortissez-la pour multiplier votre score pour le reste de la partie.</value></data>
+  <data name="IDS_3224" xml:space="preserve"><value>Vous avez réalisé une GEMME SUPERNOVA en assortissant une ligne d'au moins 6 gemmes. Assortissez-la pour libérer la force d'un million de soleils. </value></data>
+  <data name="IDS_3223" xml:space="preserve"><value>Vous avez réalisé un HYPER CUBE en assortissant une ligne de 5 gemmes. Permutez-le pour le déclencher !</value></data>
+  <data name="IDS_3222" xml:space="preserve"><value>Vous avez réalisé une GEMME ÉTOILE en créant deux assortiments croisés !</value></data>
+  <data name="IDS_3221" xml:space="preserve"><value>Vous avez réalisé une GEMME EN FEU en assortissant une ligne de 4 gemmes. Assortissez-la pour créer une explosion !</value></data>
+  <data name="IDS_3220" xml:space="preserve"><value>CONSEIL</value></data>
+  <data name="IDS_3229" xml:space="preserve"><value>Les roches sombres ne peuvent être détruites par des assortiments normaux. Utilisez des gemmes spéciales pour les détruire !</value></data>
+  <data name="IDS_3228" xml:space="preserve"><value>Un ASSORTIMENT VERTICAL détruira une colonne de glace. Détruisez plus de colonnes de glace pour augmenter votre multiplicateur !</value></data>
+  <data name="IDS_3298" xml:space="preserve"><value>Meilleur mouvement :</value></data>
+  <data name="IDS_3299" xml:space="preserve"><value>Plus longue cascade :</value></data>
+  <data name="IDS_3294" xml:space="preserve"><value>Voir les stats</value></data>
+  <data name="IDS_3295" xml:space="preserve"><value>Voir les meilleurs scores</value></data>
+  <data name="IDS_3296" xml:space="preserve"><value>STATS</value></data>
+  <data name="IDS_3297" xml:space="preserve"><value>Niveau atteint :</value></data>
+  <data name="IDS_3290" xml:space="preserve"><value>JOUER</value></data>
+  <data name="IDS_3291" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3292" xml:space="preserve"><value>REJOUER</value></data>
+  <data name="IDS_3293" xml:space="preserve"><value>MENU</value></data>
+  <data name="IDS_3289" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3288" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3285" xml:space="preserve"><value>MODIFIER NOM</value></data>
+  <data name="IDS_3284" xml:space="preserve"><value>Choisissez une photo de profil :</value></data>
+  <data name="IDS_3287" xml:space="preserve"><value>MODIFIER </value></data>
+  <data name="IDS_3286" xml:space="preserve"><value>CONTINUER</value></data>
+  <data name="IDS_3281" xml:space="preserve"><value>Irene Cheung, Daniel Landeck, Eric Olson, Nick Tomilson</value></data>
+  <data name="IDS_3280" xml:space="preserve"><value>Karl Byrne, Jean de Mérey, Anthony Mackey, John Paul Newman, Lorenzo Penati, Antonio Pérez, Jessica Schuster, Jonathon Young</value></data>
+  <data name="IDS_3283" xml:space="preserve"><value>Merci d'avoir joué !</value></data>
+  <data name="IDS_3282" xml:space="preserve"><value>Ed Allard, Yvette Camacho, Garth Chouteau, Leigh Daughtridge, Glenn Drover, Cristina Estrada-Eligio, Liz Harris, Amy Hevron, Curtis Kuhn, Nicole LeMaster, Kong Lu, Cathy Orr, Kelley Poston, Ron Powers, David Roberts, Ben Rotholtz, John Vechey, Eve Warmflash, Paula Wong, testeurs bêta PopCap</value></data>
+  <data name="IDS_3075" xml:space="preserve"><value>Si vous avez besoin d'aide,visitez la page: </value></data>
+  <data name="IDS_3076" xml:space="preserve"><value>help@eamobile.com</value></data>
+  <data name="IDS_3077" xml:space="preserve"><value>Version :</value></data>
+  <data name="IDS_3078" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3079" xml:space="preserve"><value>^FF6600^en Bronze^FFFFFF^</value></data>
+  <data name="IDS_3069" xml:space="preserve"><value>CONTINUER</value></data>
+  <data name="IDS_3098" xml:space="preserve"><value>Éliminez 1 000 Gemmes en feu</value></data>
+  <data name="IDS_3099" xml:space="preserve"><value>1 000 Gemmes en feu éliminées</value></data>
+  <data name="IDS_3096" xml:space="preserve"><value>350 Gemmes en feu éliminées</value></data>
+  <data name="IDS_3097" xml:space="preserve"><value>Inferno (Or)</value></data>
+  <data name="IDS_3094" xml:space="preserve"><value>Inferno (Argent)</value></data>
+  <data name="IDS_3095" xml:space="preserve"><value>Éliminez 350 Gemmes en feu</value></data>
+  <data name="IDS_3092" xml:space="preserve"><value>Éliminez 50 Gemmes en feu</value></data>
+  <data name="IDS_3093" xml:space="preserve"><value>50 Gemmes en feu éliminées</value></data>
+  <data name="IDS_3090" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3091" xml:space="preserve"><value>Inferno (Bronze)</value></data>
+  <data name="IDS_3089" xml:space="preserve"><value>RETOUR</value></data>
+  <data name="IDS_3088" xml:space="preserve"><value>CONTINUER</value></data>
+  <data name="IDS_3084" xml:space="preserve"><value>BADGES ÉLITE</value></data>
+  <data name="IDS_3083" xml:space="preserve"><value>BADGES</value></data>
+  <data name="IDS_3082" xml:space="preserve"><value>^66BBFF^en Platine^FFFFFF^</value></data>
+  <data name="IDS_3081" xml:space="preserve"><value>^FFEE00^en Or^FFFFFF^</value></data>
+  <data name="IDS_3080" xml:space="preserve"><value>^EEEEEE^en Argent^FFFFFF^</value></data>
+  <data name="IDS_3802" xml:space="preserve"><value>MISE À JOUR</value></data>
+  <data name="IDS_3801" xml:space="preserve"><value>Les classements ne sont disponibles que dans le jeu complet.</value></data>
+  <data name="IDS_3800" xml:space="preserve"><value>Vous pouvez seulement atteindre le niveau 4 dans la version d'essai. Déverouillez le jeu complet pour profiter à fond de l'experience.</value></data>
+  <data name="LANG" xml:space="preserve"><value>FR-FR</value></data>
+  </root>

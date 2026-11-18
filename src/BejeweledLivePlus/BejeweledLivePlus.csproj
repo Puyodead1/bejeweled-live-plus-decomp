@@ -1,46 +1,31 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <OutputType>WinExe</OutputType>
     <AssemblyName>BejeweledLivePlus</AssemblyName>
-    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
-    <TargetFramework>net20</TargetFramework>
-  </PropertyGroup>
-  <PropertyGroup>
-    <LangVersion>14.0</LangVersion>
-    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
-    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
-  </PropertyGroup>
-  <PropertyGroup>
     <ApplicationIcon>app.ico</ApplicationIcon>
-    <RootNamespace />
+    <UseWindowsForms>true</UseWindowsForms>
+    <SatelliteResourceLanguages>de;es;fr;it</SatelliteResourceLanguages>
+    <!-- Folder holding the original WP7 package (Content/ etc). Not tracked in git. -->
+    <GameDataDir Condition="'$(GameDataDir)' == ''">$(MSBuildThisFileDirectory)..\..\GameData\</GameDataDir>
   </PropertyGroup>
   <ItemGroup>
     <None Remove="Microsoft.Xna.Framework.XlastConfiguration" />
     <None Remove="Microsoft.Xna.Framework.RuntimeProfile" />
-    <EmbeddedResource Include="Microsoft.Xna.Framework.XlastConfiguration" LogicalName="Microsoft.Xna.Framework.XlastConfiguration" />
-    <EmbeddedResource Include="Microsoft.Xna.Framework.RuntimeProfile" LogicalName="Microsoft.Xna.Framework.RuntimeProfile" />
+    <EmbeddedResource Remove="**\*.resx" />
+    <EmbeddedResource Include="BejeweledLivePlus.Localization.Strings.resx" LogicalName="BejeweledLivePlus.Localization.Strings.resources" />
+    <EmbeddedResource Include="BejeweledLivePlus.Localization.Strings.de.resx" LogicalName="BejeweledLivePlus.Localization.Strings.de.resources" Culture="de" WithCulture="true" />
+    <EmbeddedResource Include="BejeweledLivePlus.Localization.Strings.es.resx" LogicalName="BejeweledLivePlus.Localization.Strings.es.resources" Culture="es" WithCulture="true" />
+    <EmbeddedResource Include="BejeweledLivePlus.Localization.Strings.fr.resx" LogicalName="BejeweledLivePlus.Localization.Strings.fr.resources" Culture="fr" WithCulture="true" />
+    <EmbeddedResource Include="BejeweledLivePlus.Localization.Strings.it.resx" LogicalName="BejeweledLivePlus.Localization.Strings.it.resources" Culture="it" WithCulture="true" />
   </ItemGroup>
   <ItemGroup>
-    <Reference Include="SexyFramework">
-      <HintPath>GameData/SexyFramework.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Xna.Framework.Game">
-      <HintPath>GameData/Microsoft.Xna.Framework.Game.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Xna.Framework.GamerServices">
-      <HintPath>GameData/Microsoft.Xna.Framework.GamerServices.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Xna.Framework.Graphics">
-      <HintPath>GameData/Microsoft.Xna.Framework.Graphics.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Phone" />
-    <Reference Include="Microsoft.Xna.Framework">
-      <HintPath>GameData/Microsoft.Xna.Framework.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Xna.Framework.Input.Touch">
-      <HintPath>GameData/Microsoft.Xna.Framework.Input.Touch.dll</HintPath>
-    </Reference>
-    <Reference Include="System.Core">
-      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll</HintPath>
-    </Reference>
+    <ProjectReference Include="..\WP7Compat\WP7Compat.csproj" />
+    <ProjectReference Include="..\SexyFramework\SexyFramework.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="$(GameDataDir)Content\**\*" Exclude="$(GameDataDir)Content\**\*.py;$(GameDataDir)Content\**\__pycache__\**">
+      <Link>Content\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 </Project>
