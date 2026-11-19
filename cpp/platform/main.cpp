@@ -7,11 +7,13 @@
 //   (development builds). On Switch the NRO's RomFS (romfs:/Content, packed by cpp/platform/CMakeLists.txt), else
 //   sdmc:/switch/bejeweled/; BEJEWELED_DATA can be set in sdmc:/switch/bejeweled/env.txt.
 #include "game/all.h"
+#include "bcl/Globalization.h"
 
 #include <SDL.h>
 
 #include <cstdio>
 #include <cstdlib>
+#include <cstring>
 #include <exception>
 #include <filesystem>
 #include <string>
@@ -106,6 +108,19 @@ int main(int, char**)
             if (eq != std::string::npos && eq > 0 && s[0] != '#') setenv(s.substr(0, eq).c_str(), s.substr(eq + 1).c_str(), 1);
         }
         std::fclose(env);
+    }
+    // The console's language becomes the system culture, so the game picks its strings by it as on the phone (BJ_LANG
+    // in env.txt still wins). The code is a short tag such as "en-US", "ja" or "zh-Hans", NUL-padded in a u64.
+    if (R_SUCCEEDED(setInitialize()))
+    {
+        u64 code = 0;
+        if (R_SUCCEEDED(setGetSystemLanguage(&code)))
+        {
+            char name[sizeof code + 1] = {};
+            std::memcpy(name, &code, sizeof code);
+            bcl::SetSystemCultureName(name);
+        }
+        setExit();
     }
     const bool romfs = R_SUCCEEDED(romfsInit());
     if (!romfs) std::fprintf(stderr, "romfs: not mounted\n");

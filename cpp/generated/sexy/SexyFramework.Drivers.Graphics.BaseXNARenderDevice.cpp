@@ -108,7 +108,9 @@ void BaseXNARenderDevice::SetCurrentContext(::cs::Ref<::SexyFramework::Graphics:
         if ((theContext == nullptr) || (theContext->GetPointer() == nullptr))
         {
             this->mDevice->GraphicsDevice()->SetRenderTarget(::cs::Ref<::Microsoft::Xna::Framework::Graphics::RenderTarget2D>());
-            this->mStateMgr->SetProjectionTransform(::Microsoft::Xna::Framework::Matrix::CreateOrthographicOffCenter(0.0f, 640.0f, 1066.0f, 0.0f, -1000.0f, 1000.0f));
+            // Landscape shows app x from -AppOffsetX() to 640+AppOffsetX() (see DesktopScreen).
+            const float ox = static_cast<float>(::SexyFramework::Drivers::DesktopScreen::AppOffsetX());
+            this->mStateMgr->SetProjectionTransform(::Microsoft::Xna::Framework::Matrix::CreateOrthographicOffCenter(-ox, 640.0f + ox, 1066.0f, 0.0f, -1000.0f, 1000.0f));
             this->SetScreenViewport();
             this->mCurrentContex = theContext;
         }
@@ -996,7 +998,8 @@ void BaseXNARenderDevice::SetDefaultState(::cs::Ref<::SexyFramework::Graphics::I
         num2 = theImage->mHeight;
     }
     this->SetScreenViewport();
-    this->mStateMgr->SetProjectionTransform(::Microsoft::Xna::Framework::Matrix::CreateOrthographicOffCenter(0.0f, static_cast<float>(num), static_cast<float>(num2), 0.0f, -1000.0f, 1000.0f));
+    const float ox = theImage == nullptr ? static_cast<float>(::SexyFramework::Drivers::DesktopScreen::AppOffsetX()) : 0.0f;  // see SetCurrentContext
+    this->mStateMgr->SetProjectionTransform(::Microsoft::Xna::Framework::Matrix::CreateOrthographicOffCenter(-ox, static_cast<float>(num) + ox, static_cast<float>(num2), 0.0f, -1000.0f, 1000.0f));
     this->mStateMgr->SetViewTransform(::Microsoft::Xna::Framework::Matrix::CreateLookAt(::Microsoft::Xna::Framework::Vector3(0.0f, 0.0f, 300.0f), ::Microsoft::Xna::Framework::Vector3::Zero(), ::Microsoft::Xna::Framework::Vector3::Up()));
     this->mStateMgr->SetWorldTransform(::Microsoft::Xna::Framework::Matrix::Identity());
 }

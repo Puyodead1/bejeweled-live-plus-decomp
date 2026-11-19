@@ -62,6 +62,8 @@ constexpr int kDefaultWidth = 1280, kDefaultHeight = 720;
 constexpr int kDefaultWidth = 480, kDefaultHeight = 800;
 #endif
 
+bool gWindowSizeFixed = false;  // BJ_WINDOW chose the size: the game's preferred back buffer size doesn't change it
+
 // SDL keycode -> XNA Keys (Windows virtual-key codes).
 int XnaKey(SDL_Keycode k)
 {
@@ -336,7 +338,7 @@ void GraphicsDeviceManager::ApplyChanges()
         SDL_SetWindowFullscreen(p.window, 0);
         int w = 0, h = 0;
         SDL_GetWindowSize(p.window, &w, &h);
-        if (preferredWidth_ > 0 && preferredHeight_ > 0 && (w != preferredWidth_ || h != preferredHeight_))
+        if (!gWindowSizeFixed && preferredWidth_ > 0 && preferredHeight_ > 0 && (w != preferredWidth_ || h != preferredHeight_))
             SDL_SetWindowSize(p.window, preferredWidth_, preferredHeight_);
     }
 #endif
@@ -381,8 +383,18 @@ Game::Game()
 #ifdef __SWITCH__
     p.window = SDL_CreateWindow("Bejeweled Live+", 0, 0, kDefaultWidth, kDefaultHeight, SDL_WINDOW_OPENGL);
 #else
-    p.window = SDL_CreateWindow("Bejeweled Live+", SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED, kDefaultWidth,
-                                kDefaultHeight, SDL_WINDOW_OPENGL | SDL_WINDOW_HIDDEN);
+    // BJ_WINDOW=<w>x<h> sets the window size; BJ_WINDOW=switch is the console's handheld screen (1280x720), so the
+    // desktop build shows what the NRO shows (both go through the same letterbox and touch mapping).
+    int width = kDefaultWidth, height = kDefaultHeight;
+    if (const char* w = std::getenv("BJ_WINDOW"); w && *w)
+    {
+        int ww = 0, hh = 0;
+        if (std::strcmp(w, "switch") == 0) ww = 1280, hh = 720;
+        else if (std::sscanf(w, "%dx%d", &ww, &hh) != 2) ww = hh = 0;
+        if (ww > 0 && hh > 0) width = ww, height = hh, gWindowSizeFixed = true;
+    }
+    p.window = SDL_CreateWindow("Bejeweled Live+", SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED, width, height,
+                                SDL_WINDOW_OPENGL | SDL_WINDOW_HIDDEN);
 #endif
     if (p.window == nullptr) throw std::runtime_error(std::string("SDL_CreateWindow failed: ") + SDL_GetError());
     p.control = ::cs::New<wf::Control>();

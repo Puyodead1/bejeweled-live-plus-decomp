@@ -548,6 +548,8 @@ public:
                const ::cs::Ref<xg::DepthStencilState>& depth, const ::cs::Ref<xg::RasterizerState>& rasterizer,
                const ::cs::Ref<xg::Effect>& effect, const ::cs::Nullable<xf::Matrix>& transform);
     void Draw(const ::cs::Ref<xg::Texture2D>& texture, const xf::Rectangle& destination, const xf::Color& color);
+    void Draw(const ::cs::Ref<xg::Texture2D>& texture, const xf::Rectangle& destination, const ::cs::Nullable<xf::Rectangle>& source,
+              const xf::Color& color);
     void End();
 
 private:
@@ -556,6 +558,7 @@ private:
         ::cs::Ref<xg::Texture2D> texture;
         xf::Rectangle dest;
         xf::Color color;
+        float u0 = 0, v0 = 0, u1 = 1, v1 = 1;  // texture coordinates of the source rectangle
     };
     ::cs::Ref<xg::GraphicsDevice> device_;
     std::vector<Item> items_;

@@ -11,6 +11,8 @@ if(BJ_PLATFORM_SWITCH)
         NAME "Bejeweled Live+"
         AUTHOR "BejeweledLive port"
         VERSION "${PROJECT_VERSION}")
+    # The port's own icon (tools/make-icon.py draws it; the game's art must not be reused).
+    set(bj_icon "${CMAKE_CURRENT_SOURCE_DIR}/icon.jpg")
     # The game data goes into the NRO's RomFS (romfs:/Content), staged from BJ_GAME_DATA without the .wma music.
     set(BJ_GAME_DATA "${PROJECT_SOURCE_DIR}/../GameData" CACHE PATH "Folder holding the game's Content folder")
     set(romfs "${CMAKE_CURRENT_BINARY_DIR}/romfs")
@@ -27,11 +29,10 @@ if(BJ_PLATFORM_SWITCH)
         add_custom_target(bejeweled_romfs DEPENDS "${romfs}.stamp")
         # The properties nx_create_nro reads from an asset target.
         set_target_properties(bejeweled_romfs PROPERTIES DKP_ASSET_FOLDER "${romfs}" DKP_ASSET_FILES "${romfs}.stamp")
-        # The libnx default icon until the port has its own (it must not reuse the game's art).
-        nx_create_nro(bejeweled NACP bejeweled.nacp ROMFS bejeweled_romfs)
+        nx_create_nro(bejeweled NACP bejeweled.nacp ICON "${bj_icon}" ROMFS bejeweled_romfs)
     else()
         message(WARNING "No game data in ${BJ_GAME_DATA}/Content: the NRO reads it from sdmc:/switch/bejeweled/")
-        nx_create_nro(bejeweled NACP bejeweled.nacp)
+        nx_create_nro(bejeweled NACP bejeweled.nacp ICON "${bj_icon}")
     endif()
 else()
     bj_copy_runtime_dlls(bejeweled)

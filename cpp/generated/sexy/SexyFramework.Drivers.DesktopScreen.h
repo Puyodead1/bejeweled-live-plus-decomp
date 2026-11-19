@@ -7,6 +7,13 @@ class DesktopScreen : public virtual ::cs::Object
 public:
     static constexpr int32_t PhoneWidth = 480;
     static constexpr int32_t PhoneHeight = 800;
+    // Port: landscape layout (BJ_LAYOUT=landscape, the default on Switch). The screen widens to 16:9 around the phone's
+    // 480x800 column: phone x runs from -ColumnX() to 480+ColumnX(), app x (640x1066 space) from -AppOffsetX() to
+    // 640+AppOffsetX(). Portrait keeps both offsets at 0.
+    static bool Landscape();
+    static int32_t ScreenWidth();  // phone units: 480, or 1422 in landscape
+    static int32_t ColumnX();      // phone units left of the column
+    static int32_t AppOffsetX();   // the same in app units
     static ::Microsoft::Xna::Framework::Point GetInitialWindowSize(int32_t displayWidth, int32_t displayHeight);
     static void Update(int32_t backBufferWidth, int32_t backBufferHeight);
     static ::Microsoft::Xna::Framework::Vector2 WindowToPhone(int32_t x, int32_t y);

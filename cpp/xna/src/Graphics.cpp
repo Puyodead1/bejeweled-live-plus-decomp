@@ -12,6 +12,7 @@
 
 #include <SDL.h>
 
+#include <algorithm>
 #include <cstring>
 #include <mutex>
 #include <stdexcept>
@@ -551,10 +552,11 @@ void GraphicsDevice::ApplyState()
     {
         glEnable(GL_CULL_FACE);
         glCullFace(GL_BACK);
-        // XNA's winding is in y-down screen space; GL's window space is y-up, and render targets flip it back.
+        // On the back buffer a triangle winds the same way on screen in D3D and GL (both put NDC +y at the top);
+        // render targets are drawn upside down, which reverses it.
         bool ccwFront = cull == xg::CullMode::CullClockwiseFace;
         if (target_) ccwFront = !ccwFront;
-        glFrontFace(ccwFront ? GL_CW : GL_CCW);
+        glFrontFace(ccwFront ? GL_CCW : GL_CW);
     }
     glPolygonMode(GL_FRONT_AND_BACK, r != nullptr && r->fill_ == xg::FillMode::WireFrame ? GL_LINE : GL_FILL);
     glDisable(GL_SCISSOR_TEST);
@@ -650,6 +652,20 @@ void SpriteBatch::Draw(const Ref<xg::Texture2D>& texture, const xf::Rectangle& d
     items_.push_back({texture, destination, color});
 }
 
+void SpriteBatch::Draw(const Ref<xg::Texture2D>& texture, const xf::Rectangle& destination, const ::cs::Nullable<xf::Rectangle>& source,
+                       const xf::Color& color)
+{
+    Draw(texture, destination, color);
+    if (!source.HasValue()) return;
+    xf::Rectangle s = source.Value();
+    float w = float(std::max(texture->Width(), 1)), h = float(std::max(texture->Height(), 1));
+    Item& item = items_.back();
+    item.u0 = float(s.X) / w;
+    item.v0 = float(s.Y) / h;
+    item.u1 = float(s.X + s.Width) / w;
+    item.v1 = float(s.Y + s.Height) / h;
+}
+
 void SpriteBatch::End()
 {
     if (!begun_) ::cs::ThrowInvalidOperation("Begin must be called before End");
@@ -673,10 +689,10 @@ void SpriteBatch::End()
     {
         float x0 = float(item.dest.X), y0 = float(item.dest.Y);
         float x1 = x0 + float(item.dest.Width), y1 = y0 + float(item.dest.Height);
-        (*vertices)[0] = VertexPositionColorTexture(xf::Vector3(x0, y0, 0), item.color, xf::Vector2(0, 0));
-        (*vertices)[1] = VertexPositionColorTexture(xf::Vector3(x1, y0, 0), item.color, xf::Vector2(1, 0));
-        (*vertices)[2] = VertexPositionColorTexture(xf::Vector3(x0, y1, 0), item.color, xf::Vector2(0, 1));
-        (*vertices)[3] = VertexPositionColorTexture(xf::Vector3(x1, y1, 0), item.color, xf::Vector2(1, 1));
+        (*vertices)[0] = VertexPositionColorTexture(xf::Vector3(x0, y0, 0), item.color, xf::Vector2(item.u0, item.v0));
+        (*vertices)[1] = VertexPositionColorTexture(xf::Vector3(x1, y0, 0), item.color, xf::Vector2(item.u1, item.v0));
+        (*vertices)[2] = VertexPositionColorTexture(xf::Vector3(x0, y1, 0), item.color, xf::Vector2(item.u0, item.v1));
+        (*vertices)[3] = VertexPositionColorTexture(xf::Vector3(x1, y1, 0), item.color, xf::Vector2(item.u1, item.v1));
         device->SetEffectState(matrix, item.texture.get(), true);
         device->DrawUserIndexedPrimitives(PrimitiveType::TriangleList, vertices, 0, 4, indices, 0, 2);
     }
