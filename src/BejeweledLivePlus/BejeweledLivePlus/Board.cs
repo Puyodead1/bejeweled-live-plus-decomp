@@ -1797,6 +1797,7 @@ public class Board : Bej3Widget, Bej3ButtonListener, ButtonListener, DialogListe
 		BejeweledLivePlusApp.mAllowRating = true;
 		mUserPaused = false;
 		mVisPausePct = 0f;
+		ReplayHooks.OnNewGame(this);
 		uint randSeedOverride = GetRandSeedOverride();
 		if (randSeedOverride != 0)
 		{
@@ -10479,6 +10480,7 @@ public class Board : Bej3Widget, Bej3ButtonListener, ButtonListener, DialogListe
 		{
 			return;
 		}
+		ReplayHooks.OnBoardUpdate(this);
 		if (mCurrentHint == null)
 		{
 			if (mAchievementHints.Count > 0)

@@ -251,7 +251,9 @@ void ZenBoard::LoadAmbientSound()
 void ZenBoard::GameOver(bool visible)
 {
     const auto keepAlive_ = ::cs::KeepAlive(this);  // see tools/cs2cpp/KeepAlive.cs
-    ::cs::Ref<::BejeweledLivePlus::Piece> pieceAtRowCol = this->GetPieceAtRowCol(static_cast<int32_t>(::cs::Rem<uint32_t>(this->mRand->Next(), 8u)), static_cast<int32_t>(::cs::Rem<uint32_t>(this->mRand->Next(), 8u)));
+    const auto ord254_0 = this->mRand->Next();  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+    const auto ord254_1 = this->mRand->Next();
+    ::cs::Ref<::BejeweledLivePlus::Piece> pieceAtRowCol = this->GetPieceAtRowCol(static_cast<int32_t>(::cs::Rem<uint32_t>(ord254_0, 8u)), static_cast<int32_t>(::cs::Rem<uint32_t>(ord254_1, 8u)));
     if (pieceAtRowCol != nullptr)
     {
         this->Hypercubeify(pieceAtRowCol);

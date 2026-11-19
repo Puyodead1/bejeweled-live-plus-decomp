@@ -153,7 +153,9 @@ void Effect::SetType(::BejeweledLivePlus::Bej3Graphics::Effect_Type theType)
         case ::BejeweledLivePlus::Bej3Graphics::Effect_Type::TYPE_EMBER_FADEINOUT:
         {
             this->mImage = (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_FIREPARTICLE);
-            this->mColor = ::SexyFramework::Graphics::Color(255, ::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), ::BejeweledLivePlus::GlobalMembers::M(64)) + ::BejeweledLivePlus::GlobalMembers::M(64), ::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), ::BejeweledLivePlus::GlobalMembers::M(32)) + ::BejeweledLivePlus::GlobalMembers::M(30));
+            const auto ord156_0 = ::BejeweledLivePlus::Misc::Common::Rand();  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord156_1 = ::BejeweledLivePlus::Misc::Common::Rand();
+            this->mColor = ::SexyFramework::Graphics::Color(255, ::cs::Rem<int32_t>(ord156_0, ::BejeweledLivePlus::GlobalMembers::M(64)) + ::BejeweledLivePlus::GlobalMembers::M(64), ::cs::Rem<int32_t>(ord156_1, ::BejeweledLivePlus::GlobalMembers::M(32)) + ::BejeweledLivePlus::GlobalMembers::M(30));
             this->mGravity = ::BejeweledLivePlus::GlobalMembers::M(-0.0f);
             this->mScale = ::BejeweledLivePlus::GlobalMembers::M(0.75f);
             this->mDScale = ::BejeweledLivePlus::GlobalMembers::M(0.005f);

@@ -27,7 +27,9 @@ public static class Program
             return 2;
         }
         string root = Path.GetFullPath(args[0]);
-        bool reportOnly = args.Contains("--report-hiding");
+        bool reportHiding = args.Contains("--report-hiding");
+        bool reportOrder = args.Contains("--report-order");
+        bool reportOnly = reportHiding || reportOrder;
         // cpp/generated is hand-maintained since the output was frozen (cpp/generated/README.md); rerunning over it
         // would wipe out the hand edits.
         if (!reportOnly && File.Exists(Path.Combine(root, "cpp", "generated", "README.md")) && !args.Contains("--overwrite-frozen"))
@@ -78,7 +80,8 @@ public static class Program
         Console.WriteLine($"compiled {trees.Count} files");
         if (reportOnly)
         {
-            HidingReport.Print(comp);
+            if (reportHiding) HidingReport.Print(comp);
+            if (reportOrder) OrderReport.Print(comp);
             return 0;
         }
 

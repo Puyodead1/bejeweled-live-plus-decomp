@@ -831,7 +831,9 @@ void PIEffect::LoadParticle(::cs::Ref<::SexyFramework::Misc::Buffer> theBuffer, 
                 }
                 else
                 {
-                    thePoint = ::Microsoft::Xna::Framework::Vector2((this->GetRandFloat() * valueAt) / 2.0f, (this->GetRandFloat() * valueAt2) / 2.0f);
+                    const auto ord834_0 = this->GetRandFloat();  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+                    const auto ord834_1 = this->GetRandFloat();
+                    thePoint = ::Microsoft::Xna::Framework::Vector2((ord834_0 * valueAt) / 2.0f, (ord834_1 * valueAt2) / 2.0f);
                 }
                 if ((theEmitterInstance->mMaskImage->GetDeviceImage() != nullptr) && isMaskedOut)
                 {

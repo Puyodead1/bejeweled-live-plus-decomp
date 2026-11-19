@@ -215,6 +215,17 @@ TEST(Strings_NullAndEquality)
     CHECK_EQ(String::FromUtf8("h\xC3\xA9\xF0\x9F\x98\x80").Length(), 4);
     CHECK_EQ(String(u"hé\U0001F600").ToUtf8(), std::string("h\xC3\xA9\xF0\x9F\x98\x80"));
     CHECK_EQ(String::Format(u"{0}-{1}", u'x', String(u"y")), String(u"x-y"));
+    // Boxed numbers keep their format specifiers (the game's timers box their arguments: "{0}:{1:d2}").
+    CHECK_EQ(String::Format(u"{0}:{1:d2}", box<int32_t>(1), box<int32_t>(6)), String(u"1:06"));
+    CHECK_EQ(String::Format(u"{0:N0}", box<int32_t>(16000)), String(u"16,000"));
+    CHECK_EQ(String::Format(u"{0:0.00}", box<float>(2.5f)), String(u"2.50"));
+    // A lone object[] is the params array itself (Board's game-over stat line passes seven values that way).
+    {
+        auto args = New<Array<Ref<Object>>>(2);
+        (*args)[0] = box<int32_t>(7);
+        (*args)[1] = String(u"z");
+        CHECK_EQ(String::Format(u"{0:d2}/{1}", args), String(u"07/z"));
+    }
     CHECK_THROWS(FormatException, String::Format(u"{1}", 1));
     CHECK_THROWS(FormatException, String::Format(u"{0", 1));
 }

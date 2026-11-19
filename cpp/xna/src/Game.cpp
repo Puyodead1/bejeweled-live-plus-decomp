@@ -194,39 +194,52 @@ void MaybeAutoInput()
 
 // Debug aid: BJ_SCREENSHOT=<file.bmp> saves the back buffer once BJ_SCREENSHOT_FRAME frames (default 600; a comma
 // list takes several, named <file>-<frame>.bmp) have been drawn, so a run can be checked without watching the window.
-// BJ_EXIT_AFTER_SCREENSHOT=1 then quits after the last one.
-void MaybeScreenshot(SDL_Window* window)
+// BJ_EXIT_AFTER_SCREENSHOT=1 then quits after the last one. BJ_SCREENSHOT_UPDATE=a,b,... counts Update calls instead of
+// drawn frames (the first draw at or after each), as the C# build's GameMain does, for side-by-side comparisons.
+long gUpdateCount = 0;  // Game::Update calls so far
+
+// Returns true when the run should end (the last screenshot was taken and BJ_EXIT_AFTER_SCREENSHOT is set).
+bool MaybeScreenshot(SDL_Window* window, long updates)
 {
     static const char* path = std::getenv("BJ_SCREENSHOT");
-    static const std::vector<long> frames = ParseFrames(std::getenv("BJ_SCREENSHOT_FRAME"), 600L);
+    static const char* byUpdate = std::getenv("BJ_SCREENSHOT_UPDATE");
+    static const std::vector<long> frames = ParseFrames(byUpdate && *byUpdate ? byUpdate : std::getenv("BJ_SCREENSHOT_FRAME"), 600L);
     static long drawn = 0;
-    if (path == nullptr || *path == 0) return;
+    static size_t taken = 0;
+    if (path == nullptr || *path == 0) return false;
     ++drawn;
-    auto hit = std::find(frames.begin(), frames.end(), drawn);
-    if (hit == frames.end()) return;
+    long at = drawn;
+    if (byUpdate && *byUpdate)
+    {
+        if (taken >= frames.size() || updates < frames[taken]) return false;
+        at = frames[taken++];
+    }
+    else if (std::find(frames.begin(), frames.end(), drawn) == frames.end())
+        return false;
     std::string file = path;
     if (frames.size() > 1)
     {
         size_t dot = file.find_last_of('.');
-        file.insert(dot == std::string::npos ? file.size() : dot, "-" + std::to_string(drawn));
+        file.insert(dot == std::string::npos ? file.size() : dot, "-" + std::to_string(at));
     }
-    const long frame = drawn;
-    const bool last = drawn == *std::max_element(frames.begin(), frames.end());
+    const long frame = at;
+    const bool last = at == *std::max_element(frames.begin(), frames.end());
     int w = 0, h = 0;
     SDL_GL_GetDrawableSize(window, &w, &h);
     std::vector<uint8_t> pixels(size_t(w) * size_t(h) * 4);
     bj::gl::glBindFramebuffer(GL_FRAMEBUFFER, 0);
     bj::gl::glReadPixels(0, 0, w, h, GL_RGBA, GL_UNSIGNED_BYTE, pixels.data());
     SDL_Surface* surface = SDL_CreateRGBSurfaceWithFormat(0, w, h, 32, SDL_PIXELFORMAT_ABGR8888);
-    if (surface == nullptr) return;
+    if (surface == nullptr) return false;
     for (int y = 0; y < h; ++y)  // GL rows are bottom-up
         std::memcpy(static_cast<uint8_t*>(surface->pixels) + size_t(y) * size_t(surface->pitch),
                     pixels.data() + size_t(h - 1 - y) * size_t(w) * 4, size_t(w) * 4);
     SDL_SaveBMP(surface, file.c_str());
     SDL_FreeSurface(surface);
     SDL_Log("screenshot: %s (%dx%d, frame %ld)", file.c_str(), w, h, frame);
-    if (!last) return;
-    if (const char* e = std::getenv("BJ_EXIT_AFTER_SCREENSHOT"); e && *e && *e != '0') std::exit(0);
+    if (!last) return false;
+    if (const char* e = std::getenv("BJ_EXIT_AFTER_SCREENSHOT"); e && *e && *e != '0') return true;
+    return false;
 }
 
 }  // namespace
@@ -543,6 +556,7 @@ void Game::Tick()
             gameTime_->SetTotalGameTime(total_);
             gameTime_->SetIsRunningSlowly(steps > 1);
             Update(gameTime_);
+            ++gUpdateCount;
             ::Microsoft::Xna::Framework::Media::MediaPlayer::Pump();
         }
         gameTime_->SetElapsedGameTime(::cs::TimeSpan::FromTicks(targetElapsed_.Ticks() * steps));
@@ -554,12 +568,13 @@ void Game::Tick()
         accumulated_ = ::cs::TimeSpan();
         gameTime_->SetTotalGameTime(total_);
         Update(gameTime_);
+        ++gUpdateCount;
         ::Microsoft::Xna::Framework::Media::MediaPlayer::Pump();
     }
     if (exitRequested_) return;
 
     Draw(gameTime_);
-    MaybeScreenshot(P().window);
+    if (MaybeScreenshot(P().window, gUpdateCount)) Exit();
     MaybeAutoInput();
     SDL_GL_SwapWindow(P().window);
 }

@@ -49,7 +49,9 @@ void DiamondEffect::Update()
         }
         if (::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), ::BejeweledLivePlus::GlobalMembers::M(15)) == 0)
         {
-            ::cs::Ref<::BejeweledLivePlus::Bej3Graphics::DiamondEffect_Sparkle> item = ::cs::New<::BejeweledLivePlus::Bej3Graphics::DiamondEffect_Sparkle>(::BejeweledLivePlus::Misc::Common::Rand(1.0f), ::BejeweledLivePlus::Misc::Common::Rand(1.0f), 0);
+            const auto ord52_0 = ::BejeweledLivePlus::Misc::Common::Rand(1.0f);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord52_1 = ::BejeweledLivePlus::Misc::Common::Rand(1.0f);
+            ::cs::Ref<::BejeweledLivePlus::Bej3Graphics::DiamondEffect_Sparkle> item = ::cs::New<::BejeweledLivePlus::Bej3Graphics::DiamondEffect_Sparkle>(ord52_0, ord52_1, 0);
             this->mSubImgs[i]->mSparkles->Add(item);
         }
     }

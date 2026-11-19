@@ -49,6 +49,8 @@ namespace detail {
 struct AdoptTag {};
 inline constexpr AdoptTag adopt{};
 extern std::atomic<int64_t> liveObjects;
+extern const bool trackObjects;  // BJ_TRACK_OBJECTS set: every live object is registered, for Object::WriteCensus
+void TrackObject(Object* o, bool alive);
 }  // namespace detail
 
 class Object
@@ -56,7 +58,11 @@ class Object
 public:
     // The count starts at 1 and New<T> adopts that reference. Taking Refs to `this` inside a constructor is
     // therefore safe: they can't drop the count to zero before construction finishes.
-    Object() noexcept : refs_(1) { detail::liveObjects.fetch_add(1, std::memory_order_relaxed); }
+    Object() noexcept : refs_(1)
+    {
+        detail::liveObjects.fetch_add(1, std::memory_order_relaxed);
+        if (detail::trackObjects) detail::TrackObject(this, true);
+    }
     Object(const Object&) = delete;
     Object& operator=(const Object&) = delete;
     virtual ~Object();
@@ -78,6 +84,9 @@ public:
 
     // Number of objects alive, for leak checks.
     static int64_t LiveObjects() noexcept { return detail::liveObjects.load(std::memory_order_relaxed); }
+    // With BJ_TRACK_OBJECTS set, writes the live objects counted by type (most first) to the file at `path`; false
+    // when tracking is off or the file can't be written.
+    static bool WriteCensus(const char* path);
 
 private:
     static constexpr int32_t kDestroying = INT32_MIN / 2;

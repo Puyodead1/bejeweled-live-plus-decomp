@@ -534,7 +534,9 @@ void Piece::Update()
                     effect->mImage = (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_SPARKLET_FAT);
                 }
                 effect->mDY = ::BejeweledLivePlus::GlobalMembers::M(-0.4f) + (::BejeweledLivePlus::Misc::GlobalMembersUtils::GetRandFloat() * ::BejeweledLivePlus::GlobalMembers::M(0.15f));
-                effect->mColor = ::SexyFramework::Graphics::Color(::BejeweledLivePlus::GlobalMembers::M(128), ::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), ::BejeweledLivePlus::GlobalMembers::M(32)) + ::BejeweledLivePlus::GlobalMembers::M(48), ::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), ::BejeweledLivePlus::GlobalMembers::M(24)) + ::BejeweledLivePlus::GlobalMembers::M(24));
+                const auto ord537_0 = ::BejeweledLivePlus::Misc::Common::Rand();  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+                const auto ord537_1 = ::BejeweledLivePlus::Misc::Common::Rand();
+                effect->mColor = ::SexyFramework::Graphics::Color(::BejeweledLivePlus::GlobalMembers::M(128), ::cs::Rem<int32_t>(ord537_0, ::BejeweledLivePlus::GlobalMembers::M(32)) + ::BejeweledLivePlus::GlobalMembers::M(48), ::cs::Rem<int32_t>(ord537_1, ::BejeweledLivePlus::GlobalMembers::M(24)) + ::BejeweledLivePlus::GlobalMembers::M(24));
                 bool flag4 = (this->mBoard->mWantsReddishFlamegems && (::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), ::BejeweledLivePlus::GlobalMembers::M(3)) <= ::BejeweledLivePlus::GlobalMembers::M(0))) && (effectsManager == this->mBoard->mPreFXManager);
                 if ((this->mColor == 3) || flag4)
                 {

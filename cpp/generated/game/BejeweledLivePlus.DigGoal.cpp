@@ -2493,7 +2493,9 @@ bool DigGoal::TriggerDigPiece(::cs::Ref<::BejeweledLivePlus::Piece> theFromPiece
                             goldCollectEffect2->mVal = (eTreasureType == ::BejeweledLivePlus::ETreasureType::eTreasure_Gem ? this->mGemValue : this->mGoldValue);
                             goldCollectEffect2->mImageId = num8;
                             goldCollectEffect2->mSrcImageId = num8;
-                            goldCollectEffect2->mStartPoint = ::SexyFramework::Misc::Point(::cs::FloatToInt<int32_t>(((static_cast<float>(this->mQuestBoard->GetBoardX()) + thePiece->mX) + static_cast<float>((::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mX)) + static_cast<float>(::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), (::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mWidth))), ::cs::FloatToInt<int32_t>(((static_cast<float>(this->mQuestBoard->GetBoardY()) + thePiece->mY) + static_cast<float>((::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mY)) + static_cast<float>(::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), (::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mHeight))));
+                            const auto ord2496_0 = ::BejeweledLivePlus::Misc::Common::Rand();  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+                            const auto ord2496_1 = ::BejeweledLivePlus::Misc::Common::Rand();
+                            goldCollectEffect2->mStartPoint = ::SexyFramework::Misc::Point(::cs::FloatToInt<int32_t>(((static_cast<float>(this->mQuestBoard->GetBoardX()) + thePiece->mX) + static_cast<float>((::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mX)) + static_cast<float>(::cs::Rem<int32_t>(ord2496_0, (::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mWidth))), ::cs::FloatToInt<int32_t>(((static_cast<float>(this->mQuestBoard->GetBoardY()) + thePiece->mY) + static_cast<float>((::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mY)) + static_cast<float>(::cs::Rem<int32_t>(ord2496_1, (::BejeweledLivePlus::DigGoal::EnsureCctor_(), ::BejeweledLivePlus::DigGoal::TriggerDigPiece_goldCollectRect).mHeight))));
                             goldCollectEffect2->mTargetPoint = ::SexyFramework::Misc::Point(point2.mX, point2.mY);
                             goldCollectEffect2->mTimeMod = ::BejeweledLivePlus::Misc::GlobalMembersUtils::GetRandFloatU() * ::BejeweledLivePlus::GlobalMembers::M(0.5f);
                             goldCollectEffect2->mLayerOnTop = false;
@@ -2580,7 +2582,9 @@ void DigGoal::CreateRockFragments(::cs::Ref<::BejeweledLivePlus::Piece> i_piece,
         int32_t num2 = (::BejeweledLivePlus::ConstantsWP::EnsureCctor_(), ::BejeweledLivePlus::ConstantsWP::DIG_BOARD_BROWN_ROCK_BASE_COUNT) + ::BejeweledLivePlus::Misc::Common::Rand((::BejeweledLivePlus::ConstantsWP::EnsureCctor_(), ::BejeweledLivePlus::ConstantsWP::DIG_BOARD_BROWN_ROCK_RAND_COUNT));
         for (int32_t i = 0; i < num2; i++)
         {
-            this->CreateRockFragment(::cs::FloatToInt<int32_t>((i_piece->CX() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(::BejeweledLivePlus::Misc::Common::Rand(num))), ::cs::FloatToInt<int32_t>((i_piece->CY() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(::BejeweledLivePlus::Misc::Common::Rand(num))), (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_WALLROCKS_SMALL_BROWN), static_cast<float>(::BejeweledLivePlus::GlobalMembers::MS(10)));
+            const auto ord2583_0 = ::BejeweledLivePlus::Misc::Common::Rand(num);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord2583_1 = ::BejeweledLivePlus::Misc::Common::Rand(num);
+            this->CreateRockFragment(::cs::FloatToInt<int32_t>((i_piece->CX() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(ord2583_0)), ::cs::FloatToInt<int32_t>((i_piece->CY() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(ord2583_1)), (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_WALLROCKS_SMALL_BROWN), static_cast<float>(::BejeweledLivePlus::GlobalMembers::MS(10)));
         }
         return;
     }
@@ -2588,12 +2592,16 @@ void DigGoal::CreateRockFragments(::cs::Ref<::BejeweledLivePlus::Piece> i_piece,
     int32_t num3 = (::BejeweledLivePlus::ConstantsWP::EnsureCctor_(), ::BejeweledLivePlus::ConstantsWP::DIG_BOARD_MEDIUM_ROCK_BASE_COUNT) + ::BejeweledLivePlus::Misc::Common::Rand((::BejeweledLivePlus::ConstantsWP::EnsureCctor_(), ::BejeweledLivePlus::ConstantsWP::DIG_BOARD_MEDIUM_ROCK_RAND_COUNT));
     for (int32_t j = 0; j < num3; j++)
     {
-        this->CreateRockFragment(::cs::FloatToInt<int32_t>((i_piece->CX() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(::BejeweledLivePlus::Misc::Common::Rand(num))), ::cs::FloatToInt<int32_t>((i_piece->CY() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(::BejeweledLivePlus::Misc::Common::Rand(num))), (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_WALLROCKS_MEDIUM), static_cast<float>(::BejeweledLivePlus::GlobalMembers::MS(6)));
+        const auto ord2591_0 = ::BejeweledLivePlus::Misc::Common::Rand(num);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+        const auto ord2591_1 = ::BejeweledLivePlus::Misc::Common::Rand(num);
+        this->CreateRockFragment(::cs::FloatToInt<int32_t>((i_piece->CX() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(ord2591_0)), ::cs::FloatToInt<int32_t>((i_piece->CY() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(ord2591_1)), (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_WALLROCKS_MEDIUM), static_cast<float>(::BejeweledLivePlus::GlobalMembers::MS(6)));
     }
     num3 = (::BejeweledLivePlus::ConstantsWP::EnsureCctor_(), ::BejeweledLivePlus::ConstantsWP::DIG_BOARD_SMALL_ROCK_BASE_COUNT) + ::BejeweledLivePlus::Misc::Common::Rand((::BejeweledLivePlus::ConstantsWP::EnsureCctor_(), ::BejeweledLivePlus::ConstantsWP::DIG_BOARD_SMALL_ROCK_RAND_COUNT));
     for (int32_t k = 0; k < num3; k++)
     {
-        this->CreateRockFragment(::cs::FloatToInt<int32_t>((i_piece->CX() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(::BejeweledLivePlus::Misc::Common::Rand(num))), ::cs::FloatToInt<int32_t>((i_piece->CY() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(::BejeweledLivePlus::Misc::Common::Rand(num))), (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_WALLROCKS_SMALL), static_cast<float>(::BejeweledLivePlus::GlobalMembers::MS(8)));
+        const auto ord2596_0 = ::BejeweledLivePlus::Misc::Common::Rand(num);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+        const auto ord2596_1 = ::BejeweledLivePlus::Misc::Common::Rand(num);
+        this->CreateRockFragment(::cs::FloatToInt<int32_t>((i_piece->CX() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(ord2596_0)), ::cs::FloatToInt<int32_t>((i_piece->CY() - static_cast<float>(::cs::Div<int32_t>(num, 2))) + static_cast<float>(ord2596_1)), (::BejeweledLivePlus::GlobalMembersResourcesWP::EnsureCctor_(), ::BejeweledLivePlus::GlobalMembersResourcesWP::IMAGE_WALLROCKS_SMALL), static_cast<float>(::BejeweledLivePlus::GlobalMembers::MS(8)));
     }
 }
 void DigGoal::CreateRockFragment(int32_t theX, int32_t theY, ::cs::Ref<::SexyFramework::Graphics::Image> theImage, float theSpeed)
@@ -2823,7 +2831,9 @@ void DigGoal::NewGame()
                 {
                     break;
                 }
-                ::cs::Ref<::BejeweledLivePlus::Piece> piece = this->mQuestBoard->mBoard->at(::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), 8), ::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), 8));
+                const auto ord2826_0 = ::BejeweledLivePlus::Misc::Common::Rand();  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+                const auto ord2826_1 = ::BejeweledLivePlus::Misc::Common::Rand();
+                ::cs::Ref<::BejeweledLivePlus::Piece> piece = this->mQuestBoard->mBoard->at(::cs::Rem<int32_t>(ord2826_0, 8), ::cs::Rem<int32_t>(ord2826_1, 8));
                 if ((piece->mFlags == 0) && (piece->mColor != (-1)))
                 {
                     piece->mColor = ::cs::Rem<int32_t>(::BejeweledLivePlus::Misc::Common::Rand(), 7);

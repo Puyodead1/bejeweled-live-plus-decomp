@@ -83,7 +83,9 @@ int32_t FreeEmitter::GetRandomizedLife()
 {
     ::cs::Ref<::SexyFramework::PIL::FreeEmitterSettings> freeEmitterSettings = ::cs::as<::SexyFramework::PIL::FreeEmitterSettings>(this->mSettingsTimeLine->mCurrentSettings);
     ::cs::Ref<::SexyFramework::PIL::FreeEmitterVariance> freeEmitterVariance = ::cs::as<::SexyFramework::PIL::FreeEmitterVariance>(this->mVarianceTimeLine->mCurrentSettings);
-    int32_t num = (freeEmitterSettings->get_mLife() - ::cs::FloatToInt<int32_t>(::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(freeEmitterVariance->get_mLifeVar(), 2))))) + ::cs::FloatToInt<int32_t>(::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(freeEmitterVariance->get_mLifeVar(), 2))));
+    const auto ord86_0 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(freeEmitterVariance->get_mLifeVar(), 2)));  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+    const auto ord86_1 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(freeEmitterVariance->get_mLifeVar(), 2)));
+    int32_t num = (freeEmitterSettings->get_mLife() - ::cs::FloatToInt<int32_t>(ord86_0)) + ::cs::FloatToInt<int32_t>(ord86_1);
     return 10 * num;
 }
 ::cs::Ref<::SexyFramework::PIL::LifetimeSettings> FreeEmitter::AddLifetimeKeyFrame(float pct, ::cs::Ref<::SexyFramework::PIL::LifetimeSettings> s, float second_frame_pct, bool make_new)

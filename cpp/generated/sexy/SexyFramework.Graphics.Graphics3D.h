@@ -5,7 +5,7 @@ namespace SexyFramework::Graphics {
 class Graphics3D : public virtual ::cs::Object
 {
 public:
-    ::cs::Ref<::SexyFramework::Graphics::Graphics> mGraphics{};
+    ::cs::Ptr<::SexyFramework::Graphics::Graphics> mGraphics{};  // back-reference to the owning Graphics (a Ref leaks both)
     ::cs::Ref<::SexyFramework::Graphics::RenderDevice3D> mRenderDevice{};
     ::cs::Ref<::SexyFramework::Graphics::HRenderContext> mRenderContext{};
     Graphics3D(::cs::Ref<::SexyFramework::Graphics::Graphics> inGraphics, ::cs::Ref<::SexyFramework::Graphics::RenderDevice3D> inRenderDevice, ::cs::Ref<::SexyFramework::Graphics::HRenderContext> inRenderContext);

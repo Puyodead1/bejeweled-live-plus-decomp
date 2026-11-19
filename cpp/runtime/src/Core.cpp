@@ -3,10 +3,15 @@
 #include "cs/StaticInit.h"
 #include "cs/String.h"
 
+#include <algorithm>
+#include <cstdio>
 #include <cstdlib>
 #include <mutex>
 #include <string_view>
 #include <typeinfo>
+#include <unordered_map>
+#include <unordered_set>
+#include <vector>
 
 #if defined(__GNUC__)
 #include <cxxabi.h>
@@ -16,9 +21,54 @@ namespace cs {
 
 namespace detail {
 std::atomic<int64_t> liveObjects{0};
+const bool trackObjects = [] {
+    const char* e = std::getenv("BJ_TRACK_OBJECTS");
+    return e != nullptr && *e != 0 && *e != '0';
+}();
+
+namespace {
+std::mutex& TrackedMutex()
+{
+    static std::mutex* m = new std::mutex;  // never destroyed: objects outlive static destruction
+    return *m;
+}
+std::unordered_set<Object*>& Tracked()
+{
+    static auto* s = new std::unordered_set<Object*>;
+    return *s;
+}
+}  // namespace
+
+void TrackObject(Object* o, bool alive)
+{
+    std::lock_guard<std::mutex> lock(TrackedMutex());
+    if (alive) Tracked().insert(o);
+    else Tracked().erase(o);
+}
+}  // namespace detail
+
+Object::~Object()
+{
+    detail::liveObjects.fetch_sub(1, std::memory_order_relaxed);
+    if (detail::trackObjects) detail::TrackObject(this, false);
 }
 
-Object::~Object() { detail::liveObjects.fetch_sub(1, std::memory_order_relaxed); }
+bool Object::WriteCensus(const char* path)
+{
+    if (!detail::trackObjects) return false;
+    std::unordered_map<std::string_view, int64_t> counts;
+    {
+        std::lock_guard<std::mutex> lock(detail::TrackedMutex());
+        for (Object* o : detail::Tracked()) counts[typeid(*o).name()]++;
+    }
+    std::vector<std::pair<std::string_view, int64_t>> rows(counts.begin(), counts.end());
+    std::sort(rows.begin(), rows.end(), [](const auto& a, const auto& b) { return a.second > b.second; });
+    std::FILE* f = std::fopen(path, "wb");
+    if (f == nullptr) return false;
+    for (const auto& [name, n] : rows) std::fprintf(f, "%lld %.*s\n", static_cast<long long>(n), static_cast<int>(name.size()), name.data());
+    std::fclose(f);
+    return true;
+}
 
 String Object::ToString()
 {

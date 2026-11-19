@@ -433,7 +433,11 @@ bool PopAnim::LoadSpriteDef(::cs::Ref<::SexyFramework::Misc::Buffer> theBuffer, 
                 }
                 if ((static_cast<int32_t>(num7) & (::SexyFramework::Widget::PopAnim::EnsureCctor_(), ::SexyFramework::Widget::PopAnim::MOVEFLAGS_HAS_COLOR)) != 0)
                 {
-                    pAObjectPos2->mColorInt = (((static_cast<int32_t>(theBuffer->ReadByte()) << 16) | (static_cast<int32_t>(theBuffer->ReadByte()) << 8)) | static_cast<int32_t>(theBuffer->ReadByte())) | (static_cast<int32_t>(theBuffer->ReadByte()) << 24);
+                    const auto ord436_0 = theBuffer->ReadByte();  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+                    const auto ord436_1 = theBuffer->ReadByte();
+                    const auto ord436_2 = theBuffer->ReadByte();
+                    const auto ord436_3 = theBuffer->ReadByte();
+                    pAObjectPos2->mColorInt = (((static_cast<int32_t>(ord436_0) << 16) | (static_cast<int32_t>(ord436_1) << 8)) | static_cast<int32_t>(ord436_2)) | (static_cast<int32_t>(ord436_3) << 24);
                 }
                 if ((static_cast<int32_t>(num7) & (::SexyFramework::Widget::PopAnim::EnsureCctor_(), ::SexyFramework::Widget::PopAnim::MOVEFLAGS_HAS_ANIMFRAMENUM)) != 0)
                 {

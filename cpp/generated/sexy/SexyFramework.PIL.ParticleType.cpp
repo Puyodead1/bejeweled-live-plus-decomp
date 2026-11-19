@@ -234,7 +234,14 @@ int32_t ParticleType::GetRandomizedLife()
     {
         return -1;
     }
-    num = (this->mUseNewLifeRandomization ? particleSettings->get_mLife() + ::cs::FloatToInt<int32_t>(::SexyFramework::Common::SAFE_RAND(static_cast<float>(particleVariance->get_mLifeVar()))) : (particleSettings->get_mLife() - ::cs::FloatToInt<int32_t>(::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(particleVariance->get_mLifeVar(), 2))))) + ::cs::FloatToInt<int32_t>(::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(particleVariance->get_mLifeVar(), 2)))));
+    if (this->mUseNewLifeRandomization)
+        num = particleSettings->get_mLife() + ::cs::FloatToInt<int32_t>(::SexyFramework::Common::SAFE_RAND(static_cast<float>(particleVariance->get_mLifeVar())));
+    else
+    {
+        const auto ord237_0 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(particleVariance->get_mLifeVar(), 2)));  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+        const auto ord237_1 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(particleVariance->get_mLifeVar(), 2)));
+        num = (particleSettings->get_mLife() - ::cs::FloatToInt<int32_t>(ord237_0)) + ::cs::FloatToInt<int32_t>(ord237_1);
+    }
     if (num < 0)
     {
         num = 0;
@@ -327,11 +334,15 @@ float ParticleType::GetSpawnAngle()
 {
     if (this->mInitAngleStep == 0.0f)
     {
-        return (this->mInitAngle - ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f)) + ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f);
+        const auto ord330_0 = ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+        const auto ord330_1 = ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f);
+        return (this->mInitAngle - ord330_0) + ord330_1;
     }
     if (::SexyFramework::Common::_eq(this->mLastSpawnAngle, 3.4028235E+38f))
     {
-        this->mLastSpawnAngle = (this->mInitAngle - ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f)) + ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f);
+        const auto ord334_0 = ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+        const auto ord334_1 = ::SexyFramework::Common::FloatRange(0.0f, this->mAngleRange / 2.0f);
+        this->mLastSpawnAngle = (this->mInitAngle - ord334_0) + ord334_1;
     }
     else
     {

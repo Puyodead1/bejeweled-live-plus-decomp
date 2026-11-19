@@ -271,17 +271,73 @@ public class GameMain : Game
 			base.GraphicsDevice.Viewport = new Viewport(DesktopScreen.GameRect);
 			theApp.Draw(0);
 		}
+		MaybeScreenshot();
 		base.Draw(gameTime);
+	}
+
+	// Debug aid: BJ_SCREENSHOT=<file.png> with BJ_SCREENSHOT_UPDATE=a,b,... saves <file>-<n>.png at those app updates
+	// (ReplayHooks.AppUpdate); BJ_EXIT_AFTER_SCREENSHOT=1 exits after the last one.
+	private static readonly string sShotPath = Environment.GetEnvironmentVariable("BJ_SCREENSHOT");
+
+	private static readonly List<int> sShotUpdates = ParseShotUpdates(Environment.GetEnvironmentVariable("BJ_SCREENSHOT_UPDATE"));
+
+	private int mShotsTaken;
+
+	private static List<int> ParseShotUpdates(string s)
+	{
+		List<int> list = new List<int>();
+		if (!string.IsNullOrEmpty(s))
+		{
+			foreach (string item in s.Split(',', StringSplitOptions.RemoveEmptyEntries))
+			{
+				list.Add(int.Parse(item, CultureInfo.InvariantCulture));
+			}
+		}
+		return list;
+	}
+
+	private void MaybeScreenshot()
+	{
+		if (string.IsNullOrEmpty(sShotPath) || mShotsTaken >= sShotUpdates.Count || ReplayHooks.AppUpdate < sShotUpdates[mShotsTaken])
+		{
+			return;
+		}
+		int n = sShotUpdates[mShotsTaken++];
+		PresentationParameters pp = base.GraphicsDevice.PresentationParameters;
+		Color[] data = new Color[pp.BackBufferWidth * pp.BackBufferHeight];
+		base.GraphicsDevice.GetBackBufferData(data);
+		using (Texture2D tex = new Texture2D(base.GraphicsDevice, pp.BackBufferWidth, pp.BackBufferHeight))
+		{
+			tex.SetData(data);
+			string file = System.IO.Path.ChangeExtension(sShotPath, null) + "-" + n + ".png";
+			using System.IO.FileStream fs = System.IO.File.Create(file);
+			tex.SaveAsPng(fs, pp.BackBufferWidth, pp.BackBufferHeight);
+		}
+		if (mShotsTaken >= sShotUpdates.Count && Environment.GetEnvironmentVariable("BJ_EXIT_AFTER_SCREENSHOT") == "1")
+		{
+			Environment.Exit(0);
+		}
 	}
 
 	protected override void OnActivated(object sender, EventArgs args)
 	{
+		if (sKeepActive)
+		{
+			return;
+		}
 		theApp.OnActivated();
 		base.OnActivated(sender, args);
 	}
 
+	// Debug aid: BJ_KEEP_ACTIVE=1 ignores focus changes, so scripted runs don't pause in the background.
+	private static readonly bool sKeepActive = Environment.GetEnvironmentVariable("BJ_KEEP_ACTIVE") == "1";
+
 	protected override void OnDeactivated(object sender, EventArgs args)
 	{
+		if (sKeepActive)
+		{
+			return;
+		}
 		if (mIsLoading)
 		{
 			mElipseTime -= 2.0;
@@ -369,6 +425,7 @@ public class GameMain : Game
 
 	private void UpdateInput(GameTime gameTime)
 	{
+		ReplayHooks.OnAppUpdate();
 		if (mFullScreenRequested)
 		{
 			mFullScreenRequested = false;
@@ -398,6 +455,16 @@ public class GameMain : Game
 			}
 		}
 		theApp.GetTouchInputOffset(ref mGameOffsetX, ref mGameOffsetY);
+		if (ReplayHooks.Active)
+		{
+			// Scripted touches (ReplayHooks.cs) replace the mouse.
+			lock (mPointerEvents)
+			{
+				mPointerEvents.Clear();
+			}
+			ReplayHooks.Poll(SendReplayTouch);
+			return;
+		}
 		// Desktop port: the left mouse button acts as the single touch point the game tracks.
 		bool began = false;
 		while (true)
@@ -441,11 +508,34 @@ public class GameMain : Game
 		{
 			Console.Error.WriteLine("[input] " + phase.ToString() + " window=(" + windowX + "," + windowY + ") phone=(" + (int)vector.X + "," + (int)vector.Y + ") gameRect=" + DesktopScreen.GameRect.ToString() + " backbuffer=" + DesktopScreen.BackBufferWidth + "x" + DesktopScreen.BackBufferHeight);
 		}
-		mTouchX = vector.X;
-		mTouchY = vector.Y;
+		SendPhoneTouch(vector.X, vector.Y, (int)phase, DateTime.Now.TimeOfDay.TotalMilliseconds);
+	}
+
+	private void SendReplayTouch(float x, float y, int phaseValue, double timeMs, bool game)
+	{
+		if (game)
+		{
+			DeliverTouch(x, y, phaseValue, timeMs);
+		}
+		else
+		{
+			SendPhoneTouch(x, y, phaseValue, timeMs);
+		}
+	}
+
+	private void SendPhoneTouch(float phoneX, float phoneY, int phaseValue, double timeMs)
+	{
+		mTouchX = phoneX;
+		mTouchY = phoneY;
 		float num = (mTouchX - (float)mGameOffsetX) * mGameScaleRatio;
 		float num2 = (mTouchY - (float)mGameOffsetY) * mGameScaleRatio;
-		mTouch.SetTouchInfo(new SexyFramework.Misc.Point((int)num, (int)num2), phase, DateTime.Now.TimeOfDay.TotalMilliseconds);
+		DeliverTouch(num, num2, phaseValue, timeMs);
+	}
+
+	private void DeliverTouch(float num, float num2, int phaseValue, double timeMs)
+	{
+		_TouchPhase phase = (_TouchPhase)phaseValue;
+		mTouch.SetTouchInfo(new SexyFramework.Misc.Point((int)num, (int)num2), phase, timeMs);
 		switch (phase)
 		{
 		case _TouchPhase.TOUCH_BEGAN:

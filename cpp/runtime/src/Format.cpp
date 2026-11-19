@@ -1,6 +1,7 @@
 // Number formatting and parsing with .NET 8 invariant-culture semantics.
 #include "cs/Exceptions.h"
 #include "cs/String.h"
+#include "cs/Array.h"
 
 #include <charconv>
 #include <cmath>
@@ -8,6 +9,7 @@
 #include <cstring>
 #include <limits>
 #include <string>
+#include <vector>
 
 namespace cs {
 
@@ -558,6 +560,23 @@ String FormatNumber(double v, std::u16string_view spec, bool isSingle)
 
 namespace detail {
 
+FormatArg FormatArgFromObject(Object* o)
+{
+    if (auto* b = dynamic_cast<Box<int32_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<int64_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<uint32_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<uint64_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<int16_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<uint16_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<int8_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<uint8_t>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<float>*>(o)) return MakeFormatArg(b->Value);
+    if (auto* b = dynamic_cast<Box<double>*>(o)) return MakeFormatArg(b->Value);
+    FormatArg a;
+    a.text = o->ToString();
+    return a;
+}
+
 String FormatImpl(const String& format, const FormatArg* args, int32_t count)
 {
     if (format.IsNull()) ThrowArgumentNull("format");
@@ -633,7 +652,12 @@ String FormatImpl(const String& format, const FormatArg* args, int32_t count)
         if (i >= n || f[i] != u'}') BadFormat();
         ++i;
         if (index >= count)
-            ThrowFormat("Index (zero based) must be greater than or equal to zero and less than the size of the argument list.");
+        {
+            // C#'s message, plus the format string and argument count (C# has no stack trace to point at the call here).
+            std::string msg = "Index (zero based) must be greater than or equal to zero and less than the size of the argument list. Format \"" +
+                              format.ToUtf8() + "\" with " + std::to_string(count) + " argument(s).";
+            ThrowFormat(msg.c_str());
+        }
 
         const FormatArg& a = args[index];
         String text;
@@ -862,5 +886,16 @@ template uint64_t Parse<uint64_t>(const String&);
 template float Parse<float>(const String&);
 template double Parse<double>(const String&);
 template bool Parse<bool>(const String&);
+
+namespace detail {
+String FormatParams(const String& format, Array<Ref<Object>>* args)
+{
+    if (args == nullptr) ThrowArgumentNull("args");
+    std::vector<FormatArg> list;
+    list.reserve(size_t(args->Length()));
+    for (int32_t i = 0; i < args->Length(); i++) list.push_back(MakeFormatArg((*args)[i]));
+    return FormatImpl(format, list.data(), int32_t(list.size()));
+}
+}  // namespace detail
 
 }  // namespace cs

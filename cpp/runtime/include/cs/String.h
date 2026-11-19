@@ -255,10 +255,17 @@ struct FormatArg
     String text;
 };
 
+// A boxed number formats as the number does, so `{1:d2}` applies to a boxed int as in C#; anything else as ToString().
+FormatArg FormatArgFromObject(Object* o);
+
 template <class T>
 FormatArg MakeFormatArg(const T& v)
 {
     FormatArg a;
+    if constexpr (IsRefLike<T>::value)
+    {
+        if (v.get() != nullptr) return FormatArgFromObject(static_cast<Object*>(v.get()));
+    }
     if constexpr (std::is_same_v<T, bool> || std::is_same_v<T, char16_t>)
         a.text = ToStr(v);
     else if constexpr (std::is_enum_v<T>)
@@ -277,6 +284,8 @@ FormatArg MakeFormatArg(const T& v)
 }
 
 String FormatImpl(const String& format, const FormatArg* args, int32_t count);
+// `string.Format(format, objectArray)`: C# passes an object[] as the params array itself, one argument per element.
+String FormatParams(const String& format, Array<Ref<Object>>* args);
 String ConcatImpl(const String* parts, size_t count);
 
 }  // namespace detail
@@ -286,6 +295,8 @@ String String::Format(const String& format, const A&... args)
 {
     if constexpr (sizeof...(A) == 0)
         return detail::FormatImpl(format, nullptr, 0);
+    else if constexpr (sizeof...(A) == 1 && (std::is_same_v<A, Ref<Array<Ref<Object>>>> && ...))
+        return detail::FormatParams(format, (args.get(), ...));
     else
     {
         const detail::FormatArg list[] = {detail::MakeFormatArg(args)...};

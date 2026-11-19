@@ -586,9 +586,20 @@ void Emitter::SpawnParticles(int32_t frame)
             particle->mMotionRand = (first->mSingle ? 0.0f : (this->mLastScale->get_mMotionRandScale() * (kfdata->get_mMotionRand() + ::SexyFramework::Common::FloatRange(0.0f, vardata->get_mMotionRandVar()))) / 100.0f);
             particle->SetXY(x, y);
             particle->mParentName = first->mName;
-            particle->mWeight = (first->mSingle ? 0.0f : (this->mLastScale->get_mWeightScale() * ((kfdata->get_mWeight() - ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mWeightVar(), 2)))) + ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mWeightVar(), 2))))) / ::SexyFramework::Misc::ModVal::M(2000.0f));
-            particle->mSpin = (this->mLastScale->get_mSpinScale() * ((kfdata->get_mSpin() - ::SexyFramework::Common::FloatRange(0.0f, vardata->get_mSpinVar() / 2.0f)) + ::SexyFramework::Common::FloatRange(0.0f, vardata->get_mSpinVar() / 2.0f))) / 10.0f;
-            particle->mBounce = this->mLastScale->get_mBounceScale() * ((static_cast<float>(kfdata->get_mBounce()) - ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mBounceVar(), 2)))) + ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mBounceVar(), 2))));
+            if (first->mSingle)
+                particle->mWeight = 0.0f;
+            else
+            {
+                const auto ord589_0 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mWeightVar(), 2)));  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+                const auto ord589_1 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mWeightVar(), 2)));
+                particle->mWeight = (this->mLastScale->get_mWeightScale() * ((kfdata->get_mWeight() - ord589_0) + ord589_1)) / ::SexyFramework::Misc::ModVal::M(2000.0f);
+            }
+            const auto ord590_0 = ::SexyFramework::Common::FloatRange(0.0f, vardata->get_mSpinVar() / 2.0f);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord590_1 = ::SexyFramework::Common::FloatRange(0.0f, vardata->get_mSpinVar() / 2.0f);
+            particle->mSpin = (this->mLastScale->get_mSpinScale() * ((kfdata->get_mSpin() - ord590_0) + ord590_1)) / 10.0f;
+            const auto ord591_0 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mBounceVar(), 2)));  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord591_1 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(vardata->get_mBounceVar(), 2)));
+            particle->mBounce = this->mLastScale->get_mBounceScale() * ((static_cast<float>(kfdata->get_mBounce()) - ord591_0) + ord591_1);
             if (particle->mBounce < 0.0f)
             {
                 particle->mBounce = 0.0f;
@@ -658,9 +669,15 @@ void Emitter::SpawnEmitters(int32_t frame)
             emitter->mX = x;
             emitter->mY = y;
             emitter->mMotionRand = (this->mLastScale->get_mMotionRandScale() * static_cast<float>(settings->get_mMotionRand() + ::SexyFramework::Common::IntRange(0, variance->get_mMotionRandVar()))) / 100.0f;
-            emitter->mWeight = (this->mLastScale->get_mWeightScale() * ((static_cast<float>(settings->get_mWeight()) - ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(variance->get_mWeightVar(), 2)))) + ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(variance->get_mWeightVar(), 2))))) / ::SexyFramework::Misc::ModVal::M(2000.0f);
-            emitter->mSpin = (this->mLastScale->get_mSpinScale() * ((settings->get_mSpin() - ::SexyFramework::Common::FloatRange(0.0f, variance->get_mSpinVar() / 2.0f)) + ::SexyFramework::Common::FloatRange(0.0f, variance->get_mSpinVar() / 2.0f))) / 10.0f;
-            emitter->mBounce = this->mLastScale->get_mBounceScale() * ((static_cast<float>(settings->get_mBounce()) - ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(variance->get_mBounceVar(), 2)))) + ::SexyFramework::Common::SAFE_RAND(static_cast<float>(variance->get_mBounceVar())));
+            const auto ord661_0 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(variance->get_mWeightVar(), 2)));  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord661_1 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(variance->get_mWeightVar(), 2)));
+            emitter->mWeight = (this->mLastScale->get_mWeightScale() * ((static_cast<float>(settings->get_mWeight()) - ord661_0) + ord661_1)) / ::SexyFramework::Misc::ModVal::M(2000.0f);
+            const auto ord662_0 = ::SexyFramework::Common::FloatRange(0.0f, variance->get_mSpinVar() / 2.0f);  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord662_1 = ::SexyFramework::Common::FloatRange(0.0f, variance->get_mSpinVar() / 2.0f);
+            emitter->mSpin = (this->mLastScale->get_mSpinScale() * ((settings->get_mSpin() - ord662_0) + ord662_1)) / 10.0f;
+            const auto ord663_0 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(::cs::Div<int32_t>(variance->get_mBounceVar(), 2)));  // C# evaluates operands left to right; C++ doesn't (tools/cs2cpp/OrderReport.cs)
+            const auto ord663_1 = ::SexyFramework::Common::SAFE_RAND(static_cast<float>(variance->get_mBounceVar()));
+            emitter->mBounce = this->mLastScale->get_mBounceScale() * ((static_cast<float>(settings->get_mBounce()) - ord663_0) + ord663_1);
             if (emitter->mBounce < 0.0f)
             {
                 emitter->mBounce = 0.0f;

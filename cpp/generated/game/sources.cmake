@@ -200,6 +200,7 @@ set(BJ_GENERATED_GAME_SOURCES
     ${CMAKE_CURRENT_LIST_DIR}/BejeweledLivePlus.FColor.cpp
     ${CMAKE_CURRENT_LIST_DIR}/BejeweledLivePlus.GameMain.cpp
     ${CMAKE_CURRENT_LIST_DIR}/BejeweledLivePlus.GameMain_TestData.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/ReplayHooks.cpp
     ${CMAKE_CURRENT_LIST_DIR}/BejeweledLivePlus.GlobalMembers.cpp
     ${CMAKE_CURRENT_LIST_DIR}/BejeweledLivePlus.GlobalMembers_HackGemColors.cpp
     ${CMAKE_CURRENT_LIST_DIR}/BejeweledLivePlus.GlobalMembers_HackPointColors.cpp
