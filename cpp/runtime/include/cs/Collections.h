@@ -408,7 +408,7 @@ public:
     Nullable(T v) : value_(std::move(v)), has_(true) {}
 
     bool HasValue() const noexcept { return has_; }
-    const T& Value() const
+    T Value() const
     {
         if (!has_) ThrowInvalidOperation("Nullable object must have a value.");
         return value_;

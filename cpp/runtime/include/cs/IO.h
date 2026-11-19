@@ -69,7 +69,7 @@ private:
     bool expandable_;
 };
 
-class FileStream final : public Stream
+class FileStream : public Stream
 {
 public:
     FileStream(const String& path, FileMode mode, FileAccess access = FileAccess::ReadWrite,

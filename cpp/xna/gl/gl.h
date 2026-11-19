@@ -20,4 +20,8 @@ const char* LoadFunctions();
 // `attributes` (a nullptr-terminated list). Throws std::runtime_error with the info log on failure.
 GLuint BuildProgram(const char* vertexSource, const char* fragmentSource, const char* const* attributes);
 
+// True on the thread that created the graphics device, the only one that makes GL calls (src/Game.cpp). Textures
+// made on other threads wait for it; see Texture2D in xna/Graphics.h.
+bool IsMainThread();
+
 }  // namespace bj::gl

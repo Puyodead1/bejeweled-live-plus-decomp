@@ -23,6 +23,13 @@ struct KeyValuePair
 
     KeyValuePair() = default;
     KeyValuePair(K key, V value) : Key(std::move(key)), Value(std::move(value)) {}
+
+    friend bool operator==(const KeyValuePair& a, const KeyValuePair& b)
+    {
+        return EqualityComparer<K>::Equals(a.Key, b.Key) && EqualityComparer<V>::Equals(a.Value, b.Value);
+    }
+    friend bool operator!=(const KeyValuePair& a, const KeyValuePair& b) { return !(a == b); }
+    int32_t GetHashCode() const { return EqualityComparer<K>::Hash(Key) * 31 + EqualityComparer<V>::Hash(Value); }
 };
 
 namespace detail {

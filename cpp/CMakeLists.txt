@@ -26,6 +26,13 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 if(NINTENDO_SWITCH)
     set(BJ_PLATFORM_SWITCH ON)
+    # The translated modules are OBJECT libraries, so the executable's link line names about a thousand object
+    # files: far over the Windows command-line limit the devkitPro make runs under. Pass them in a response file.
+    # Libraries stay on the command line: their /opt/devkitpro paths are only translated for the native linker there.
+    set(CMAKE_C_USE_RESPONSE_FILE_FOR_OBJECTS ON)
+    set(CMAKE_CXX_USE_RESPONSE_FILE_FOR_OBJECTS ON)
+    set(CMAKE_CXX_USE_RESPONSE_FILE_FOR_LIBRARIES OFF)
+    set(CMAKE_CXX_RESPONSE_FILE_LINK_FLAG "@")
 else()
     set(BJ_PLATFORM_DESKTOP ON)
 endif()
@@ -37,11 +44,17 @@ add_library(bj_options INTERFACE)
 if(MSVC)
     target_compile_options(bj_options INTERFACE /W4 /utf-8 /permissive- /Zc:__cplusplus /EHsc)
     target_compile_definitions(bj_options INTERFACE _CRT_SECURE_NO_WARNINGS NOMINMAX WIN32_LEAN_AND_MEAN)
+    # Release keeps symbols (embedded in the objects, so parallel builds never share a PDB): crash and
+    # BJ_THROW_TRACE stacks get names and lines.
+    add_compile_options($<$<CONFIG:Release>:/Z7>)
+    add_link_options($<$<CONFIG:Release>:/DEBUG:FULL> $<$<CONFIG:Release>:/OPT:REF> $<$<CONFIG:Release>:/OPT:ICF>)
 else()
     target_compile_options(bj_options INTERFACE -Wall -Wextra -fwrapv -fno-strict-aliasing)
 endif()
 
 enable_testing()
 add_subdirectory(runtime)
+include(cmake/Generated.cmake)
+add_subdirectory(bcl)
 add_subdirectory(xna)
 add_subdirectory(platform)

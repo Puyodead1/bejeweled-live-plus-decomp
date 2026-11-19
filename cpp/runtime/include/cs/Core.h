@@ -68,7 +68,11 @@ public:
     void AddRef() noexcept { refs_.fetch_add(1, std::memory_order_relaxed); }
     void Release() noexcept
     {
-        if (refs_.fetch_sub(1, std::memory_order_acq_rel) == 1) delete this;
+        if (refs_.fetch_sub(1, std::memory_order_acq_rel) != 1) return;
+        // Park the count far from zero, so a Ref taken and dropped while the destructor runs (a keep-alive in a
+        // method it calls, say) can't bring it back to zero and delete the object a second time.
+        refs_.store(kDestroying, std::memory_order_relaxed);
+        delete this;
     }
     int32_t RefCount() const noexcept { return refs_.load(std::memory_order_relaxed); }
 
@@ -76,6 +80,7 @@ public:
     static int64_t LiveObjects() noexcept { return detail::liveObjects.load(std::memory_order_relaxed); }
 
 private:
+    static constexpr int32_t kDestroying = INT32_MIN / 2;
     std::atomic<int32_t> refs_;
 };
 
@@ -152,6 +157,8 @@ public:
     explicit operator bool() const noexcept { return p_ != nullptr; }
     template <class I>
     decltype(auto) operator[](I&& index) const { return (*operator->())[std::forward<I>(index)]; }
+    auto begin() const { return operator->()->begin(); }
+    auto end() const { return operator->()->end(); }
 
 private:
     T* p_ = nullptr;
@@ -163,11 +170,20 @@ Ref<T> New(Args&&... args)
     return Ref<T>(new T(std::forward<Args>(args)...), detail::adopt);
 }
 
+// A strong reference to `this` held for a whole method, as a running method keeps its object alive in C#. The
+// transpiler emits it where a method may drop the last reference to its own object (tools/cs2cpp/KeepAlive.cs).
+template <class T>
+Ref<std::remove_const_t<T>> KeepAlive(T* self) noexcept
+{
+    return Ref<std::remove_const_t<T>>(const_cast<std::remove_const_t<T>*>(self));
+}
+
 namespace detail {
 template <class T> struct IsRefLike : std::false_type {};
 template <class T> struct IsRefLike<Ref<T>> : std::true_type {};
 template <class T> struct IsRefLike<Ptr<T>> : std::true_type {};
 
+inline const Object* Identity(std::nullptr_t) noexcept { return nullptr; }
 template <class P>
 const Object* Identity(const P& p) noexcept
 {
@@ -217,6 +233,10 @@ class Box final : public virtual Object
 {
 public:
     explicit Box(T v) : Value(std::move(v)) {}
+    // A boxed value prints, compares and hashes as the value does in C#. Defined in String.h, after ToStr.
+    String ToString() override;
+    bool Equals(const Ref<Object>& other) override;
+    int32_t GetHashCode() override;
     T Value;
 };
 

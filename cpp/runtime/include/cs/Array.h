@@ -56,6 +56,11 @@ public:
         return items_[size_t(i)];
     }
     T& operator[](uint32_t i) { return (*this)[int64_t(i)]; }
+    T& operator[](uint64_t i)
+    {
+        if (i >= uint64_t(items_.size())) ThrowIndexOutOfRange();
+        return items_[size_t(i)];
+    }
 
     T* data() noexcept { return items_.data(); }
     auto begin() noexcept { return items_.begin(); }

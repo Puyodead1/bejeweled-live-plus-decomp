@@ -1,0 +1,4404 @@
+{
+  "comment": "Fields that can close a reference cycle. \u0022weak\u0022 fields are cs::Ptr\u003CT\u003E (non-owning); edit a decision and set reviewed=true to keep it.",
+  "fields": {
+    "BejeweledLivePlus.Audio.BasicSound.m_SoundManager": {
+      "decision": "weak",
+      "type": "SexyFramework.Sound.SoundManager",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Audio.SoundEffects.mSounds": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cint, BejeweledLivePlus.Audio.Sound\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Audio.SoundEffects.m_SoundManager": {
+      "decision": "weak",
+      "type": "SexyFramework.Sound.SoundManager",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Audio.UpdatedSound.mSound": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Audio.Sound",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Badge.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Badge.mSmallIcon": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Badge.mSmallIconGray": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BadgeManager.mBadge": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Badge",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BadgeManager.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.ButterflyEffect.mOwner": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.ButterflyBoard",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.ButterflyEffect.mSparkles": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.ParticleEffect",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.CoinFlyEffect.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.DigBackground.mGoal": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.DigGoal",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.Effect.mFXManager": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.Effect.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.Effect.mPieceRel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.EffectsManager.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.EffectsManager.mHeightImageSharedRT": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedRenderTarget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Bej3Graphics.GoldCollectEffect.mGoal": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.DigGoal",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.GoldCollectEffect.mSparkles": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.GoldCollectEffect.mTileData": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.DigGoal.TileData",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Bej3Graphics.GraphicsOperation.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.GraphicsOperationChain.operationRef_": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.GraphicsOperationRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Bej3Graphics.GraphicsRecorder.mGraphicsOperations": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.GraphicsOperationChain",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Bej3Graphics.ParticleEffect.mPIEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Bej3Graphics.PopAnimEffect.mPopAnim": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PopAnim",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Bej3Graphics.TextNotifyEffect.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Bej3Graphics.TextNotifyEffect.mTexture": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Bej3P3DListener.g": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Graphics",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mAlphaImages": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CSexyFramework.Graphics.MemoryImage, SexyFramework.Graphics.MemoryImage\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mBlitzBackground": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.Background",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mBlitzBackgroundLo": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.Background",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mBoard": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mDefaultQuestDataParser": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.QuestDataParser",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mHighScoreMgr": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.HighScoreMgr",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mLastDataParser": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.QuestDataParser",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mLatestClickedBall": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mMainMenu": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.MainMenu",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mProfile": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Profile",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mQuestDataParser": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.QuestDataParser",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mQuestMenu": {
+      "decision": "strong",
+      "type": "QuestMenu",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mRestartRT": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedRenderTarget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mSecretMenu": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.SecretMenu",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mSecretModeDataParser": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.QuestDataParser",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mSoundPlayer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Audio.SoundEffects",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mSpeedModeDataParser": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.QuestDataParser",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mTooltipManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.TooltipManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mUnderDialogWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.UnderDialogWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mWarpTube3D": {
+      "decision": "strong",
+      "type": "SexyFramework.Mesh",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.BejeweledLivePlusApp.mWarpTubeCap3D": {
+      "decision": "strong",
+      "type": "SexyFramework.Mesh",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board\u002BMyPiece.piece": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.FS_aBulgeTriggerPieceSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CBejeweledLivePlus.Piece, int\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.FS_aDeferExplodeVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Piece\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.FS_aDeferLaserSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CBejeweledLivePlus.Piece, int\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.FS_aDeferPowerupMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CBejeweledLivePlus.Piece, BejeweledLivePlus.Pair\u003Cint, BejeweledLivePlus.Piece\u003E\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.FS_aDelayingPieceSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CBejeweledLivePlus.Piece, int\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.FS_aMatchedSets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.MatchSet\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.FS_aPowerupPieceSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CBejeweledLivePlus.Piece, int\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.FS_aTallyPieceSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CBejeweledLivePlus.Piece, int\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mAnnouncements": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.UI.Announcement\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mBackground": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.Background",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mBadgeManager": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.BadgeManager",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.mCheatPiece": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.mCountdownBarPIEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mDistortionPieces": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Piece\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mFlattenedImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.mForcedReleasedBflyPiece": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.mGameOverPiece": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.mHintButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mHyperspace": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Hyperspace",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mLevelBarPIEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mLightningStorms": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.LightningStorm\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mMessager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.Messager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mMouseUpPiece": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.mPieceMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cint, BejeweledLivePlus.Piece\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mPointsManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.PointsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mPostFXManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mPreFXManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mReplayButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mResetButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mRestartPrevImage": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Board.mSpeedFirePIEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mSwapDataVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.SwapData\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Board.mTimeSlider": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Slider",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.ButterflyBoard.mBiggerSpider": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PopAnim",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.ButterflyBoard.mLastButterflyEffect": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.ButterflyEffect",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.ButterflyBoard.mSpider": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PopAnim",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigBoard.mCogsAnim": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PopAnim",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigBoard.mRotatingCounter": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.RotatingCounter",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigGoal\u002BMyPiece.piece": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.DigGoal\u002BMyPiece.tile": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.DigGoal.TileData",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.DigGoal\u002BTileData.mBlingPIFx": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.BlingParticleEffect",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.DigGoal\u002BTileData.mGoldInnerFx": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.DigGoal.mDustFXManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigGoal.mGoldFx": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Bej3Graphics.GoldCollectEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigGoal.mGoldPointsFXManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigGoal.mIdToTileData": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cint, BejeweledLivePlus.DigGoal.TileData\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigGoal.mMessageFXManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.DigGoal.mMovingPieces": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Piece\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.GameMain.theApp": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.BejeweledLivePlusApp",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.HighScoreEntryLive.mGetProfileLock": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.HighScoreMgr.mHighScoreMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cstring, BejeweledLivePlus.HighScoreTable\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.HighScoreTable.leaderboardReader": {
+      "decision": "weak",
+      "type": "Microsoft.Xna.Framework.GamerServices.LeaderboardReader",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.HighScoreTable.mHighScoresLive": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.HighScoreEntryLive\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.HighScoreTable.mLeaderBoardReadLock": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.HighScoreTable.mManager": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.HighScoreMgr",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.LightningStorm.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.LightningStorm.mZaps": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.LightningZap\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.LightningZap.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.MatchSet.mPieces": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Piece\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.Background.mAnim": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.BkgPopAnim",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Misc.Background.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.Background.mResourceImageRef": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.Background.mSharedRenderTarget": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedRenderTarget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.BkgPopAnim.mBackground": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.Background",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Misc.CrystalBall.mGlowEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.CrystalBall.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.CrystalBall.mRayEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.FrameAnimation.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Misc.Messager.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Misc.Points.mApp": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.BejeweledLivePlusApp",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Misc.Points.mCachedImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.Points.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.ImageFont",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Misc.Points.mSubFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.ImageFont",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Misc.PointsManager.mPointsList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Misc.Points\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Misc.WorkerThread.mTaskArg": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Piece.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Piece.mBoundEffects": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Bej3Graphics.Effect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Piece.mOverlay": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Piece.mOverlayGlow": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Profile.mGetProfileLock": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Profile.mProfilePicture": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.QuestBoard.mEndLevelDialog": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.EndLevelDialog",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.QuestBoard.mGameOverAnnouncement": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.Announcement",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.QuestBoard.mHelpButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.QuestBoard.mQuestGoal": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.QuestGoal",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.QuestGoal.mQuestBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.QuestBoard",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.SimpleObjectPool.deadObjects_": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003Cobject\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.SpeedBoard.mTimeFXManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.SpeedCollectEffect.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.SpeedBoard",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.SpeedCollectEffect.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.SpeedCollectEffect.mSparkles": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.ParticleEffect",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.SpeedCollectEffect.mTimeBonusEffect": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.TimeBonusEffect",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.SwapData.mPiece1": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.SwapData.mPiece2": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Piece",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.AboutMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.AboutMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.AboutMenu.mMessageLabels": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Announcement.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.Announcement.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mBadgeEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mBadgeIcon": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mBadgeIconRef": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mBadgeManager": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.BadgeManager",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mBadgeRing": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mBadgeRingRef": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mBottomMessageLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mCloseButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.BadgeMenuContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mCumuBadgeScoreLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mSlideLeftButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenu.mSlideRightButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.BadgeMenuContainer.mMenu": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.BadgeMenu",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ButterflyEndLevelDialog.mButterflyBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.ButterflyBoard",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ClassicEndLevelDialog.mClassicBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.ClassicBoard",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.CreditsMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.CreditsMenu.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.CreditsMenuContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.CreditsMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.CreditsMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.CreditsMenuScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.DigGoalEndLevelDialog.mFXManager": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialog.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.EditProfileDialogImageContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialog.mEditNameButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialog.mGetPicLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialog.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialog.mImageLibraryScrollWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialog.mPlayerNameLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialog.mSaveButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EditProfileDialogImageContainer.mEditProfileDialog": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.EditProfileDialog",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.EditProfileDialogImageContainer.mSelectedImg": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.EndLevelDialog.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.EndLevelDialog.mBtns": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cint, SexyFramework.Widget.DialogButton\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EndLevelDialog.mHighScores": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.HighScoreEntryLive\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.EndLevelDialog.mRankBar": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.RankBarWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mDefaultWidgetsPostGame": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mDefaultWidgetsPreGame": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mEndGameContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.GameDetailMenuContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mHighScoresWidgetPreGame": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.HighScoresWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mModeDescriptionLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mPlayButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mSlideLeftButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mSlideRightButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenu.mSwipeMsgLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenuContainer.mGameCenterButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenuContainer.mHighScoresWidgetPostGame": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.HighScoresWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenuContainer.mRankBarWidget1": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.RankBarWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenuContainer.mSpecialGemsHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.GameDetailMenuContainer.mStatsHeaderLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpAndOptionsMenu.mAboutButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpAndOptionsMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpAndOptionsMenu.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.OptionsContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpAndOptionsMenu.mCreditsButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpAndOptionsMenu.mHelpButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpAndOptionsMenu.mLegalButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mAnimRefVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Resource.ResourceRef\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mCloseButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.HelpDialogContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mDisableHintLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mSlideLeftButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mSlideRightButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpDialog.mSwipeMsgLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HelpWindow.mPopAnims": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.PopAnim\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mBottomMessageLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mByAllTimeButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mByTodayButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.HighScoresMenuContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mMainMenuButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mPlayAgainButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mSlideLeftButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mSlideRightButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenu.mXBLButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HighScoresMenuContainer.mLockedScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.HintDialog.mNoHintsCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HintDialog.mScrollWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.HintDialog.mTextContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.TextContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.IntroDialog.mExtraMessageLabel1": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.IntroDialog.mExtraMessageLabel2": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.IntroDialog.mExtraMessageLabel3": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.IntroDialog.mExtraMessageLabel4": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.IntroDialog.mExtraMessageLabel5": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mAnalyticsCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mAnalyticsLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mAnalyticsLabelHeading": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mEULAButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mPrivacyButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.LegalMenu.mTermsButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenu.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.MainMenuScrollContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenu.mPartnerLogos": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.UI.PartnerLogo\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenu.mUserNameFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.MainMenuOptions.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuOptions.mHelpButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.MainMenuOptions.mOptionsButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuOptions.mPlayerNameLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuOptions.mProfileButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuOptions.mRankBarWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.RankBarWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.Tst1Button": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.ArrowButton",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.Tst2Button": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.ArrowButton",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mAchievementButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mButterflyButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mButtons": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Misc.CrystalBall\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mBuyFullGameButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mClassicButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mComingSoonButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mDiamondMineButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mLeaderBoardButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mLightningButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mScrollWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.MainMenuScrollContainer.mZenButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mBlitz1Button": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mBlitz2Button": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mClassicButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mMainMenuButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mQuestButton": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.ButtonWidget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mQuestModeButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mQuitButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mSecretModeButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.Menu.mZenButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.NewUserDialog.mNameWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3EditWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mAutoHintCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mAutoHintLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mFXImage": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.ImageWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mFXSlider": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Slider",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mMusicImage": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.ImageWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mMusicSlider": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Slider",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mMuteCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mMuteLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mTutorialCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mTutorialLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mVoiceImage": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.ImageWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsContainer.mVoiceSlider": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Slider",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsMenu.mAboutButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsMenu.mCreditsButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsMenu.mEULAButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsMenu.mHelpButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsMenu.mPrivacyButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.OptionsMenu.mTermsButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.PartnerLogo.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.PauseMenu.mHelpButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.PauseMenu.mMainMenuButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.PauseMenu.mOptionsContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.OptionsContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.PauseMenu.mPlayButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.PauseMenu.mRestartButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.PlayMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.PlayMenu.mClassicBackground": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.Background",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.PlayMenu.mMainMenu": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.MainMenu",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.PlayMenu.mQuitButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ProfileMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenu.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.ProfileMenuContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenu.mEditButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenu.mPlayerNameLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenu.mPlayerRankLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenu.mRankBarWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.RankBarWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenuBase.mPlayerImage": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.ImageWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenuButton.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenuButtonBadges.mNoBadgesMessageLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ProfileMenuButtonHighscores.mNoHighscoreMessageLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ProfileMenuButtonStats.mNoStatsMessageLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ProfileMenuContainer.mGoToBadgesButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenuContainer.mGoToHighscoresButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ProfileMenuContainer.mGoToStatsButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.RankBarWidget.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.RankBarWidget.mPrevFocus": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.RankBarWidget.mRankUpDialog": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.RankUpDialog",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.RankUpDialog.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.RankUpDialog.mMessageLabel2": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.RankUpDialog.mRankBarWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.RankBarWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.SpeedEndLevelDialog.mSpeedBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.SpeedBoard",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.StatsMenu.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.StatsMenuContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.StatsMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.StatsMenu.mProfileButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.StatsMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.TextContainer.mText": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.UnderDialogWidget.mShrunkScreen1": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.UnderDialogWidget.mShrunkScreen2": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ZenInfoDialog.mExtraMessageLabel1": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenInfoDialog.mExtraMessageLabel2": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenInfoDialog.mExtraMessageLabel3": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenInfoDialog.mExtraMessageLabel4": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenInfoDialog.mExtraMessageLabel5": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientSoundDescLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientSoundItemNameLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientSoundSelector": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3SlideSelector",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientSoundWidgets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientSwipeLeftButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientSwipeRightButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientVolumeLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mAmbientVolumeSlider": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Slider",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathModCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathModEnable": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathModWidgets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathMod_DescLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathMod_SpeedLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathMod_SpeedSlider": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Slider",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathMod_VisualIndicatorCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathMod_VisualIndicatorLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathMod_VolumeLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mBreathMod_VolumeSlider": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Slider",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mDescLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantraItemNameLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantraSelector": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3SlideSelector",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantraSwipeLeftButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantraSwipeRightButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantra_DescLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantra_SpeedVisibilityLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantra_SpeedVisibilitySlider": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Slider",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantra_SubliminalCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantra_SubliminalLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsContainer.mMantrasWidgets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mAmbientSoundBtn": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mBackButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mBreathModBtn": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mDescLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mMantrasBtn": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mResumeButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.UI.ZenOptionsMenu.mZenOptionsContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.ZenOptionsContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Button.mTypeImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3Dialog.mButtons": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.DialogButton\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Dialog.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Dialog.mMessageLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Dialog.mMouseInvisibleChildren": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.LinkedList\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Dialog.mTopButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mBej3Button": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mCheckListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.CheckboxListener",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mCheckbox": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Checkbox",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mContainedWidgets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mEnabledCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mExpandButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mHeadingWidgets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3Expander.mInfoButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3SlideSelector.mButtonListener": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Widget.Bej3ButtonListener",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3SlideSelector.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3SlideSelectorContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3SlideSelector.mEnabledCheckbox": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Checkbox",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3SlideSelector.mItems": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Widget.Bej3Button\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.Bej3SlideSelector.mSelectedItem": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3SlideSelector.mSlideListener": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Widget.Bej3SlideSelectorListener",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3Widget.mSlidingForDialog": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Dialog",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Bej3Widget.mTopButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.FloatingThing.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.HighScoresContainer.mEntryNumberLabels": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Widget.Label\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HighScoresContainer.mMenu": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.HighScoresMenuContainer",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.HighScoresContainer.mNameLabels": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Widget.HighScoreLabel\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HighScoresContainer.mPointLabels": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Widget.Label\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HighScoresContainer.mScoreTable": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.HighScoreTable",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.HighScoresWidget.mContainer": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.HighScoresContainer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HighScoresWidget.mScrollWidget": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3ScrollWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HighScoresWidget.mTopScoresHeadingLabel": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Label",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HyperspaceFallback.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.HyperspaceFallback.mFromBall": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HyperspaceFallback.mToBall": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.CrystalBall",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.HyperspaceWhirlpool.mBoard": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Board",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.ImageWidget.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Label.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.ImageFont",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.RotatingCounter.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.RotatingCounter.mSegs": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Widget.RotatingSeg\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.Widget.RotatingSeg.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.SpeedText.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.SpeedText.mOutlineImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Tooltip.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.Tooltip.mFontTitle": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "BejeweledLivePlus.Widget.TooltipManager.mTooltips": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBejeweledLivePlus.Widget.Tooltip\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BejeweledLivePlus.ZenBoard.mZenOptionsButton": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Widget.Bej3Button",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "BorderEffect.mFx": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false
+    },
+    "BorderEffect.mImg": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "BtnSparkleEffect.mAnchorBtn": {
+      "decision": "strong",
+      "type": "QuestMenuBtn",
+      "reviewed": false
+    },
+    "FloatyOrb.mLandFx": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false
+    },
+    "JeffLib.AfterEffectsTimeline.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "JeffLib.Animator.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "JeffLib.BonusText.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "JeffLib.BonusText.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "JeffLib.ExtraSexyButton.mButtonAnimation": {
+      "decision": "strong",
+      "type": "JeffLib.Animator",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "JeffLib.ExtraSexyButton.mDownAnimation": {
+      "decision": "strong",
+      "type": "JeffLib.Animator",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "JeffLib.ExtraSexyButton.mGIFMask": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "JeffLib.ExtraSexyButton.mOverAnimation": {
+      "decision": "strong",
+      "type": "JeffLib.Animator",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "JeffLib.FwooshImage.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "Microsoft.Xna.Framework.GamerServices.CompletedAsyncResult.\u003CAsyncState\u003Ek__BackingField": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "Microsoft.Xna.Framework.GamerServices.CompletedAsyncResult.\u003CResult\u003Ek__BackingField": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "Microsoft.Xna.Framework.GamerServices.GamerAsyncResult.\u003CAsyncState\u003Ek__BackingField": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "Microsoft.Xna.Framework.GamerServices.GamerAsyncResult.mResult": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "Microsoft.Xna.Framework.GamerServices.LeaderboardEntry.\u003CColumns\u003Ek__BackingField": {
+      "decision": "strong",
+      "type": "Microsoft.Xna.Framework.GamerServices.PropertyDictionary",
+      "reviewed": false
+    },
+    "Microsoft.Xna.Framework.GamerServices.LeaderboardReader.\u003CEntries\u003Ek__BackingField": {
+      "decision": "strong",
+      "type": "System.Collections.ObjectModel.ReadOnlyCollection\u003CMicrosoft.Xna.Framework.GamerServices.LeaderboardEntry\u003E",
+      "reviewed": false
+    },
+    "Microsoft.Xna.Framework.GamerServices.PropertyDictionary.mValues": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cstring, object\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestMenu.mAnnouncement": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.Announcement",
+      "reviewed": false
+    },
+    "QuestMenu.mBackButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false
+    },
+    "QuestMenu.mBackground": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.Misc.Background",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestMenu.mFanfare": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceRef",
+      "reviewed": false
+    },
+    "QuestMenu.mFanfareBkg": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceRef",
+      "reviewed": false
+    },
+    "QuestMenu.mLeftButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false
+    },
+    "QuestMenu.mPlayMenu": {
+      "decision": "strong",
+      "type": "BejeweledLivePlus.UI.PlayMenu",
+      "reviewed": false
+    },
+    "QuestMenu.mPostFXManager": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false
+    },
+    "QuestMenu.mPreFXManager": {
+      "decision": "weak",
+      "type": "BejeweledLivePlus.Bej3Graphics.EffectsManager",
+      "reviewed": false
+    },
+    "QuestMenu.mQuitButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false
+    },
+    "QuestMenu.mRightButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ButtonWidget",
+      "reviewed": false
+    },
+    "QuestMenuBtn.mIconImg": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "QuestObject\u002BImageConfig.mDestImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestObject.mBorderFx": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBorderEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestObject.mFloatyOrbs": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CFloatyOrb\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestObject.mGrayscaleAdd": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "QuestObject.mGrayscaleBase": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "QuestObject.mQuestMenu": {
+      "decision": "strong",
+      "type": "QuestMenu",
+      "reviewed": false
+    },
+    "QuestObject.mStreamers": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CStreamerEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestObject.mTransitionBorderFx": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CBorderEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestObject.mTransitionStreamers": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CStreamerEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "QuestObjectData.mObjImageMask": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.AELib.CompLayer.mSource": {
+      "decision": "strong",
+      "type": "SexyFramework.AELib.Layer",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.AELib.Composition.mLayers": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.AELib.CompLayer\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.AELib.Composition.mPreLayerDrawData": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.AELib.CompositionMgr.mCompositions": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cstring, SexyFramework.AELib.Composition\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.AELib.Layer.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false
+    },
+    "SexyFramework.CurvedVal.mLinkedVal": {
+      "decision": "strong",
+      "type": "SexyFramework.CurvedVal",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.App.ConfigItemKey.keys": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Drivers.App.ConfigItem\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Drivers.App.WP7AppDriver.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.App.WP7AppDriver.mContentManager": {
+      "decision": "weak",
+      "type": "Microsoft.Xna.Framework.Content.ContentManager",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.App.WP7AppDriver.mWP7Game": {
+      "decision": "strong",
+      "type": "Microsoft.Xna.Framework.Game",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.App.WP7AppDriver.mXNAGraphicsDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.Graphics.XNAGraphicsDriver",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Drivers.App.WP7ContentManager.mCustom": {
+      "decision": "strong",
+      "type": "System.Action\u003CSystem.IDisposable\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.File.XNAFile.mDataObject": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.File.XNAFile.mFileDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.File.XNAFileDriver",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.File.XNAFileDriver.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.File.XNAFileDriver.mContentManager": {
+      "decision": "weak",
+      "type": "Microsoft.Xna.Framework.Content.ContentManager",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNARenderDevice.GlobalRenderContex": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.HRenderContext",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNARenderDevice.mCurrentContex": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.HRenderContext",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNARenderDevice.mGame": {
+      "decision": "strong",
+      "type": "Microsoft.Xna.Framework.Game",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNARenderDevice.mGraphicsDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IGraphicsDriver",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNARenderDevice.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNARenderDevice.mStateMgr": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.Graphics.BaseXNAStateManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mLightStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSystem.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mMaterialStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mMiscStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSystem.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mRenderStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mSamplerStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSystem.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mStreamStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSystem.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mTextureStageStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSystem.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mTransformStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSystem.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.BaseXNAStateManager.mViewportStates": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.State\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.XNAGraphicsDriver.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.XNAGraphicsDriver.mMainGame": {
+      "decision": "strong",
+      "type": "Microsoft.Xna.Framework.Game",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.XNAGraphicsDriver.mScreenImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Graphics.XNAGraphicsDriver.mXNARenderDevice": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.Graphics.BaseXNARenderDevice",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Drivers.Graphics.XNATextureData.mDevice": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.Graphics.BaseXNARenderDevice",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Profile.FilesystemProfileData.mPlayer": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.Profile.UserProfile",
+      "reviewed": false
+    },
+    "SexyFramework.Drivers.Profile.UserProfile.mPlatformData": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IProfileData",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.ActiveFontLayer.mBaseFontLayer": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.FontLayer",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.DeviceImage.mDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IGraphicsDriver",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.FontData.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.FontData.mFontLayerList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.LinkedList\u003CSexyFramework.Graphics.FontLayer\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.FontData.mFontLayerMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cstring, SexyFramework.Graphics.FontLayer\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.FontLayer.mFontData": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.FontData",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.FontLayer.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.Graphics.mGraphics3D": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Graphics3D",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.Graphics.mRenderContext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.HRenderContext",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.Graphics.mRenderDevice": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderDevice",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.Graphics.mStateStack": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Stack\u003CSexyFramework.Graphics.GraphicsState\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.Graphics3D.mGraphics": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Graphics",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.Graphics3D.mRenderContext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.HRenderContext",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.Graphics3D.mRenderDevice": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderDevice3D",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.GraphicsState.mDestImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.GraphicsState.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.HRenderContext.mHandlePtr": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.Image.mAtlasImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.Image.mRenderData": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.ImageFont.mFontData": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.FontData",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.ImageFont.mFontImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.MemoryImage.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIBlocker.mActive": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIBlocker.mAngle": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIBlocker.mPoints": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIValue2D\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIBlocker.mPos": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue2D",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIDeflector.mActive": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIDeflector.mAngle": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIDeflector.mPoints": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIValue2D\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIDeflector.mPos": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue2D",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffect.mAdditiveList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIParticleInstance\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffect.mDef": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffectDef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffect.mFreeEmitterPool": {
+      "decision": "strong",
+      "type": "SexyFramework.Misc.ObjectPool\u003CSexyFramework.Graphics.PIFreeEmitterInstance\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffect.mLayerVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PILayer\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffect.mNormalList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIParticleInstance\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffect.mParticlePool": {
+      "decision": "strong",
+      "type": "SexyFramework.Misc.ObjectPool\u003CSexyFramework.Graphics.PIParticleInstance\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffect.mThumbnail": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIEffectBatch.mPIEffectList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffectDef.mEmitterVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIEmitter\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffectDef.mLayerDefVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PILayerDef\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEffectDef.mTextureVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PITexture\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEmitter.mParticleDefVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIParticleDef\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEmitterBase.mParticleGroup": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIParticleGroup",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEmitterInstance.mEmitterInstanceDef": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEmitterInstanceDef",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIEmitterInstance.mMaskImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEmitterInstance.mSuperEmitterGroup": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIParticleGroup",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEmitterInstanceDef.mPoints": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIValue2D\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIEmitterInstanceDef.mPosition": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue2D",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIForce.mActive": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIForce.mAngle": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIForce.mDirection": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIForce.mHeight": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIForce.mPos": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue2D",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIForce.mStrength": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIForce.mWidth": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIFreeEmitterInstance.mEmitter": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEmitterBase",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PILayer.mBkgImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PILayer.mEmitterInstanceVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIEmitterInstance\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PILayer.mLayerDef": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PILayerDef",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PILayerDef.mAngle": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PILayerDef.mBlockerVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIBlocker\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PILayerDef.mDeflectorVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIDeflector\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PILayerDef.mEmitterInstanceDefVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIEmitterInstanceDef\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PILayerDef.mForceVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIForce\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PILayerDef.mOffset": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIValue2D",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIParticleDef.mParent": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.PIEmitter",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIParticleGroup.mHead": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIParticleInstance",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIParticleGroup.mTail": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIParticleInstance",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIParticleInstance.mEmitterSrc": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEmitter",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIParticleInstance.mNext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIParticleInstance",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIParticleInstance.mParentFreeEmitter": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.PIFreeEmitterInstance",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIParticleInstance.mParticleDef": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIParticleDef",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PIParticleInstance.mPrev": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.PIParticleInstance",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.PITexture.mImageStrip": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PITexture.mImageVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.SharedImageRef\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIValue.mBezier": {
+      "decision": "strong",
+      "type": "SexyFramework.Misc.Bezier",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.PIValue2D.mBezier": {
+      "decision": "strong",
+      "type": "SexyFramework.Misc.Bezier",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderCommand.mFontLayer": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.ActiveFontLayer",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderCommand.mNext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderCommand",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderEffectAutoState.mRunHandle": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BContext\u002BJournalEntry.mNewValue": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.StateValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BContext\u002BJournalEntry.mOldValue": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.StateValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BContext\u002BJournalEntry.mState": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.State",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BContext.mChildContexts": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.Context\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BContext.mJournal": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.RenderStateManager.Context.JournalEntry\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BContext.mParentContext": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.RenderStateManager.Context",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mContextDefNext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.State",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mContextDefPrev": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.RenderStateManager.State",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mContextDefaultValue": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.StateValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mDirtyNext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.State",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mDirtyPrev": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.RenderStateManager.State",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mHardwareDefaultValue": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.StateValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mLastCommittedValue": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.StateValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mManager": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.RenderStateManager",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BState.mValue": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.StateValue",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager\u002BStateValue.mPtr": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager.mContextDefDummyHead": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.State",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager.mCurrentContext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.Context",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.RenderStateManager.mDefaultContext": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.Context",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderStateManager.mDirtyDummyHead": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderStateManager.State",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.RenderSurface.mPtr": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.SharedImage.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.SharedImageRef.mSharedImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.SharedImageRef.mUnsharedImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.SharedRenderTarget\u002BPool\u002BEntry.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.SharedRenderTarget\u002BPool\u002BEntry.mLockOwner": {
+      "decision": "weak",
+      "type": "SexyFramework.Graphics.SharedRenderTarget",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.SharedRenderTarget\u002BPool\u002BEntry.mScreenSurface": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderSurface",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.SharedRenderTarget\u002BPool.mEntries": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.SharedRenderTarget.Pool.Entry\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Graphics.SharedRenderTarget.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.DeviceImage",
+      "reviewed": false
+    },
+    "SexyFramework.Graphics.SharedRenderTarget.mScreenSurface": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.RenderSurface",
+      "reviewed": false
+    },
+    "SexyFramework.Mesh.mListener": {
+      "decision": "weak",
+      "type": "SexyFramework.MeshListener",
+      "reviewed": false
+    },
+    "SexyFramework.Mesh.mPieces": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.MeshPiece\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Mesh.mUserData": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.MeshPiece.mBumpTexture": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.MeshPiece.mTexture": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Misc.Bezier.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.ColorKeyManager.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Deflector.mSystem": {
+      "decision": "weak",
+      "type": "SexyFramework.PIL.System",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Deflector.mWaypointManager": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.WaypointManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Emitter.mAreaMask": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Emitter.mDebugMaskImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Emitter.mEmitters": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.Emitter\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Emitter.mFreeEmitterInfo": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.FreeEmitterInfo\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Emitter.mLastFEFrameSetting": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CSexyFramework.PIL.FreeEmitter, SexyFramework.PIL.FreeEmitterSettings\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Emitter.mParentEmitter": {
+      "decision": "weak",
+      "type": "SexyFramework.PIL.FreeEmitter",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Emitter.mParticleTypeInfo": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.ParticleTypeInfo\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Emitter.mParticles": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.Particle\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Emitter.mSuperEmitter": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.Emitter",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Emitter.mSystem": {
+      "decision": "weak",
+      "type": "SexyFramework.PIL.System",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Emitter.mWaypointManager": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.WaypointManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.EmitterUpdatePair.emitter": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.Emitter",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Force.mSystem": {
+      "decision": "weak",
+      "type": "SexyFramework.PIL.System",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Force.mWaypointManager": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.WaypointManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.FreeEmitter.mEmitter": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.Emitter",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.FreeEmitterInfo.first": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.FreeEmitter",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.MovableObject.mDeflectorCollMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CSexyFramework.PIL.Deflector, SexyFramework.PIL.DeflectorCollInfo\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Particle.mAlphaKeyManager": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.ColorKeyManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Particle.mColorKeyManager": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.ColorKeyManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.Particle.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.Particle.mParentType": {
+      "decision": "weak",
+      "type": "SexyFramework.PIL.ParticleType",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.ParticleType.mAlphaKeyManager": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.ColorKeyManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.ParticleType.mColorKeyManager": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.ColorKeyManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.ParticleType.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.ParticleTypeInfo.first": {
+      "decision": "strong",
+      "type": "SexyFramework.PIL.ParticleType",
+      "reviewed": false
+    },
+    "SexyFramework.PIL.System.mDeflectors": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.Deflector\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.System.mEmitterHandleMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cint, SexyFramework.PIL.Emitter\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.System.mEmitters": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.EmitterUpdatePair\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.System.mForces": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.Force\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.System.mParticlePool": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.PIL.Particle\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.PIL.WaypointManager.mCurve": {
+      "decision": "strong",
+      "type": "SexyFramework.Misc.Bezier",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.ProxyMusicInterface.mTargetInterface": {
+      "decision": "strong",
+      "type": "SexyFramework.MusicInterface",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.BaseRes.mGlobalPtr": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResGlobalPtr",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.BaseRes.mParent": {
+      "decision": "weak",
+      "type": "SexyFramework.Resource.ResourceManager",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.BaseRes.mResourceRef": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceRef",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.EncodingParser.mFile": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.PFILE",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.FontRes.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.FontRes.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.ImageRes.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedImageRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ListDataElement.mElementVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Resource.DataElement\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.PFILE.mFileHandler": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IFile",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.PIEffectRes.mPIEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.PopAnimRes.mPopAnim": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PopAnim",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.PropertiesParser.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.PropertiesParser.mXMLParser": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.XMLParser",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ResGlobalPtr.mResObject": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.ResGroup.mResList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Resource.BaseRes\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ResourceManager.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.ResourceManager.mCurResGroupList": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResGroup",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ResourceManager.mLoadCrit": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ResourceManager.mResFromPathMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cstring, SexyFramework.Resource.BaseRes\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ResourceManager.mResGroupMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cstring, SexyFramework.Resource.ResGroup\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ResourceManager.mXMLParser": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.XMLParser",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.ResourceRef.mBaseResP": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.BaseRes",
+      "reviewed": false
+    },
+    "SexyFramework.Resource.ResourceXmlReader.manager": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Resource.SingleDataElement.mValue": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.DataElement",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase\u002BWidgetSafeDeleteInfo.mWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.SexyAppBase.mAppDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IAppDriver",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mCritSect": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mDialogList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.LinkedList\u003CSexyFramework.Widget.Dialog\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mDialogMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003Cint, SexyFramework.Widget.Dialog\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mFileDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IFileDriver",
+      "reviewed": false
+    },
+    "SexyFramework.SexyAppBase.mGamepadDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IGamepadDriver",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mGetImageCritSect": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mGraphicsDriver": {
+      "decision": "strong",
+      "type": "SexyFramework.Drivers.IGraphicsDriver",
+      "reviewed": false
+    },
+    "SexyFramework.SexyAppBase.mImageFontSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.ImageFont\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mImageSetCritSect": {
+      "decision": "strong",
+      "type": "object",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mMemoryImageSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.MemoryImage\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mPIEffectSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.PIEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mPopAnimSet": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.PopAnim\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mResourceManager": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mSafeDeleteList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.LinkedList\u003CSexyFramework.SexyAppBase.WidgetSafeDeleteInfo\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mSharedImageMap": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.Dictionary\u003CSystem.Collections.Generic.KeyValuePair\u003Cstring, string\u003E, SexyFramework.Graphics.SharedImage\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mSharedRTPool": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.SharedRenderTarget.Pool",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mSoundManager": {
+      "decision": "strong",
+      "type": "SexyFramework.Sound.SoundManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.SexyAppBase.mWidgetInspectorCurWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.WidgetContainer",
+      "reviewed": false
+    },
+    "SexyFramework.SexyAppBase.mWidgetInspectorPickWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.WidgetContainer",
+      "reviewed": false
+    },
+    "SexyFramework.SexyAppBase.mWidgetManager": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.WidgetManager",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Sound.XSoundManager.mContent": {
+      "decision": "strong",
+      "type": "Microsoft.Xna.Framework.Content.ContentManager",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.BlendSrcData.mParticleEffectVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.PAParticleEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.ButtonWidget.mButtonImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ButtonWidget.mButtonListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.ButtonListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ButtonWidget.mDisabledImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ButtonWidget.mDownImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ButtonWidget.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.ButtonWidget.mIconImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ButtonWidget.mOverImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Checkbox.mCheckedImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Checkbox.mListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.CheckboxListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Checkbox.mUncheckedImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.CursorWidget.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Dialog.mComponentImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Dialog.mDialogListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.DialogListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Dialog.mHeaderFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.Dialog.mLinesFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.Dialog.mNoButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.DialogButton",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.Dialog.mYesButton": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.DialogButton",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.DialogButton.mComponentImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.EditWidget\u002BWidthCheck.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.EditWidget.mEditListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.EditListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.EditWidget.mFont": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Font",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.EditWidget.mWidthCheckList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.EditWidget.WidthCheck\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PAImage.mImages": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Graphics.SharedImageRef\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PAObjectDef.mSpriteDef": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PASpriteDef",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PAObjectInst.mSpriteInst": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PASpriteInst",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PAParticleEffect.mEffect": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.PIEffect",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PAParticleEffect.mResourceRef": {
+      "decision": "strong",
+      "type": "SexyFramework.Resource.ResourceRef",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PASpriteDef.mObjectDefVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.PAObjectDef\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PASpriteInst.mChildren": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.PAObjectInst\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PASpriteInst.mParent": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.PASpriteInst",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PASpriteInst.mParticleEffectVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.PAParticleEffect\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PageControl.mPartsImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PopAnim.mImageVector": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.PAImage\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PopAnim.mListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.PopAnimListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PopAnim.mMainSpriteInst": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PASpriteInst",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.PopAnimModParser.mPopAnim": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PopAnim",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PreModalInfo.mBaseModalWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PreModalInfo.mPrevBaseModalWidget": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.PreModalInfo.mPrevFocusWidget": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ProxyWidget.mListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.ProxyWidgetListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ScrollWidget\u002BOverlay.image": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ScrollWidget.mBackgroundImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ScrollWidget.mClient": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ScrollWidget.mClientLastDown": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ScrollWidget.mIndicatorsImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ScrollWidget.mIndicatorsProxy": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.ProxyWidget",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.ScrollWidget.mListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.ScrollWidgetListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.ScrollWidget.mOverlays": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.ScrollWidget.Overlay\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.ScrollWidget.mPageControl": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.PageControl",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Slider.mListener": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.SliderListener",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Slider.mThumbImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Slider.mTrackImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Widget.mGamepadLinkDown": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Widget.mGamepadLinkLeft": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Widget.mGamepadLinkRight": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Widget.mGamepadLinkUp": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Widget.mGamepadParent": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Widget.mTabNext": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.Widget.mTabPrev": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetContainer.mParent": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.WidgetContainer",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetContainer.mUpdateIterator": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.LinkedListNode\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetContainer.mWidgetManager": {
+      "decision": "weak",
+      "type": "SexyFramework.Widget.WidgetManager",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetContainer.mWidgets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.LinkedList\u003CSexyFramework.Widget.Widget\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.WidgetManager.mApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mBaseModalWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mCurG": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Graphics",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.WidgetManager.mDefaultTab": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mDeferredOverlayWidgets": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.List\u003CSexyFramework.Widget.WidgetManager.Pair\u003CSexyFramework.Widget.Widget, int\u003E\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.WidgetManager.mFocusWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mGamepadSelectionWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mLastDownWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mOverWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mPopupCommandWidget": {
+      "decision": "strong",
+      "type": "SexyFramework.Widget.Widget",
+      "reviewed": false
+    },
+    "SexyFramework.Widget.WidgetManager.mPreModalInfoList": {
+      "decision": "strong",
+      "type": "System.Collections.Generic.LinkedList\u003CSexyFramework.Widget.PreModalInfo\u003E",
+      "reviewed": false,
+      "assignedNew": true
+    },
+    "SexyFramework.Widget.WidgetManager.mTransientImage": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.MemoryImage",
+      "reviewed": false
+    },
+    "SexyFramework.XNAGamepadDriver.gApp": {
+      "decision": "weak",
+      "type": "SexyFramework.SexyAppBase",
+      "reviewed": false
+    },
+    "StreamerEffect.mImg": {
+      "decision": "strong",
+      "type": "SexyFramework.Graphics.Image",
+      "reviewed": false
+    }
+  }
+}

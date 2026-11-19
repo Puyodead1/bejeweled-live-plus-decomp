@@ -7,6 +7,7 @@ add_library(bj_runtime STATIC
     src/Math.cpp
     src/String.cpp
     src/Text.cpp
+    src/Trace.cpp
 )
 target_include_directories(bj_runtime PUBLIC include)
 target_link_libraries(bj_runtime PUBLIC bj_options)

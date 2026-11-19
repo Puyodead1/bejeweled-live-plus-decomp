@@ -1,5 +1,6 @@
 #include "cs/Core.h"
 #include "cs/Exceptions.h"
+#include "cs/StaticInit.h"
 #include "cs/String.h"
 
 #include <cstdlib>
@@ -51,9 +52,26 @@ int32_t Object::GetHashCode()
 
 // ---- exceptions -------------------------------------------------------------------------------------------
 
+void RunCctor(std::atomic<int>& state, void (*cctor)())
+{
+    static std::recursive_mutex mutex;
+    std::lock_guard lock(mutex);
+    if (state.load(std::memory_order_relaxed) != 0) return;  // done, or running further up this thread's stack
+    state.store(1, std::memory_order_relaxed);
+    struct Done
+    {
+        std::atomic<int>& s;
+        ~Done() { s.store(2, std::memory_order_release); }  // a throwing initialiser is not retried, as in .NET
+    } done{state};
+    cctor();
+}
+
+namespace detail { void TraceThrow(const Ref<Exception>& ex); }
+
 void Throw(const Ref<Exception>& ex)
 {
-    if (!ex) throw Ref<Exception>(New<NullReferenceException>());
+    if (!ex) Throw(New<NullReferenceException>());
+    detail::TraceThrow(ex);
     throw ex;
 }
 
@@ -83,6 +101,10 @@ void ThrowDivideByZero() { Throw(New<DivideByZeroException>()); }
 void ThrowFormat(const char* message) { Throw(New<FormatException>(Param(message))); }
 void ThrowNotSupported(const char* message) { Throw(New<NotSupportedException>(Param(message))); }
 void ThrowNotImplemented() { Throw(New<NotImplementedException>()); }
+void Unsupported(const char* what)
+{
+    Throw(New<NotImplementedException>(String::FromUtf8(std::string("cs2cpp: unsupported construct: ") + what)));
+}
 
 String Exception::Message()
 {

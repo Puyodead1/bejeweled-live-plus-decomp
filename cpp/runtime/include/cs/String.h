@@ -327,6 +327,41 @@ bool TryParse(const String& s, bool& result);
 template <class T>
 T Parse(const String& s);
 
+// ---- Box<T> members declared in Core.h -----------------------------------------------------------------------
+
+template <class T>
+String Box<T>::ToString()
+{
+    if constexpr (requires(T& v) { v.ToString(); })
+        return Value.ToString();
+    else if constexpr (requires(const T& v) { ToStr(v); })
+        return ToStr(Value);
+    else
+        return Object::ToString();
+}
+
+template <class T>
+bool Box<T>::Equals(const Ref<Object>& other)
+{
+    auto* b = dynamic_cast<Box<T>*>(other.get());
+    if (b == nullptr) return false;
+    if constexpr (requires(const T& x, const T& y) { x == y; })
+        return Value == b->Value;
+    else
+        return b == this;
+}
+
+template <class T>
+int32_t Box<T>::GetHashCode()
+{
+    if constexpr (requires(T& v) { v.GetHashCode(); })
+        return Value.GetHashCode();
+    else if constexpr (requires(const T& v) { std::hash<T>{}(v); })
+        return static_cast<int32_t>(std::hash<T>{}(Value));
+    else
+        return Object::GetHashCode();
+}
+
 }  // namespace cs
 
 template <>

@@ -93,6 +93,9 @@ All in [`GameData/Content`](../../GameData), which is not tracked: 88 MB, 524 XN
    - The survey shows a narrow, regular feature set, so a translator tailored to *this* code is a few thousand lines.
    - It gives consistent output across 690 files, and it can be rerun while the rules are refined.
    - Fixes go into the translator for as long as possible. Once the output compiles and runs, it is frozen and edited by hand from then on.
+   - **Frozen on 2026-11-19**, once the game reached the Classic board on desktop and Switch. `cpp/generated/` is
+     now hand-maintained source; `tools/cs2cpp` is kept only as a record and must not be rerun over it (it
+     would overwrite hand edits).
 2. **Memory model: intrusive reference counting.**
    - Every reference type derives from `Object` (atomic refcount). References become `Ref<T>`; `this` converts safely, unlike with `shared_ptr`.
    - Back-references that would create cycles (`mParent`, `mWidgetManager`, `mBoard`, `mApp`, listeners, …) become non-owning `T*`.
@@ -209,3 +212,18 @@ The game is single-touch and portrait.
    `dotnet run --project tools/runtime-golden -c Release -- cpp/runtime/tests/golden.inc`, and mirror any change
    in `cpp/runtime/tests/golden_cases.cpp`.
 3. Run the transpiler over SexyFramework first (the smaller, self-contained half), then the game.
+   **Phase 2 done:** `tools/cs2cpp` (Roslyn) writes `cpp/generated/sexy` (498 types) and `cpp/generated/game`
+   (391 types): one `.h`/`.cpp`/`.impl.h` per type, `all.h` as each module's PCH, and `static_init.cpp`. It also
+   writes `cpp/generated/stubs/stubs.h`, which covers the 118 XNA/WP7Compat/BCL types the code uses, with bodies
+   that throw `NotImplementedException`. `cpp/generated/report.txt` lists no unsupported constructs.
+   - Both modules compile with no errors on MSVC and on devkitA64 GCC.
+   - `bj_generated_linkcheck` (desktop) links everything with no unresolved symbols.
+   - `bj_generated_linkcheck run` runs static initialisation until the first stub throws. That is expected
+     until phase 3 replaces the stubs.
+   - Was regenerated with `dotnet run --project tools/cs2cpp -c Release -- <repoRoot> sexy game`. No longer:
+     the output is frozen (section 2).
+   - Still open:
+     - `Localization/Strings` still goes through a stubbed `ResourceManager`; the generated `.resx` tables are
+       not written yet.
+     - `typeof` is limited to `cs::Type`: identity, name and `Activator.CreateInstance`.
+     - Nothing links the generated code on Switch yet; only object files are built there.
