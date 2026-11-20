@@ -35,9 +35,7 @@ std::string Utf8(const fs::path& p)
 fs::path SaveRoot()
 {
     if (const char* env = std::getenv("BEJEWELED_SAVE_DIR"); env && *env) return fs::u8path(env);
-#if defined(__SWITCH__)
-    return fs::path("sdmc:/switch/bejeweled/save");
-#elif defined(_WIN32)
+#if defined(_WIN32)
     if (const char* appData = std::getenv("APPDATA"); appData && *appData) return fs::u8path(appData) / "BejeweledLivePlus";
 #endif
     if (char* pref = SDL_GetPrefPath(nullptr, "BejeweledLivePlus"))
@@ -76,12 +74,7 @@ namespace WP7Compat::Storage {
 IsolatedStorageFile::IsolatedStorageFile()
 {
     std::error_code ec;
-#if defined(__SWITCH__)
-    // libstdc++ doesn't see "sdmc:/..." as absolute and would put the working directory in front of it.
-    fs::path root = SaveRoot().lexically_normal();
-#else
     fs::path root = fs::absolute(SaveRoot(), ec).lexically_normal();
-#endif
     fs::create_directories(root, ec);
     root_ = FromPath(root);
 }

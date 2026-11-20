@@ -1,7 +1,7 @@
-// OpenGL 3.3 core entry points, loaded at run time through SDL on both Windows and Switch.
+// OpenGL 3.3 core entry points, loaded at run time through SDL.
 //
 // The function pointers live in namespace bj::gl so they can't clash with GL symbols that a platform library
-// exports (Mesa's glapi on Switch, opengl32 on Windows). Code that draws says `using namespace bj::gl;`.
+// exports (opengl32 on Windows). Code that draws says `using namespace bj::gl;`.
 #pragma once
 
 #include <GL/glcorearb.h>

@@ -1,5 +1,5 @@
 // WP7Compat.Storage: the phone's per-app IsolatedStorage as a plain folder. Desktop: BEJEWELED_SAVE_DIR, else the
-// SDL pref path (%APPDATA%/BejeweledLivePlus); Switch: sdmc:/switch/bejeweled/save/.
+// SDL pref path (%APPDATA%/BejeweledLivePlus).
 // Included by cpp/generated/stubs/stubs.h (see tools/cs2cpp/provided.json).
 #pragma once
 #include "cs/Lang.h"

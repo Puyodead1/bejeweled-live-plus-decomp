@@ -17,9 +17,7 @@
 #include <thread>
 #include <vector>
 
-#ifndef __SWITCH__
 #include <filesystem>
-#endif
 
 using namespace cs;
 
@@ -42,11 +40,7 @@ public:
 
 String TempRoot()
 {
-#ifdef __SWITCH__
-    return String(u"sdmc:/bj_runtime_tmp");
-#else
     return Path::Combine(String(std::filesystem::temp_directory_path().u16string()), u"bj_runtime_tmp");
-#endif
 }
 
 }  // namespace

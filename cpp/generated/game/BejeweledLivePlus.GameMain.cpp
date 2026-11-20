@@ -2,8 +2,6 @@
 #include "game/all.h"
 #include "game/ReplayHooks.h"
 
-#include <span>
-
 namespace BejeweledLivePlus {
 // Delivers a touch given in phone coordinates (480x800); SendTouch and the replay (ReplayHooks.h) both use it.
 static void SendPhoneTouch(GameMain* self, float phoneX, float phoneY, int32_t phaseValue, double timeMs);
@@ -201,41 +199,6 @@ void GameMain::Update(const ::cs::Ref<::Microsoft::Xna::Framework::GameTime>& ga
         discard_5 = now - this->preTime;
     }
 }
-// Port: the splash is drawn as pieces cut from its 512x1024 image (black elsewhere) and the 512x64 copyright strip,
-// so landscape can rearrange them. The portrait layout puts every piece where the phone drew it, on whole phone units.
-static void DrawSplash(const ::cs::Ref<::Microsoft::Xna::Framework::Graphics::SpriteBatch>& batch,
-                       const ::cs::Ref<::Microsoft::Xna::Framework::Graphics::Texture2D>& splash,
-                       const ::cs::Ref<::Microsoft::Xna::Framework::Graphics::Texture2D>& legal)
-{
-    using ::Microsoft::Xna::Framework::Rectangle;
-    struct Piece
-    {
-        bool legal;
-        Rectangle source, dest;
-    };
-    // Portrait: phone units (480x800). Landscape: Switch pixels (1280x720).
-    static const Piece kPortrait[] = {
-        {false, Rectangle(0, 128, 512, 256), Rectangle(0, 100, 480, 200)},  // BEJEWELED LIVE+ (TM)
-        {false, Rectangle(0, 640, 512, 256), Rectangle(0, 500, 480, 200)},  // PopCap
-        {true, Rectangle(0, 0, 512, 64), Rectangle(0, 736, 480, 64)},       // copyright
-    };
-    static const Piece kLandscape[] = {
-        {false, Rectangle(8, 160, 496, 180), Rectangle(330, 165, 620, 188)},
-        {false, Rectangle(150, 745, 226, 95), Rectangle(499, 470, 282, 99)},
-        {true, Rectangle(0, 16, 512, 32), Rectangle(320, 650, 640, 33)},
-    };
-    const bool landscape = ::SexyFramework::Drivers::DesktopScreen::Landscape();
-    const float spaceW = landscape ? 1280.0f : 480.0f, spaceH = landscape ? 720.0f : 800.0f;
-    Rectangle r = ::SexyFramework::Drivers::DesktopScreen::get_GameRect();
-    auto matrix = ::Microsoft::Xna::Framework::Matrix::op_Multiply(
-        ::Microsoft::Xna::Framework::Matrix::CreateScale(static_cast<float>(r.Width) / spaceW, static_cast<float>(r.Height) / spaceH, 1.0f),
-        ::Microsoft::Xna::Framework::Matrix::CreateTranslation(static_cast<float>(r.X), static_cast<float>(r.Y), 0.0f));
-    batch->Begin(::Microsoft::Xna::Framework::Graphics::SpriteSortMode::Deferred, nullptr, nullptr, nullptr, nullptr, nullptr,
-                 ::cs::Nullable<::Microsoft::Xna::Framework::Matrix>(matrix));
-    for (const Piece& piece : landscape ? std::span<const Piece>(kLandscape) : std::span<const Piece>(kPortrait))
-        batch->Draw(piece.legal ? legal : splash, piece.dest, ::cs::Nullable<Rectangle>(piece.source), ::Microsoft::Xna::Framework::Color::White());
-    batch->End();
-}
 void GameMain::Draw(const ::cs::Ref<::Microsoft::Xna::Framework::GameTime>& gameTime)
 {
     const auto keepAlive_ = ::cs::KeepAlive(this);  // see tools/cs2cpp/KeepAlive.cs
@@ -246,7 +209,10 @@ void GameMain::Draw(const ::cs::Ref<::Microsoft::Xna::Framework::GameTime>& game
     this->GraphicsDevice()->Clear(::Microsoft::Xna::Framework::Color::Black());
     if (this->mIsLoading)
     {
-        DrawSplash(this->mSpriteBatch, this->mSplash, this->mSplashCopyRight);
+        this->mSpriteBatch->Begin(::Microsoft::Xna::Framework::Graphics::SpriteSortMode::Deferred, nullptr, nullptr, nullptr, nullptr, nullptr, ::cs::Nullable<::Microsoft::Xna::Framework::Matrix>(::SexyFramework::Drivers::DesktopScreen::get_PhoneToWindowMatrix()));
+        this->mSpriteBatch->Draw(::cs::Ref<::Microsoft::Xna::Framework::Graphics::Texture2D>(this->mSplash), ::Microsoft::Xna::Framework::Rectangle(0, 0, 480, 800), ::Microsoft::Xna::Framework::Color::White());
+        this->mSpriteBatch->Draw(::cs::Ref<::Microsoft::Xna::Framework::Graphics::Texture2D>(this->mSplashCopyRight), ::Microsoft::Xna::Framework::Rectangle(0, 736, 480, 64), ::Microsoft::Xna::Framework::Color::White());
+        this->mSpriteBatch->End();
     }
     else
     {

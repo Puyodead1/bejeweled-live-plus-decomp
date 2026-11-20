@@ -1,16 +1,7 @@
 # Third-party dependencies.
 #
-# Switch: SDL2 and Mesa (EGL + glapi) come from devkitPro's portlibs.
-# Desktop: SDL2 is either found locally (-DSDL2_DIR=... or on CMAKE_PREFIX_PATH) or downloaded once as the
-# official prebuilt development package.
-
-if(BJ_PLATFORM_SWITCH)
-    find_package(SDL2 REQUIRED)
-    find_package(OpenGL REQUIRED)
-    add_library(bj_sdl2 INTERFACE)
-    target_link_libraries(bj_sdl2 INTERFACE SDL2::SDL2 OpenGL::EGL)
-    return()
-endif()
+# SDL2 is either found locally (-DSDL2_DIR=... or on CMAKE_PREFIX_PATH) or downloaded once as the official prebuilt
+# development package.
 
 set(BJ_SDL2_VERSION 2.30.9)
 find_package(SDL2 ${BJ_SDL2_VERSION} CONFIG QUIET)

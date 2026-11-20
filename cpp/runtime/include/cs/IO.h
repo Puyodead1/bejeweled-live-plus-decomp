@@ -167,7 +167,7 @@ private:
     Ref<Stream> stream_;
 };
 
-// Paths are UTF-8 on disk; on Switch they start with sdmc:/ or romfs:/.
+// Paths are UTF-8 on disk.
 namespace File {
 bool Exists(const String& path);
 void Delete(const String& path);

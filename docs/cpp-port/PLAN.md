@@ -1,10 +1,9 @@
-# C++ rewrite and Nintendo Switch port: plan
+# C++ rewrite: plan
 
-Goal: a native C++ version of the game that builds both as a Switch homebrew `.nro` (devkitPro/libnx) and as
-a Windows desktop executable. The desktop build gives fast iteration and lets the working C# build serve as the
+Goal: a native C++ version of the game, built as a Windows desktop executable. The working C# build serves as the
 reference for checking behaviour.
 
-The game's assets are still not in the repository. Both builds load the user's own copy of `Content/`.
+The game's assets are still not in the repository. The build loads the user's own copy of `Content/`.
 
 ## 1. Survey
 
@@ -43,7 +42,7 @@ used (from [`features.txt`](survey/features.txt)):
 | LINQ calls | 34 (`Count`, `First`, `Last`, `Select`, `ToArray`, …) | Small helpers |
 | `try` / `catch` | 412 / 410 | C++ exceptions. Most are decompiled catch-alls. |
 | `lock` | 39 | Per-object recursive mutex |
-| Threads | 2 (resource loader, `WorkerThread`) | `std::thread` (works with libnx pthreads) |
+| Threads | 2 (resource loader, `WorkerThread`) | `std::thread` |
 | Static constructors | 66 | Explicit, ordered static initialisation |
 | `switch` on string | 10 | `if` chains |
 | `async`, `yield`, `dynamic`, `unsafe`, LINQ queries, reflection beyond `Activator.CreateInstance<T>` | **0** in game code | Nothing needed |
@@ -74,18 +73,13 @@ All in [`GameData/Content`](../../GameData), which is not tracked: 88 MB, 524 XN
 | XNB container | WP7 platform `m`, version 5, **none compressed**, so no LZX | Small C++ XNB reader |
 | Textures (155) | `Color` RGBA8 (95), DXT1 (15), DXT5 (45); no mipmaps | Upload BC1/BC3 directly. A CPU DXT decoder is the fallback. |
 | Sounds (271 + locale voice) | XNB `SoundEffect`, **MS-ADPCM** 4-bit, mono/stereo, ~22/44 kHz | Decode MS-ADPCM in the mixer |
-| Music (11) | WMA referenced by `Song` XNB files | Convert once to Ogg Vorbis with **ffmpeg** (installed). Play with tremor (Switch portlib) or stb_vorbis. |
+| Music (11) | WMA referenced by `Song` XNB files | Convert once to Ogg Vorbis with **ffmpeg** (installed). Play with stb_vorbis. |
 | Raw blobs (85) | `byte[]` XNB files (`.ppf` particles, `.pam` PopAnim, `.cfw2` fonts, plists) | Parsed by the translated game code itself |
 | Misc | One `SpriteFont`, `resources.xml.xnb` (`ResourceXmlReader`), `Int32` XNB files | Specific readers |
 
 ### Platform: what's installed
 
-- **Switch:**
-  - devkitA64 (GCC 16.1), libnx, deko3d, and Mesa (desktop OpenGL 4.x on Switch, as the `opengl` examples use, plus GLES2/EGL).
-  - Portlibs: SDL2 2.28, libogg/tremor, libpng, zlib. CMake toolchain at `C:\devkitPro\cmake\Switch.cmake`.
-  - Tools: `elf2nro`, `nacptool`, `nxlink`. Examples: `sdl2`, `opengl`, `deko3d`, `audio/sdl2-audio`, `hid`.
-- **Desktop:** Visual Studio (MSVC), CMake, Ninja and ffmpeg. SDL2 for Windows still has to be fetched (CMake `FetchContent`, or vendored).
-- **Not installed:** libcurl for Switch (only matters for the optional online client; it can be added with `dkp-pacman`, or replaced by a small HTTP client over libnx sockets).
+- Visual Studio (MSVC), CMake, Ninja and ffmpeg. SDL2 for Windows is fetched by CMake `FetchContent`.
 
 ## 2. Key decisions
 
@@ -93,7 +87,7 @@ All in [`GameData/Content`](../../GameData), which is not tracked: 88 MB, 524 XN
    - The survey shows a narrow, regular feature set, so a translator tailored to *this* code is a few thousand lines.
    - It gives consistent output across 690 files, and it can be rerun while the rules are refined.
    - Fixes go into the translator for as long as possible. Once the output compiles and runs, it is frozen and edited by hand from then on.
-   - **Frozen on 2026-11-19**, once the game reached the Classic board on desktop and Switch. `cpp/generated/` is
+   - **Frozen on 2026-11-19**, once the game reached the Classic board. `cpp/generated/` is
      now hand-maintained source; `tools/cs2cpp` is kept only as a record and must not be rerun over it (it
      would overwrite hand edits).
 2. **Memory model: intrusive reference counting.**
@@ -101,7 +95,7 @@ All in [`GameData/Content`](../../GameData), which is not tracked: 88 MB, 524 XN
    - Back-references that would create cycles (`mParent`, `mWidgetManager`, `mBoard`, `mApp`, listeners, …) become non-owning `T*`.
    - Those fields are found by computing cycles in the field-type graph with Roslyn, reviewed into `ownership.json`, and read by the translator.
    - Debug builds count live objects per type to catch leaks.
-   - Rejected alternatives: a tracing GC (Boehm has no Horizon port, and that is risky low-level work) and hand-written ownership (error-prone across 154k lines).
+   - Rejected alternatives: a tracing GC (risky low-level work) and hand-written ownership (error-prone across 154k lines).
 3. **Keep C# semantics where the game can notice the difference.**
    - Null dereferences, array bounds and bad casts throw (the 410 catch-alls rely on this).
    - Integer overflow wraps (`-fwrapv`), and shifts mask their count (49 variable shifts go through a helper).
@@ -109,10 +103,8 @@ All in [`GameData/Content`](../../GameData), which is not tracked: 88 MB, 524 XN
    - `Dictionary` keeps insertion order, since the game iterates dictionaries 28 times.
    - Strings are immutable, nullable and UTF-16 (`String` over a refcounted `char16_t` buffer), converted to UTF-8 only for I/O.
 4. **Implement the XNA subset in C++ (`xna/`)**, not each driver separately. The engine's XNA driver layer (`Drivers.*`, 4.4k lines) then translates mechanically too.
-5. **One renderer for both targets: SDL2 + OpenGL 3.3 core.**
-   - Mesa on Switch provides desktop GL, so the same code runs on Windows.
-   - deko3d stays an option if Switch performance needs it; at 30 Hz and 480×800 it shouldn't.
-6. **Reuse the original content unchanged**, apart from converting the WMA music to Ogg. On Switch it is read from `sdmc:/switch/bejeweled/Content/`.
+5. **Renderer: SDL2 + OpenGL 3.3 core.**
+6. **Reuse the original content unchanged**, apart from converting the WMA music to Ogg.
 7. **Do not build on the open-source PopCap Framework 1.x; use it only as a reference.** (Evaluated: `BejewledDeluxe/ref/popcap/osframework`, framework 1.30.)
    - **It is a different major version.**
      - The game is written against SexyFramework 2.x. Of the 114 engine types the game references, only 43 exist in 1.x.
@@ -135,7 +127,7 @@ All in [`GameData/Content`](../../GameData), which is not tracked: 88 MB, 524 XN
      - Rendering is DirectDraw and Direct3D 7–8 (`DDInterface`, `D3DInterface`). Sound is DirectSound, and music is BASS.
      - BASS is commercial and must not ship. `SexyAppBase.cpp` (7.6k lines) is Win32 throughout.
      - `ImageLib` (107k of its 171k lines) is libjpeg, libpng and J2K decoding, which XNB content doesn't need.
-   - **It isn't 64-bit clean.** It uses `unsigned long` for 32-bit values, e.g. in `MTRand`, which is 64-bit on the Switch (LP64). It is also MSVC-2003-era C++.
+   - **It isn't 64-bit clean.** It uses `unsigned long` for 32-bit values, e.g. in `MTRand`, which is 64-bit on LP64 targets. It is also MSVC-2003-era C++.
    - **What it is good for:**
      - It is the C++ ancestor of the decompiled C#, so it shows the original member names, signatures and idioms. That helps with naming in `cpp/generated/sexy` and with telling decompiler artifacts apart from intended code.
      - It is a cross-check for small leaf algorithms. `MTRand` uses the same MT19937 constants and seeding in both versions.
@@ -146,7 +138,7 @@ All in [`GameData/Content`](../../GameData), which is not tracked: 88 MB, 524 XN
 
 ```
 cpp/
-  CMakeLists.txt          # desktop (MSVC/SDL2) and Switch (devkitA64, Switch.cmake) targets
+  CMakeLists.txt          # desktop (MSVC/SDL2) target
   runtime/                # C# runtime subset: Object/Ref, String, List, Dictionary (ordered), LinkedList,
                           #   Stack, Queue, Array/Array2D, StringBuilder, Math, BitConverter, BinaryReader,
                           #   DateTime/TimeSpan, Delegate, exceptions, Random (.NET algorithm), format
@@ -170,45 +162,33 @@ Each phase ends with something that can be checked.
 
 | # | Phase | Work | Done when |
 | --- | --- | --- | --- |
-| 0 | **Scaffold** | CMake for both targets; SDL2 window + GL context on Windows; minimal `.nro` (clear screen, input echo) on Switch | Desktop window opens. The `.nro` builds and runs. |
-| 1 | **Runtime** | `runtime/` with unit tests, including a test that `Dictionary` keeps .NET's ordering, `String` semantics and formatting | Tests pass on desktop and as a Switch test `.nro` |
+| 0 | **Scaffold** | CMake; SDL2 window + GL context on Windows | Desktop window opens. |
+| 1 | **Runtime** | `runtime/` with unit tests, including a test that `Dictionary` keeps .NET's ordering, `String` semantics and formatting | Tests pass |
 | 2 | **Transpiler** | `cs2cpp`: per-class `.h`/`.cpp`, forward declarations and include ordering, properties, delegates, static init ordering, `Ref`/raw ownership, semantic helpers, generated tables. Iterate on compiler errors. | All of `generated/` compiles and links against stub `xna/` (the stubs may abort) |
 | 3 | **XNA layer** | GL renderer (one shader for the `BasicEffect` variants used; blend/depth/sampler state; FBO render targets), XNB readers, MS-ADPCM mixer on SDL audio, Ogg music, input mapping | Desktop build reaches the main menu with audio |
 | 4 | **Parity on desktop** | Same seed and recorded touch input fed to the C# build and the C++ build. Compare per-tick board-state hashes and screenshots. Fix differences. Check leak counters. | Classic/Lightning/Diamond Mine/Zen/Butterfly/Ice Storm/Poker replays match. No growth in live objects across games. |
-| 5 | **Switch** | Switch target: sdmc paths, save folder, system language (`setGetSystemLanguage`), touchscreen in handheld, docked controls, 720p/1080p letterbox, memory/perf pass, `.nro` metadata/icon (an original icon, not the game's art) | Plays through all modes on hardware, handheld and docked |
-| 6 | **Extras (optional)** | Online leaderboards/achievements client for the existing `server/` (libnx sockets or curl), a gem cursor on the D-pad for docked play, a sideways-held mode | As desired |
+| 5 | **Extras (optional)** | Online leaderboards/achievements client for the existing `server/` | As desired |
 
 **Parallel work:**
 - Phase 3's renderer, audio and content readers are independent, as are phase 1 and phase 2.
 - After phase 2, compile-fix and parity-fix work splits cleanly by namespace (Graphics, Widget, PIL, Resource, Board family, UI).
 - This is where subagents or a multi-agent workflow help, if you opt in.
 
-## 5. Controls on Switch
-
-The game is single-touch and portrait.
-
-- **Handheld:** the touchscreen maps 1:1 through the letterbox. B is the Back button.
-- **Docked or controller:** the left stick or D-pad moves an on-screen pointer, and holding A acts as a touch, so swipes and drags work. B is Back, and + pauses.
-  - A gem-grid cursor is a phase 6 polish item.
-- **Layout:** 480×800 portrait letterboxed into 1280×720 (432×720), or 1080p docked. An optional rotated mode suits holding the console vertically.
-
-## 6. Risks
+## 5. Risks
 
 | Risk | Mitigation |
 | --- | --- |
 | Reference cycles leaking | Field-graph cycle analysis, `ownership.json` review, live-object counters, and a soak test of repeated games |
 | Behaviour drift (static init order, dictionary order, integer/float conversion, exception-driven control flow) | Explicit init order, ordered dictionary, conversion helpers, null/bounds checks that throw, differential replays against the C# build |
 | Translator long tail (the few odd constructs) | Hand-written fixups listed in the translator config; freeze the output once stable |
-| Mesa GL on Switch: S3TC support or performance | CPU DXT decode fallback; deko3d backend behind the same `xna/` interface if needed |
-| Memory in applet mode | Stream ADPCM, load only the current locale's voice files, and recommend launching with full memory |
-| Testing on hardware | Desktop parity first. Switch checks need your console, or an emulator that runs `.nro` files. |
+| GL driver without S3TC | CPU DXT decode fallback |
 
-## 7. First steps
+## 6. First steps
 
 1. Phase 0 scaffold, with SDL2 for Windows fetched via CMake (a download to approve). **Done.**
 2. Phase 1 runtime and its tests, in parallel with phase 2's transpiler skeleton. **Runtime done:** `cpp/runtime`
    (namespace `cs`). 14 unit tests plus 335 golden lines generated by `tools/runtime-golden` on .NET 8 pass on
-   Windows and in Eden (`bj_runtime_tests.nro`). Regenerate the golden file with
+   Windows. Regenerate the golden file with
    `dotnet run --project tools/runtime-golden -c Release -- cpp/runtime/tests/golden.inc`, and mirror any change
    in `cpp/runtime/tests/golden_cases.cpp`.
 3. Run the transpiler over SexyFramework first (the smaller, self-contained half), then the game.
@@ -216,7 +196,7 @@ The game is single-touch and portrait.
    (391 types): one `.h`/`.cpp`/`.impl.h` per type, `all.h` as each module's PCH, and `static_init.cpp`. It also
    writes `cpp/generated/stubs/stubs.h`, which covers the 118 XNA/WP7Compat/BCL types the code uses, with bodies
    that throw `NotImplementedException`. `cpp/generated/report.txt` lists no unsupported constructs.
-   - Both modules compile with no errors on MSVC and on devkitA64 GCC.
+   - Both modules compile with no errors on MSVC.
    - `bj_generated_linkcheck` (desktop) links everything with no unresolved symbols.
    - `bj_generated_linkcheck run` runs static initialisation until the first stub throws. That is expected
      until phase 3 replaces the stubs.
@@ -226,4 +206,3 @@ The game is single-touch and portrait.
      - `Localization/Strings` still goes through a stubbed `ResourceManager`; the generated `.resx` tables are
        not written yet.
      - `typeof` is limited to `cs::Type`: identity, name and `Activator.CreateInstance`.
-     - Nothing links the generated code on Switch yet; only object files are built there.

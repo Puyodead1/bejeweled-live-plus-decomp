@@ -321,7 +321,7 @@ protected:
 
 private:
     // XNA lets any thread create and fill textures, and the game's resource loader does. GL calls stay on the main
-    // thread (Mesa's nouveau driver on Switch is not safe with contexts on two threads), so a texture made elsewhere
+    // thread (GL contexts on two threads aren't safe with every driver), so a texture made elsewhere
     // keeps its pixels here until the main thread first draws with it.
     struct Pending
     {

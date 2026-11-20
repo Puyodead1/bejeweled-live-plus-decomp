@@ -11,7 +11,7 @@ void SetBaseDirectory(const char* path);
 
 // The full path of `relative` ('/'-separated) under the base directory, matching each name without regard to case:
 // the game was made on a case-insensitive filesystem and asks for "en-US" or "badgesgrayicons" where the folders are
-// "en-us" and "Badgesgrayicons". RomFS on Switch is case-sensitive. Returns an empty string when there is no match.
+// "en-us" and "Badgesgrayicons". Returns an empty string when there is no match.
 // Directory listings are cached, so the data must not change while the game runs. Thread-safe.
 ::cs::String ResolveDataPath(const ::cs::String& relative);
 }  // namespace bcl

@@ -2,7 +2,6 @@
 //
 // Desktop: prints to stdout; exit code 0 when everything passes. An optional argument names a file that also
 // receives the report, and `--dump FILE` writes the C++ golden output there.
-// Switch: shows a summary on the console and writes the full report to sdmc:/bj_runtime_tests.txt.
 #include "test.h"
 
 #include "cs/Text.h"
@@ -12,9 +11,6 @@
 #include <cstring>
 #include <sstream>
 
-#ifdef __SWITCH__
-#include <switch.h>
-#endif
 
 namespace bjtest {
 
@@ -31,9 +27,7 @@ std::vector<Case>& Registry()
 
 void Log(const std::string& line)
 {
-#ifndef __SWITCH__
     std::printf("%s\n", line.c_str());
-#endif
     if (reportFile) std::fprintf(reportFile, "%s\n", line.c_str());
 }
 
@@ -148,29 +142,6 @@ int RunAll(int& testsRun, int& testsFailed, int& goldenDiffs, const char* dumpPa
 int main(int argc, char** argv)
 {
     int run, failed, diffs;
-#ifdef __SWITCH__
-    (void)argc;
-    (void)argv;
-    consoleInit(nullptr);
-    padConfigureInput(1, HidNpadStyleSet_NpadStandard);
-    PadState pad;
-    padInitializeDefault(&pad);
-    bjtest::reportFile = std::fopen("sdmc:/bj_runtime_tests.txt", "w");
-    std::printf("BJ runtime tests: running...\n");
-    consoleUpdate(nullptr);
-    int rc = bjtest::RunAll(run, failed, diffs, nullptr);
-    if (bjtest::reportFile) std::fclose(bjtest::reportFile);
-    std::printf("%d tests, %d failed\ngolden diffs: %d\n\n%s\n\nreport: sdmc:/bj_runtime_tests.txt\npress + to exit\n",
-                run, failed, diffs, rc == 0 ? "ALL PASSED" : "FAILURES");
-    while (appletMainLoop())
-    {
-        padUpdate(&pad);
-        if (padGetButtonsDown(&pad) & HidNpadButton_Plus) break;
-        consoleUpdate(nullptr);
-    }
-    consoleExit(nullptr);
-    return rc;
-#else
     const char* dump = nullptr;
     for (int i = 1; i < argc; ++i)
     {
@@ -182,5 +153,4 @@ int main(int argc, char** argv)
     int rc = bjtest::RunAll(run, failed, diffs, dump);
     if (bjtest::reportFile) std::fclose(bjtest::reportFile);
     return rc;
-#endif
 }

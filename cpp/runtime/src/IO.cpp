@@ -515,35 +515,6 @@ void Move(const String& from, const String& to)
     std::error_code ec;
     if (!fs::is_regular_file(a, ec)) ThrowFileNotFound(from);
     if (fs::exists(b, ec)) Throw(New<IOException>(String(u"Cannot create a file when that file already exists.")));
-#ifdef __SWITCH__
-    // Eden fails renames into another directory halfway (the copy appears, the source stays and is left locked
-    // until the app exits), so on Switch a move between directories is a copy + delete. The copy is done by
-    // hand: libstdc++'s fs::copy_file leaves an empty file on libnx.
-    if (a.lexically_normal().parent_path() != b.lexically_normal().parent_path())
-    {
-        bool copied = false;
-        if (std::FILE* in = OpenFile(a, "rb"))
-        {
-            if (std::FILE* out = OpenFile(b, "wb"))
-            {
-                char buffer[16384];
-                size_t n;
-                copied = true;
-                while (copied && (n = std::fread(buffer, 1, sizeof buffer, in)) > 0)
-                    copied = std::fwrite(buffer, 1, n, out) == n;
-                copied = !std::ferror(in) && std::fclose(out) == 0 && copied;
-            }
-            std::fclose(in);
-        }
-        if (!copied)
-        {
-            fs::remove(b, ec);
-            ThrowIO(u"Could not move '", from);
-        }
-        if (!fs::remove(a, ec)) ThrowIO(u"Could not move '", from);
-        return;
-    }
-#endif
     fs::rename(a, b, ec);
     if (ec) ThrowIO(u"Could not move '", from);
 }

@@ -1,4 +1,4 @@
-// Minimal test framework for the runtime tests (desktop and Switch).
+// Minimal test framework for the runtime tests.
 #pragma once
 
 #include "cs/Exceptions.h"
